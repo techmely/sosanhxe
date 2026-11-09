@@ -1,4 +1,4 @@
-# XeScope (sosanhxe)
+# XeScope (sosanhxehang)
 
 Website phân tích và so sánh xe ô tô tại Việt Nam, ưu tiên mobile-first, chạy tĩnh trên GitHub Pages.
 
@@ -15,13 +15,16 @@ npm run dev
 npm run build
 ```
 
-Các URL mẫu xe dùng dạng ngắn, ví dụ:
+Các URL hãng và mẫu xe dùng dạng ngắn, ví dụ:
 
 ```text
-/sosanhxe/toyota-corolla-cross/
+/sosanhxehang/hyundai/
+/sosanhxehang/toyota-corolla-cross/
 ```
 
-Route cũ `/sosanhxe/xe/toyota-corolla-cross/` vẫn được sinh để tương thích các liên kết đã tồn tại.
+Route hãng đầy đủ `/sosanhxehang/hang/hyundai/` và route mẫu xe cũ `/sosanhxehang/xe/toyota-corolla-cross/` vẫn được sinh để tương thích các liên kết đã tồn tại.
+
+GitHub Pages project site phải được phục vụ dưới `/sosanhxehang` (ví dụ repository được đổi tên thành `sosanhxehang`) hoặc dùng custom domain. Nếu repository vẫn có tên `sosanhxe`, GitHub Pages sẽ tiếp tục mount site tại `/sosanhxe`.
 
 ## Test
 
