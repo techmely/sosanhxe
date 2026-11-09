@@ -1,4 +1,4 @@
-# XeScope (sosanhxehang)
+# XeScope (sosanhxe)
 
 Website phân tích và so sánh xe ô tô tại Việt Nam, ưu tiên mobile-first, chạy tĩnh trên GitHub Pages.
 
@@ -18,13 +18,13 @@ npm run build
 Các URL hãng và mẫu xe dùng dạng ngắn, ví dụ:
 
 ```text
-/sosanhxehang/hyundai/
-/sosanhxehang/toyota-corolla-cross/
+/sosanhxe/hyundai/
+/sosanhxe/toyota-corolla-cross/
 ```
 
-Route hãng đầy đủ `/sosanhxehang/hang/hyundai/` và route mẫu xe cũ `/sosanhxehang/xe/toyota-corolla-cross/` vẫn được sinh để tương thích các liên kết đã tồn tại.
+Route hãng đầy đủ `/sosanhxe/hang/hyundai/` và route mẫu xe cũ `/sosanhxe/xe/toyota-corolla-cross/` vẫn được sinh để tương thích các liên kết đã tồn tại.
 
-GitHub Pages project site phải được phục vụ dưới `/sosanhxehang` (ví dụ repository được đổi tên thành `sosanhxehang`) hoặc dùng custom domain. Nếu repository vẫn có tên `sosanhxe`, GitHub Pages sẽ tiếp tục mount site tại `/sosanhxe`.
+GitHub Pages project site hiện được phục vụ tại `https://techmely.github.io/sosanhxe/`. Muốn dùng `/sosanhxehang/` phải đổi tên repository thành `sosanhxehang` hoặc cấu hình custom domain; chỉ đổi `base` trong Astro là không đủ.
 
 ## Test
 
