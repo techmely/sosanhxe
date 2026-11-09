@@ -1,0 +1,28 @@
+{
+  "name": "sosanhxe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && npx pagefind --site dist",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "validate:data": "python -m scripts.validate",
+    "crawl": "python -m crawler.run --brand all --mode current"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^4.0.0",
+    "astro": "^5.0.0",
+    "chart.js": "^4.5.1",
+    "preact": "^10.27.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^20.17.6",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.9"
+  }
+}

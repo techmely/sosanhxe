@@ -1,0 +1,9 @@
+- id: official-toyota
+  domain: toyota.com.vn
+  allowed: true
+- id: official-hyundai
+  domain: hyundai.com
+  allowed: true
+- id: official-vinfast
+  domain: vinfastauto.com
+  allowed: true

@@ -1,0 +1,7 @@
+rules:
+  - id: suv-hang-b
+    body_type: suv
+    min_length_mm: 4200
+    max_length_mm: 4400
+    segment: B
+    segment_label: SUV hạng B

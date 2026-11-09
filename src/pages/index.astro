@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { BRAND_LIST, MODEL_LIST } from '../lib/data';
+---
+
+<BaseLayout title="XeScope - So sánh xe ô tô tại Việt Nam">
+  <section class="space-y-6">
+    <div class="rounded-2xl bg-white p-6 shadow">
+      <h1 class="text-3xl font-bold">Phân tích & so sánh xe ô tô tại Việt Nam</h1>
+      <p class="mt-2 text-slate-600">Tra cứu giá, thông số, lăn bánh và so sánh xe theo phân khúc.</p>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3">
+        <a class="rounded-lg bg-slate-900 px-4 py-3 text-center text-white" href={`${import.meta.env.BASE_URL}tim-xe`}>Tìm xe theo ngân sách</a>
+        <a class="rounded-lg bg-slate-200 px-4 py-3 text-center" href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh xe</a>
+        <a class="rounded-lg bg-slate-200 px-4 py-3 text-center" href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Tính lăn bánh</a>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="mb-3 text-xl font-semibold">Hãng xe</h2>
+      <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 md:grid-cols-6">
+        {BRAND_LIST.map((brand) => (
+          <a class="rounded-lg border bg-white p-4 text-center" href={`${import.meta.env.BASE_URL}hang/${brand.id}`}>
+            <p class="font-semibold">{brand.name}</p>
+            <p class="text-xs text-slate-500">{brand.country}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2 class="mb-3 text-xl font-semibold">Mẫu xe có dữ liệu seed</h2>
+      <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+        {MODEL_LIST.map((model) => (
+          <a class="rounded-lg border bg-white p-4" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>
+            <p class="font-semibold">{model.name}</p>
+            <p class="text-sm text-slate-600">{model.segment_label}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  </section>
+</BaseLayout>

@@ -1,0 +1,43 @@
+{
+  "id": "hyundai-creta",
+  "brand_id": "hyundai",
+  "name": "Hyundai Creta",
+  "body_type": "suv",
+  "segment": "B",
+  "segment_label": "SUV hạng B",
+  "origin": "CKD",
+  "origin_country": "Việt Nam",
+  "powertrain_types": ["ice"],
+  "status": "on_sale",
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": "Thế hệ 2",
+      "facelift": true,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "creta-dac-biet-2025",
+          "name": "Đặc biệt",
+          "year": 2025,
+          "price_listed_vnd": 699000000,
+          "price_updated_at": "2026-11-01",
+          "price_source_url": "https://www.hyundai.com/vn/vi/xe-creta",
+          "promotion_note": null,
+          "specs": {
+            "transmission": { "type": "CVT", "gears": null }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://www.hyundai.com/vn/vi/xe-creta",
+              "crawled_at": "2026-11-01",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

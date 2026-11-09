@@ -1,0 +1,19 @@
+name: Báo sai dữ liệu
+about: Báo lỗi giá xe hoặc thông số
+labels: [bug, data]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: toyota-corolla-cross
+  - type: input
+    id: field
+    attributes:
+      label: Trường dữ liệu sai
+      placeholder: price_listed_vnd
+  - type: textarea
+    id: detail
+    attributes:
+      label: Mô tả
+      placeholder: Mô tả dữ liệu đúng và nguồn tham chiếu

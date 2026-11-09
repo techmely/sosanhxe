@@ -1,0 +1,32 @@
+---
+import '../styles.css';
+const { title = 'XeScope', description = 'Phân tích và so sánh xe ô tô tại Việt Nam' } = Astro.props;
+---
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+    <header class="sticky top-0 z-10 border-b bg-white/95 backdrop-blur">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between p-4">
+        <a class="text-xl font-bold" href={`${import.meta.env.BASE_URL}`}>XeScope</a>
+        <div class="flex gap-3 text-sm">
+          <a href={`${import.meta.env.BASE_URL}tim-xe`}>Tìm xe</a>
+          <a href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh</a>
+          <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Lăn bánh</a>
+        </div>
+      </nav>
+    </header>
+    <main class="mx-auto max-w-6xl p-4">
+      <slot />
+    </main>
+  </body>
+</html>

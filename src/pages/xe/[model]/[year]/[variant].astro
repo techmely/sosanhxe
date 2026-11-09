@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import { MODEL_LIST } from '../../../../lib/data';
+import { formatVnd } from '../../../../lib/format';
+
+export function getStaticPaths() {
+  return MODEL_LIST.flatMap((model) =>
+    model.model_years.flatMap((yearData) =>
+      yearData.variants.map((variant) => ({
+        params: {
+          model: model.id,
+          year: String(yearData.year),
+          variant: variant.id,
+        },
+      })),
+    ),
+  );
+}
+
+const model = MODEL_LIST.find((item) => item.id === Astro.params.model);
+const yearData = model?.model_years.find((year) => String(year.year) === Astro.params.year);
+const variant = yearData?.variants.find((item) => item.id === Astro.params.variant);
+
+if (!model || !yearData || !variant) {
+  throw new Error('Variant not found');
+}
+---
+
+<BaseLayout title={`${variant.name} ${model.name} | XeScope`}>
+  <h1 class="text-2xl font-bold">{model.name} {variant.name}</h1>
+  <p class="text-slate-600">Năm {yearData.year}</p>
+
+  <div class="mt-6 grid gap-4 md:grid-cols-2">
+    <section class="rounded-lg border bg-white p-4">
+      <h2 class="font-semibold">Giá</h2>
+      <p class="mt-2">Giá niêm yết: {formatVnd(variant.price_listed_vnd)}</p>
+      <p class="text-sm text-slate-500">Cập nhật: {variant.price_updated_at ?? 'Chưa có dữ liệu'}</p>
+    </section>
+    <section class="rounded-lg border bg-white p-4">
+      <h2 class="font-semibold">Nguồn</h2>
+      <ul class="mt-2 list-disc pl-5 text-sm">
+        {variant.sources.map((source) => (
+          <li>
+            {source.field_group}: <a class="underline" href={source.url}>{source.url}</a> ({source.crawled_at})
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>
