@@ -29,6 +29,21 @@ describe('calculateRollingPrice', () => {
     expect(result.totalVnd).toBe(792_380_700);
   });
 
+
+  it('uses default province fee for other provinces', () => {
+    const result = calculateRollingPrice({
+      listedPriceVnd: 700_000_000,
+      province: 'da-nang',
+      powertrain: 'ice',
+      seats: 5,
+      calculationDate: '2026-11-09',
+    });
+
+    expect(result.registrationTaxVnd).toBe(70_000_000);
+    expect(result.plateFeeVnd).toBe(1_000_000);
+    expect(result.totalVnd).toBe(773_380_700);
+  });
+
   it('applies BEV tax incentive during configured period', () => {
     const result = calculateRollingPrice({
       listedPriceVnd: 700_000_000,
