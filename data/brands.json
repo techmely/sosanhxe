@@ -14,5 +14,133 @@
     "logo": "img/brands/hyundai.svg",
     "official_site": "https://www.hyundai.com/vn",
     "distributor_vn": "Hyundai Thành Công"
+  },
+  {
+    "id": "vinfast",
+    "name": "VinFast",
+    "country": "Việt Nam",
+    "logo": null,
+    "official_site": "https://vinfastauto.com/vn_vi",
+    "distributor_vn": "VinFast Auto Việt Nam"
+  },
+  {
+    "id": "kia",
+    "name": "Kia",
+    "country": "Hàn Quốc",
+    "logo": null,
+    "official_site": "https://www.kia.com/vn",
+    "distributor_vn": "THACO AUTO"
+  },
+  {
+    "id": "mazda",
+    "name": "Mazda",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://mazdamotors.vn",
+    "distributor_vn": "THACO AUTO"
+  },
+  {
+    "id": "honda",
+    "name": "Honda",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://www.honda.com.vn",
+    "distributor_vn": "Honda Việt Nam"
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "country": "Hoa Kỳ",
+    "logo": null,
+    "official_site": "https://www.ford.com.vn",
+    "distributor_vn": "Ford Việt Nam"
+  },
+  {
+    "id": "mitsubishi",
+    "name": "Mitsubishi",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://www.mitsubishi-motors.com.vn",
+    "distributor_vn": "Mitsubishi Motors Việt Nam"
+  },
+  {
+    "id": "nissan",
+    "name": "Nissan",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://www.nissan.com.vn",
+    "distributor_vn": "Nissan Việt Nam"
+  },
+  {
+    "id": "suzuki",
+    "name": "Suzuki",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://suzuki.com.vn",
+    "distributor_vn": "Suzuki Việt Nam"
+  },
+  {
+    "id": "isuzu",
+    "name": "Isuzu",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://isuzu-vietnam.com",
+    "distributor_vn": "Isuzu Việt Nam"
+  },
+  {
+    "id": "peugeot",
+    "name": "Peugeot",
+    "country": "Pháp",
+    "logo": null,
+    "official_site": "https://peugeotvietnam.vn",
+    "distributor_vn": "THACO AUTO"
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "country": "Đức",
+    "logo": null,
+    "official_site": "https://www.vw.com.vn",
+    "distributor_vn": "Volkswagen Việt Nam"
+  },
+  {
+    "id": "mg",
+    "name": "MG",
+    "country": "Anh Quốc",
+    "logo": null,
+    "official_site": "https://mgmotor.vn",
+    "distributor_vn": "MG Việt Nam"
+  },
+  {
+    "id": "subaru",
+    "name": "Subaru",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://subaru.asia/vn",
+    "distributor_vn": "Subaru Việt Nam"
+  },
+  {
+    "id": "byd",
+    "name": "BYD",
+    "country": "Trung Quốc",
+    "logo": null,
+    "official_site": "https://bydvn.com.vn",
+    "distributor_vn": "BYD Việt Nam"
+  },
+  {
+    "id": "skoda",
+    "name": "Skoda",
+    "country": "Cộng hòa Séc",
+    "logo": null,
+    "official_site": "https://www.skoda-vietnam.com",
+    "distributor_vn": "Skoda Việt Nam"
+  },
+  {
+    "id": "gac",
+    "name": "GAC",
+    "country": "Trung Quốc",
+    "logo": null,
+    "official_site": "https://gacmotor.vn",
+    "distributor_vn": "GAC Motor Việt Nam"
   }
 ]

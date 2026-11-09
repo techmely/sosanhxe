@@ -14,19 +14,28 @@ const { title = 'XeScope', description = 'Phân tích và so sánh xe ô tô t�
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
-  <body class="bg-slate-50 text-slate-900">
-    <header class="sticky top-0 z-10 border-b bg-white/95 backdrop-blur">
-      <nav class="mx-auto flex max-w-6xl items-center justify-between p-4">
-        <a class="text-xl font-bold" href={`${import.meta.env.BASE_URL}`}>XeScope</a>
-        <div class="flex gap-3 text-sm">
-          <a href={`${import.meta.env.BASE_URL}tim-xe`}>Tìm xe</a>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav">
+        <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}>
+          <span class="brand-mark-icon">X</span>
+          <span>Xe<span class="brand-mark-accent">Scope</span></span>
+        </a>
+        <div class="nav-links">
+          <a href={`${import.meta.env.BASE_URL}bang-gia`}>Bảng giá</a>
           <a href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh</a>
           <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Lăn bánh</a>
         </div>
       </nav>
     </header>
-    <main class="mx-auto max-w-6xl p-4">
+    <main class="site-main">
       <slot />
     </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>XeScope · Dữ liệu minh bạch, dễ so sánh</span>
+        <a href={`${import.meta.env.BASE_URL}phuong-phap`}>Phương pháp & nguồn</a>
+      </div>
+    </footer>
   </body>
 </html>
