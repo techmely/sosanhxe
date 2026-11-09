@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://techmely.github.io',
-  base: '/sosanhxe',
+  base: '/sosanhxehang/',
   integrations: [preact()],
   vite: {
     plugins: [tailwindcss()],
