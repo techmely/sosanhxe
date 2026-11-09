@@ -1,0 +1,5 @@
+[
+  {"id": "sedan-hang-b", "label": "Sedan hạng B", "segment": "B", "body_type": "sedan"},
+  {"id": "suv-hang-b", "label": "SUV hạng B", "segment": "B", "body_type": "suv"},
+  {"id": "suv-hang-c", "label": "SUV hạng C", "segment": "C", "body_type": "suv"}
+]

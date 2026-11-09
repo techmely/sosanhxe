@@ -1,0 +1,18 @@
+name: Crawl History
+
+on:
+  workflow_dispatch:
+
+jobs:
+  history:
+    strategy:
+      matrix:
+        brand: [toyota, hyundai, vinfast]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r crawler/requirements.txt
+      - run: python -m crawler.run --brand "${{ matrix.brand }}" --mode history

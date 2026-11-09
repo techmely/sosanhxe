@@ -1,0 +1,18 @@
+[
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "country": "Nhật Bản",
+    "logo": "img/brands/toyota.svg",
+    "official_site": "https://www.toyota.com.vn",
+    "distributor_vn": "Toyota Việt Nam (TMV)"
+  },
+  {
+    "id": "hyundai",
+    "name": "Hyundai",
+    "country": "Hàn Quốc",
+    "logo": "img/brands/hyundai.svg",
+    "official_site": "https://www.hyundai.com/vn",
+    "distributor_vn": "Hyundai Thành Công"
+  }
+]

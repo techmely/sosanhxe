@@ -1,0 +1,29 @@
+- id: toyota
+  name: Toyota
+  country: Nhật Bản
+  distributor_vn: Toyota Việt Nam (TMV)
+  official_site: https://www.toyota.com.vn
+  price_list_url: https://www.toyota.com.vn/o-to/toyota-corolla-cross
+  logo: assets/brands/toyota.svg
+  adapter: toyota
+  enabled: true
+
+- id: hyundai
+  name: Hyundai
+  country: Hàn Quốc
+  distributor_vn: Hyundai Thành Công
+  official_site: https://www.hyundai.com/vn
+  price_list_url: https://www.hyundai.com/vn/vi/xe-du-lich
+  logo: assets/brands/hyundai.svg
+  adapter: hyundai
+  enabled: true
+
+- id: vinfast
+  name: VinFast
+  country: Việt Nam
+  distributor_vn: VinFast Auto Việt Nam
+  official_site: https://vinfastauto.com/vn_vi
+  price_list_url: https://vinfastauto.com/vn_vi/o-to-dien-vinfast
+  logo: assets/brands/vinfast.svg
+  adapter: vinfast
+  enabled: true

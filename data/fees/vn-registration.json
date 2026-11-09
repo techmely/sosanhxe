@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "verified": false,
+    "message": "Biểu phí cần xác minh trước khi sử dụng cho quyết định tài chính.",
+    "updated_at": "2026-11-09"
+  },
+  "registration_tax": {
+    "by_province": {
+      "ha-noi": { "amount": 0.12, "verified": false, "source_url": null, "effective_date": null },
+      "tp-ho-chi-minh": { "amount": 0.10, "verified": false, "source_url": null, "effective_date": null },
+      "default": { "amount": 0.10, "verified": false, "source_url": null, "effective_date": null }
+    },
+    "bev_incentive": {
+      "rate": 0,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "verified": false,
+      "source_url": null,
+      "effective_date": null
+    }
+  },
+  "plate_fee": {
+    "by_province": {
+      "ha-noi": { "amount": 20000000, "verified": false, "source_url": null, "effective_date": null },
+      "tp-ho-chi-minh": { "amount": 20000000, "verified": false, "source_url": null, "effective_date": null },
+      "default": { "amount": 1000000, "verified": false, "source_url": null, "effective_date": null }
+    }
+  },
+  "inspection_fee": {
+    "amount": 340000,
+    "verified": false,
+    "source_url": null,
+    "effective_date": null
+  },
+  "road_maintenance_12_months": {
+    "amount": 1560000,
+    "verified": false,
+    "source_url": null,
+    "effective_date": null
+  },
+  "compulsory_liability_insurance": {
+    "seat_bands": [
+      { "max_seats": 5, "amount": 480700, "verified": false, "source_url": null, "effective_date": null },
+      { "max_seats": 11, "amount": 873400, "verified": false, "source_url": null, "effective_date": null },
+      { "max_seats": 100, "amount": 1437000, "verified": false, "source_url": null, "effective_date": null }
+    ]
+  }
+}

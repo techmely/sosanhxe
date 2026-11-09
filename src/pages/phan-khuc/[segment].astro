@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { MODEL_LIST } from '../../lib/data';
+
+export function getStaticPaths() {
+  const segmentOptions = Array.from(new Set(MODEL_LIST.map((item) => item.segment.toLowerCase())));
+  return segmentOptions.map((segment) => ({ params: { segment } }));
+}
+
+const segment = Astro.params.segment?.toUpperCase();
+const models = MODEL_LIST.filter((model) => model.segment === segment);
+---
+
+<BaseLayout title={`Phân khúc ${segment} | XeScope`}>
+  <h1 class="text-2xl font-bold">Phân khúc {segment}</h1>
+  <div class="mt-4 grid gap-3 sm:grid-cols-2">
+    {models.map((model) => (
+      <a class="rounded border bg-white p-3" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>{model.name}</a>
+    ))}
+  </div>
+</BaseLayout>

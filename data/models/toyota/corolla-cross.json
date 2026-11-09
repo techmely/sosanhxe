@@ -1,0 +1,63 @@
+{
+  "id": "toyota-corolla-cross",
+  "brand_id": "toyota",
+  "name": "Toyota Corolla Cross",
+  "body_type": "suv",
+  "segment": "C",
+  "segment_label": "SUV hạng C",
+  "origin": "CBU",
+  "origin_country": "Thái Lan",
+  "powertrain_types": ["ice", "hev"],
+  "status": "on_sale",
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": "Thế hệ 1",
+      "facelift": true,
+      "launch_date_vn": "2025-05-06",
+      "variants": [
+        {
+          "id": "corolla-cross-1-8v-2025",
+          "name": "1.8V",
+          "year": 2025,
+          "price_listed_vnd": 860000000,
+          "price_updated_at": "2026-11-01",
+          "price_source_url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
+          "promotion_note": null,
+          "specs": {
+            "transmission": { "type": "CVT", "gears": null }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
+              "crawled_at": "2026-11-01",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "corolla-cross-1-8hev-2025",
+          "name": "1.8HEV",
+          "year": 2025,
+          "price_listed_vnd": 955000000,
+          "price_updated_at": "2026-11-01",
+          "price_source_url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
+          "promotion_note": null,
+          "specs": {
+            "transmission": { "type": "eCVT", "gears": null }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
+              "crawled_at": "2026-11-01",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

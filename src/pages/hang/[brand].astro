@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { BRAND_LIST, getModelsByBrand } from '../../lib/data';
+
+export function getStaticPaths() {
+  return BRAND_LIST.map((brand) => ({ params: { brand: brand.id } }));
+}
+
+const { brand } = Astro.params;
+const brandData = BRAND_LIST.find((item) => item.id === brand);
+const models = getModelsByBrand(brand!);
+if (!brandData) {
+  throw new Error(`Brand not found: ${brand}`);
+}
+---
+
+<BaseLayout title={`Hãng ${brandData.name} | XeScope`}>
+  <h1 class="text-2xl font-bold">{brandData.name}</h1>
+  <p class="mt-1 text-slate-600">{brandData.distributor_vn}</p>
+  <div class="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+    {models.map((model) => (
+      <a class="rounded-lg border bg-white p-4" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>
+        <p class="font-semibold">{model.name}</p>
+        <p class="text-sm text-slate-500">{model.segment_label}</p>
+      </a>
+    ))}
+  </div>
+</BaseLayout>

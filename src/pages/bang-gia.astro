@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { MODEL_LIST } from '../lib/data';
+import { formatVnd } from '../lib/format';
+---
+
+<BaseLayout title="Bảng giá xe | XeScope">
+  <h1 class="text-2xl font-bold">Bảng giá tháng hiện tại</h1>
+  <div class="mt-4 space-y-3">
+    {MODEL_LIST.map((model) => (
+      <article class="rounded-lg border bg-white p-4">
+        <h2 class="font-semibold">{model.name}</h2>
+        <ul class="mt-2 text-sm">
+          {model.model_years[0]?.variants.map((variant) => (
+            <li>{variant.name}: {formatVnd(variant.price_listed_vnd)}</li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+</BaseLayout>
