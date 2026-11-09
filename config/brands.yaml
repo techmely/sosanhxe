@@ -27,3 +27,153 @@
   logo: assets/brands/vinfast.svg
   adapter: vinfast
   enabled: true
+
+- id: kia
+  name: Kia
+  country: Hàn Quốc
+  distributor_vn: THACO AUTO
+  official_site: https://www.kia.com/vn
+  price_list_url: https://www.kia.com/vn/showroom.html
+  logo: assets/brands/kia.svg
+  adapter: kia
+  enabled: true
+
+- id: mazda
+  name: Mazda
+  country: Nhật Bản
+  distributor_vn: THACO AUTO
+  official_site: https://mazdamotors.vn
+  price_list_url: https://mazdamotors.vn
+  logo: assets/brands/mazda.svg
+  adapter: mazda
+  enabled: true
+
+- id: honda
+  name: Honda
+  country: Nhật Bản
+  distributor_vn: Honda Việt Nam
+  official_site: https://www.honda.com.vn
+  price_list_url: https://www.honda.com.vn/o-to
+  logo: assets/brands/honda.svg
+  adapter: honda
+  enabled: true
+
+- id: ford
+  name: Ford
+  country: Hoa Kỳ
+  distributor_vn: Ford Việt Nam
+  official_site: https://www.ford.com.vn
+  price_list_url: https://www.ford.com.vn
+  logo: assets/brands/ford.svg
+  adapter: ford
+  enabled: true
+
+- id: mitsubishi
+  name: Mitsubishi
+  country: Nhật Bản
+  distributor_vn: Mitsubishi Motors Việt Nam
+  official_site: https://www.mitsubishi-motors.com.vn
+  price_list_url: https://www.mitsubishi-motors.com.vn
+  logo: assets/brands/mitsubishi.svg
+  adapter: mitsubishi
+  enabled: true
+
+- id: nissan
+  name: Nissan
+  country: Nhật Bản
+  distributor_vn: Nissan Việt Nam
+  official_site: https://www.nissan.com.vn
+  price_list_url: https://www.nissan.com.vn
+  logo: assets/brands/nissan.svg
+  adapter: nissan
+  enabled: true
+
+- id: suzuki
+  name: Suzuki
+  country: Nhật Bản
+  distributor_vn: Suzuki Việt Nam
+  official_site: https://suzuki.com.vn
+  price_list_url: https://suzuki.com.vn/o-to
+  logo: assets/brands/suzuki.svg
+  adapter: suzuki
+  enabled: true
+
+- id: isuzu
+  name: Isuzu
+  country: Nhật Bản
+  distributor_vn: Isuzu Việt Nam
+  official_site: https://isuzu-vietnam.com
+  price_list_url: https://isuzu-vietnam.com
+  logo: assets/brands/isuzu.svg
+  adapter: isuzu
+  enabled: true
+
+- id: peugeot
+  name: Peugeot
+  country: Pháp
+  distributor_vn: THACO AUTO
+  official_site: https://peugeotvietnam.vn
+  price_list_url: https://peugeotvietnam.vn
+  logo: assets/brands/peugeot.svg
+  adapter: peugeot
+  enabled: true
+
+- id: volkswagen
+  name: Volkswagen
+  country: Đức
+  distributor_vn: Volkswagen Việt Nam
+  official_site: https://www.vw.com.vn
+  price_list_url: https://www.vw.com.vn
+  logo: assets/brands/volkswagen.svg
+  adapter: volkswagen
+  enabled: true
+
+- id: mg
+  name: MG
+  country: Anh Quốc
+  distributor_vn: MG Việt Nam
+  official_site: https://mgmotor.vn
+  price_list_url: https://mgmotor.vn
+  logo: assets/brands/mg.svg
+  adapter: mg
+  enabled: true
+
+- id: subaru
+  name: Subaru
+  country: Nhật Bản
+  distributor_vn: Subaru Việt Nam
+  official_site: https://subaru.asia/vn
+  price_list_url: https://subaru.asia/vn
+  logo: assets/brands/subaru.svg
+  adapter: subaru
+  enabled: true
+
+- id: byd
+  name: BYD
+  country: Trung Quốc
+  distributor_vn: BYD Việt Nam
+  official_site: https://bydvn.com.vn
+  price_list_url: https://bydvn.com.vn
+  logo: assets/brands/byd.svg
+  adapter: byd
+  enabled: true
+
+- id: skoda
+  name: Skoda
+  country: Cộng hòa Séc
+  distributor_vn: Skoda Việt Nam
+  official_site: https://www.skoda-vietnam.com
+  price_list_url: https://www.skoda-vietnam.com
+  logo: assets/brands/skoda.svg
+  adapter: skoda
+  enabled: true
+
+- id: gac
+  name: GAC
+  country: Trung Quốc
+  distributor_vn: GAC Motor Việt Nam
+  official_site: https://gacmotor.vn
+  price_list_url: https://gacmotor.vn
+  logo: assets/brands/gac.svg
+  adapter: gac
+  enabled: true

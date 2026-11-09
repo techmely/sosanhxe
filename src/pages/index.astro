@@ -4,36 +4,45 @@ import { BRAND_LIST, MODEL_LIST } from '../lib/data';
 ---
 
 <BaseLayout title="XeScope - So sánh xe ô tô tại Việt Nam">
-  <section class="space-y-6">
-    <div class="rounded-2xl bg-white p-6 shadow">
-      <h1 class="text-3xl font-bold">Phân tích & so sánh xe ô tô tại Việt Nam</h1>
-      <p class="mt-2 text-slate-600">Tra cứu giá, thông số, lăn bánh và so sánh xe theo phân khúc.</p>
-      <div class="mt-4 grid gap-3 sm:grid-cols-3">
-        <a class="rounded-lg bg-slate-900 px-4 py-3 text-center text-white" href={`${import.meta.env.BASE_URL}tim-xe`}>Tìm xe theo ngân sách</a>
-        <a class="rounded-lg bg-slate-200 px-4 py-3 text-center" href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh xe</a>
-        <a class="rounded-lg bg-slate-200 px-4 py-3 text-center" href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Tính lăn bánh</a>
+  <section class="space-y-10">
+    <div class="grid items-end gap-8 rounded-[28px] bg-[#10233f] p-7 text-white shadow-xl shadow-blue-950/10 md:grid-cols-[1.2fr_0.8fr] md:p-12">
+      <div>
+        <p class="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-blue-300">Dữ liệu xe Việt Nam</p>
+        <h1 class="max-w-2xl text-4xl font-extrabold tracking-[-0.06em] md:text-6xl">Chọn chiếc xe đúng với nhu cầu của bạn.</h1>
+        <p class="mt-5 max-w-xl text-base leading-7 text-slate-300">Tra cứu giá, phiên bản và thông số từ nhiều hãng trong một giao diện rõ ràng, dễ so sánh.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a class="rounded-xl bg-blue-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-blue-950/25" href={`${import.meta.env.BASE_URL}tim-xe`}>Bắt đầu tìm xe →</a>
+          <a class="rounded-xl border border-white/20 px-5 py-3 text-sm font-bold text-white" href={`${import.meta.env.BASE_URL}bang-gia`}>Xem bảng giá</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div class="rounded-2xl border border-white/10 bg-white/10 p-5"><p class="text-3xl font-extrabold">{BRAND_LIST.length}</p><p class="mt-1 text-sm text-slate-300">hãng xe</p></div>
+        <div class="rounded-2xl border border-white/10 bg-white/10 p-5"><p class="text-3xl font-extrabold">{MODEL_LIST.length}</p><p class="mt-1 text-sm text-slate-300">mẫu xe</p></div>
+        <div class="col-span-2 rounded-2xl border border-white/10 bg-white/10 p-5"><p class="text-sm font-bold text-blue-200">Minh bạch trước tiên</p><p class="mt-1 text-sm text-slate-300">Giá chưa xác minh sẽ luôn được đánh dấu rõ ràng.</p></div>
       </div>
     </div>
 
     <section>
-      <h2 class="mb-3 text-xl font-semibold">Hãng xe</h2>
+      <div class="mb-4 flex items-end justify-between"><div><p class="eyebrow">Khám phá</p><h2 class="mt-1 text-2xl font-extrabold">Hãng xe</h2></div><span class="text-sm text-slate-500">{BRAND_LIST.length} thương hiệu</span></div>
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 md:grid-cols-6">
         {BRAND_LIST.map((brand) => (
-          <a class="rounded-lg border bg-white p-4 text-center" href={`${import.meta.env.BASE_URL}hang/${brand.id}`}>
-            <p class="font-semibold">{brand.name}</p>
-            <p class="text-xs text-slate-500">{brand.country}</p>
+          <a class="rounded-2xl border border-slate-200 bg-white p-4 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${import.meta.env.BASE_URL}hang/${brand.id}`}>
+            {brand.logo ? <img class="mx-auto mb-3 h-9 w-16 object-contain" src={`${import.meta.env.BASE_URL}${brand.logo}`} alt={`Logo ${brand.name}`} /> : <span class="mx-auto mb-3 grid h-9 w-16 place-items-center rounded-xl bg-blue-50 text-sm font-extrabold text-blue-700">{brand.name.slice(0, 2).toUpperCase()}</span>}
+            <p class="text-center text-sm font-bold">{brand.name}</p>
+            <p class="mt-1 text-center text-xs text-slate-500">{brand.country}</p>
           </a>
         ))}
       </div>
     </section>
 
     <section>
-      <h2 class="mb-3 text-xl font-semibold">Mẫu xe có dữ liệu seed</h2>
+      <div class="mb-4 flex items-end justify-between"><div><p class="eyebrow">Đang được quan tâm</p><h2 class="mt-1 text-2xl font-extrabold">Mẫu xe nổi bật</h2></div><a class="text-sm font-bold text-blue-600" href={`${import.meta.env.BASE_URL}bang-gia`}>Xem tất cả →</a></div>
       <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-        {MODEL_LIST.map((model) => (
-          <a class="rounded-lg border bg-white p-4" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>
-            <p class="font-semibold">{model.name}</p>
-            <p class="text-sm text-slate-600">{model.segment_label}</p>
+        {MODEL_LIST.slice(0, 9).map((model) => (
+          <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${import.meta.env.BASE_URL}${model.id}`}>
+            <p class="text-lg font-extrabold">{model.name}</p>
+            <p class="mt-1 text-sm text-slate-500">{model.segment_label}</p>
+            <span class="mt-5 inline-flex rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">Xem phiên bản →</span>
           </a>
         ))}
       </div>

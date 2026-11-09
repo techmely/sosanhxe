@@ -15,6 +15,14 @@ npm run dev
 npm run build
 ```
 
+Các URL mẫu xe dùng dạng ngắn, ví dụ:
+
+```text
+/sosanhxe/toyota-corolla-cross/
+```
+
+Route cũ `/sosanhxe/xe/toyota-corolla-cross/` vẫn được sinh để tương thích các liên kết đã tồn tại.
+
 ## Test
 
 ```bash
@@ -39,16 +47,16 @@ python -m crawler.run --brand all --mode current
 ## Cấu trúc chính
 
 - `config/`: brands, sources, segments, field aliases
-- `data/`: dữ liệu xe, biểu phí, lịch sử và nguồn crawl
+- `data/`: dữ liệu xe, biểu phí, lịch sử và nguồn crawl. Danh mục mẫu xe seed bổ sung nằm tại `data/models/catalog.json`.
 - `crawler/`: khung crawler Python
 - `src/`: giao diện Astro + logic tính toán
 - `scripts/`: validate, image budget, build search-index
 
 ## Thêm hãng mới
 
-1. Thêm hãng vào `config/brands.yaml`
+1. Thêm hãng vào `config/brands.yaml` và `data/brands.json`
 2. Tạo adapter mới trong `crawler/adapters/`
-3. Bổ sung dữ liệu model trong `data/models/{brand}` hoặc crawl
+3. Bổ sung dữ liệu model trong `data/models/{brand}` hoặc `data/models/catalog.json`, hoặc crawl
 
 ## Override dữ liệu
 

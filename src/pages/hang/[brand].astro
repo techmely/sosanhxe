@@ -15,13 +15,17 @@ if (!brandData) {
 ---
 
 <BaseLayout title={`Hãng ${brandData.name} | XeScope`}>
-  <h1 class="text-2xl font-bold">{brandData.name}</h1>
-  <p class="mt-1 text-slate-600">{brandData.distributor_vn}</p>
-  <div class="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+  <div class="page-heading">
+    <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Tất cả hãng xe</a>
+    <h1>{brandData.name}</h1>
+    <p>{brandData.distributor_vn} · {brandData.country}</p>
+  </div>
+  <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
     {models.map((model) => (
-      <a class="rounded-lg border bg-white p-4" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>
-        <p class="font-semibold">{model.name}</p>
-        <p class="text-sm text-slate-500">{model.segment_label}</p>
+      <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${import.meta.env.BASE_URL}${model.id}`}>
+        <p class="text-lg font-extrabold">{model.name}</p>
+        <p class="mt-1 text-sm text-slate-500">{model.segment_label}</p>
+        <span class="mt-5 inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Xem chi tiết →</span>
       </a>
     ))}
   </div>
