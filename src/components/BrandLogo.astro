@@ -1,0 +1,30 @@
+---
+const { brand, size = 'md' } = Astro.props;
+const palette: Record<string, { accent: string; soft: string }> = {
+  toyota: { accent: '#eb0a1e', soft: '#fff1f2' },
+  hyundai: { accent: '#002c5f', soft: '#eff6ff' },
+  vinfast: { accent: '#1d4ed8', soft: '#eff6ff' },
+  kia: { accent: '#111827', soft: '#f3f4f6' },
+  mazda: { accent: '#bc1e2d', soft: '#fff1f2' },
+  honda: { accent: '#d71920', soft: '#fff1f2' },
+  ford: { accent: '#1769e0', soft: '#eff6ff' },
+  mitsubishi: { accent: '#e60012', soft: '#fff1f2' },
+  nissan: { accent: '#c3002f', soft: '#fff1f2' },
+  suzuki: { accent: '#005baa', soft: '#eff6ff' },
+  isuzu: { accent: '#d71920', soft: '#fff1f2' },
+  peugeot: { accent: '#1d4ed8', soft: '#eff6ff' },
+  volkswagen: { accent: '#001e50', soft: '#eff6ff' },
+  mg: { accent: '#9f1239', soft: '#fff1f2' },
+  subaru: { accent: '#0f4c81', soft: '#eff6ff' },
+  byd: { accent: '#c62828', soft: '#fff1f2' },
+  skoda: { accent: '#15803d', soft: '#f0fdf4' },
+  gac: { accent: '#b45309', soft: '#fffbeb' },
+};
+const colors = palette[brand.id] ?? { accent: '#1769e0', soft: '#eff6ff' };
+const initials = brand.name.replace(/[^A-Za-zÀ-ỹ0-9]/g, '').slice(0, 2).toUpperCase();
+---
+
+<span class:list={['brand-logo', `brand-logo--${size}`]} style={`--brand-accent:${colors.accent};--brand-soft:${colors.soft}`} aria-label={`Logo ${brand.name}`}>
+  <span class="brand-logo-emblem" aria-hidden="true">{initials}</span>
+  <span class="brand-logo-name">{brand.name}</span>
+</span>

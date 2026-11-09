@@ -26,6 +26,13 @@ Route hãng đầy đủ `/sosanhxe/hang/hyundai/` và route mẫu xe cũ `/sosa
 
 GitHub Pages project site hiện được phục vụ tại `https://techmely.github.io/sosanhxe/`. Muốn dùng `/sosanhxehang/` phải đổi tên repository thành `sosanhxehang` hoặc cấu hình custom domain; chỉ đổi `base` trong Astro là không đủ.
 
+## SEO và nhận diện
+
+- Logo XeScope, favicon và ảnh chia sẻ mạng xã hội nằm trong `public/`.
+- Mỗi trang có title, description, canonical URL, Open Graph, Twitter Card và dữ liệu có cấu trúc JSON-LD.
+- `sitemap.xml` và `robots.txt` được sinh tự động khi build, luôn dùng đúng base path của GitHub Pages.
+- Logo hãng được hiển thị bằng các brand mark SVG nội bộ, không phụ thuộc ảnh hotlink từ website bên thứ ba.
+
 ## Test
 
 ```bash

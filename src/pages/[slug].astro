@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import BrandLogo from '../components/BrandLogo.astro';
 import { BRAND_LIST, MODEL_LIST, getBrand } from '../lib/data';
 import { formatVnd } from '../lib/format';
 
@@ -22,11 +23,26 @@ const brand = model ? getBrand(model.brand_id) : undefined;
 ---
 
 {brandData ? (
-  <BaseLayout title={`Hãng ${brandData.name} | XeScope`}>
+  <BaseLayout
+    title={`${brandData.name}: giá xe và các mẫu xe | XeScope`}
+    description={`Tra cứu giá xe ${brandData.name}, phiên bản đang bán, phân khúc và thông tin tham khảo tại Việt Nam.`}
+    structuredData={[{
+      '@context': 'https://schema.org',
+      '@type': 'Brand',
+      name: brandData.name,
+      url: new URL(`${import.meta.env.BASE_URL}${brandData.id}`, Astro.site),
+      sameAs: brandData.official_site,
+    }]}
+  >
     <div class="page-heading">
       <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Tất cả hãng xe</a>
+      <BrandLogo brand={brandData} size="lg" />
       <h1>{brandData.name}</h1>
       <p>{brandData.distributor_vn} · {brandData.country}</p>
+    </div>
+    <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-600">
+      <span class="status-pill">{MODEL_LIST.filter((item) => item.brand_id === brandData.id).length} mẫu xe tham khảo</span>
+      <a class="font-semibold text-blue-700 underline-offset-4 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a>
     </div>
     <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
       {MODEL_LIST.filter((item) => item.brand_id === brandData.id).map((brandModel) => (
@@ -39,7 +55,20 @@ const brand = model ? getBrand(model.brand_id) : undefined;
     </div>
   </BaseLayout>
 ) : (
-  <BaseLayout title={`Giá xe ${model!.name} | XeScope`}>
+  <BaseLayout
+    title={`${model!.name}: giá, phiên bản và thông số | XeScope`}
+    description={`Tra cứu giá ${model!.name}, các phiên bản, năm sản xuất và thông số tham khảo tại Việt Nam.`}
+    ogType="article"
+    structuredData={[{
+      '@context': 'https://schema.org',
+      '@type': 'Vehicle',
+      name: model!.name,
+      brand: { '@type': 'Brand', name: brand?.name },
+      vehicleConfiguration: model!.segment_label,
+      fuelType: model!.powertrain_types.join(', '),
+      url: new URL(`${import.meta.env.BASE_URL}${model!.id}`, Astro.site),
+    }]}
+  >
     <div class="page-heading">
       <a class="eyebrow-link" href={`${import.meta.env.BASE_URL}${brand ? brand.id : ''}`}>← {brand?.name ?? 'Hãng xe'}</a>
       <h1>{model!.name}</h1>

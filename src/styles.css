@@ -50,26 +50,86 @@ a {
 .brand-mark {
   display: inline-flex;
   align-items: center;
+  min-width: 150px;
+}
+
+.app-logo {
+  display: inline-flex;
+  align-items: center;
   gap: 10px;
+}
+
+.app-logo-mark {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 8px 12px rgba(23, 105, 224, 0.2));
+}
+
+.app-logo-wordmark {
+  color: var(--ink);
   font-size: 1.18rem;
   font-weight: 800;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.05em;
 }
 
-.brand-mark-icon {
-  display: grid;
-  width: 34px;
-  height: 34px;
-  place-items: center;
-  border-radius: 11px;
-  background: var(--blue);
-  color: white;
-  font-weight: 800;
-  box-shadow: 0 8px 18px rgba(23, 105, 224, 0.24);
-}
-
-.brand-mark-accent {
+.app-logo-wordmark span {
   color: var(--blue);
+}
+
+.app-logo--compact .app-logo-mark {
+  width: 28px;
+  height: 28px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  color: var(--brand-accent);
+}
+
+.brand-logo--sm {
+  justify-content: center;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 74px;
+}
+
+.brand-logo--lg {
+  width: max-content;
+  margin-top: 20px;
+}
+
+.brand-logo-emblem {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: var(--brand-soft);
+  color: var(--brand-accent);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.brand-logo--lg .brand-logo-emblem {
+  width: 64px;
+  height: 64px;
+  font-size: 1rem;
+}
+
+.brand-logo-name {
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.brand-logo--lg .brand-logo-name {
+  font-size: 1rem;
 }
 
 .nav-links {
@@ -117,6 +177,10 @@ a {
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 800;
   letter-spacing: -0.055em;
+}
+
+.page-heading > .brand-logo + h1 {
+  margin-top: 16px;
 }
 
 .page-heading p {

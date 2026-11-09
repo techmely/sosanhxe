@@ -1,0 +1,17 @@
+---
+const { compact = false } = Astro.props;
+---
+
+<span class:list={['app-logo', { 'app-logo--compact': compact }]} aria-label="XeScope">
+  <svg class="app-logo-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
+    <defs>
+      <linearGradient id="xescope-logo-gradient" x1="5" x2="43" y1="5" y2="43" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#2f86ff" />
+        <stop offset="1" stop-color="#1552c8" />
+      </linearGradient>
+    </defs>
+    <rect width="48" height="48" rx="15" fill="url(#xescope-logo-gradient)" />
+    <path d="m14 14 8.5 10L14 34M34 14l-8.5 10L34 34M22.5 24h3" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" />
+  </svg>
+  {!compact && <span class="app-logo-wordmark">Xe<span>Scope</span></span>}
+</span>
