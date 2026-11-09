@@ -1,6 +1,34 @@
 ---
 import '../styles.css';
-const { title = 'XeScope', description = 'Phân tích và so sánh xe ô tô tại Việt Nam' } = Astro.props;
+import AppLogo from '../components/AppLogo.astro';
+
+const {
+  title = 'XeScope | So sánh xe ô tô tại Việt Nam',
+  description = 'Tra cứu giá xe, phiên bản, thông số và chi phí lăn bánh tại Việt Nam với dữ liệu minh bạch.',
+  ogType = 'website',
+  structuredData = [],
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site);
+const socialImage = new URL('og-image.svg', siteUrl);
+const defaultStructuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'XeScope',
+    url: siteUrl,
+    logo: new URL('favicon.svg', siteUrl).href,
+    description: 'Nền tảng tra cứu và so sánh xe ô tô tại Việt Nam.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'XeScope',
+    url: siteUrl,
+    inLanguage: 'vi-VN',
+  },
+  ...structuredData,
+];
 ---
 
 <html lang="vi">
@@ -9,18 +37,31 @@ const { title = 'XeScope', description = 'Phân tích và so sánh xe ô tô t�
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta name="theme-color" content="#1552c8" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:site_name" content="XeScope" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:alt" content="XeScope - Tra cứu và so sánh xe ô tô" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+    <link rel="alternate" href={canonical} hreflang="vi-VN" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    {defaultStructuredData.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
   </head>
   <body>
     <header class="site-header">
       <nav class="site-nav">
-        <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}>
-          <span class="brand-mark-icon">X</span>
-          <span>Xe<span class="brand-mark-accent">Scope</span></span>
-        </a>
+        <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}><AppLogo /></a>
         <div class="nav-links">
           <a href={`${import.meta.env.BASE_URL}bang-gia`}>Bảng giá</a>
           <a href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh</a>
@@ -33,7 +74,7 @@ const { title = 'XeScope', description = 'Phân tích và so sánh xe ô tô t�
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
-        <span>XeScope · Dữ liệu minh bạch, dễ so sánh</span>
+        <div><AppLogo compact /><p class="mt-2">Dữ liệu minh bạch, dễ so sánh xe tại Việt Nam.</p></div>
         <a href={`${import.meta.env.BASE_URL}phuong-phap`}>Phương pháp & nguồn</a>
       </div>
     </footer>

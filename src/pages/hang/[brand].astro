@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import BrandLogo from '../../components/BrandLogo.astro';
 import { BRAND_LIST, getModelsByBrand } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -14,11 +15,26 @@ if (!brandData) {
 }
 ---
 
-<BaseLayout title={`Hãng ${brandData.name} | XeScope`}>
+<BaseLayout
+  title={`${brandData.name}: giá xe và các mẫu xe | XeScope`}
+  description={`Tra cứu giá xe ${brandData.name}, phiên bản đang bán, phân khúc và thông tin tham khảo tại Việt Nam.`}
+  structuredData={[{
+    '@context': 'https://schema.org',
+    '@type': 'Brand',
+    name: brandData.name,
+    url: new URL(`${import.meta.env.BASE_URL}hang/${brandData.id}`, Astro.site),
+    sameAs: brandData.official_site,
+  }]}
+>
   <div class="page-heading">
     <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Tất cả hãng xe</a>
+    <BrandLogo brand={brandData} size="lg" />
     <h1>{brandData.name}</h1>
     <p>{brandData.distributor_vn} · {brandData.country}</p>
+  </div>
+  <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-600">
+    <span class="status-pill">{models.length} mẫu xe tham khảo</span>
+    <a class="font-semibold text-blue-700 underline-offset-4 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a>
   </div>
   <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
     {models.map((model) => (
