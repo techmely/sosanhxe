@@ -235,15 +235,15 @@
       ],
       "images": [
         {
-          "url_local": "img/suzuki/suzuki-jimny/2025/232ac1aa9047c61a-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Suzuki_Jimny%2C_Iceland%2C_20230430_1704_3701.jpg/1280px-Suzuki_Jimny%2C_Iceland%2C_20230430_1704_3701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny,_Iceland,_20230430_1704_3701.jpg",
-          "credit": "Jakub Hałun / CC BY-SA 4.0",
+          "url_local": "img/suzuki/suzuki-jimny/2025/1064a1d36fa57730-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/SUZUKI_JIMNY_%28JB23_JB33_JB43_JB53%29_China_%2814%29.jpg/1280px-SUZUKI_JIMNY_%28JB23_JB33_JB43_JB53%29_China_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:SUZUKI_JIMNY_(JB23_JB33_JB43_JB53)_China_(14).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
           "width": 1200,
-          "height": 801,
+          "height": 1016,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

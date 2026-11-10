@@ -19,7 +19,19 @@
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
-      "images": [],
+      "images": [
+        {
+          "url_local": "img/kia/kia-morning/2024/c0a758c0e654a305-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kia_Morning_JA_2025-03-14.jpg/1280px-Kia_Morning_JA_2025-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_Morning_JA_2025-03-14.jpg",
+          "credit": "Treeinkr / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 675,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ],
       "variants": [
         {
           "id": "kia-morning-2024",

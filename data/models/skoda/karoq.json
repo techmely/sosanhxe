@@ -247,15 +247,15 @@
       ],
       "images": [
         {
-          "url_local": "img/skoda/skoda-karoq/2025/858259b581b0ffba-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Skoda_Karoq_Facelift_1X7A0318.jpg/1280px-Skoda_Karoq_Facelift_1X7A0318.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Skoda_Karoq_Facelift_1X7A0318.jpg",
-          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "url_local": "img/skoda/skoda-karoq/2025/2c792db9c45430f3-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Skoda_Karoq_%E2%80%93_f_18042025.jpg/1280px-Skoda_Karoq_%E2%80%93_f_18042025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Skoda_Karoq_%E2%80%93_f_18042025.jpg",
+          "credit": "© M 93 / CC BY-SA 3.0 de",
           "width": 1200,
-          "height": 683,
+          "height": 664,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2025
         }
       ]
     }

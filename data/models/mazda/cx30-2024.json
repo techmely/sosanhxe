@@ -235,15 +235,15 @@
       ],
       "images": [
         {
-          "url_local": "img/mazda/mazda-cx30-2024/2024/7c888cb5866c941c-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2020_Mazda_CX30_02-15-2020.jpg/1280px-2020_Mazda_CX30_02-15-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX30_02-15-2020.jpg",
-          "credit": "SsmIntrigue / CC BY-SA 4.0",
+          "url_local": "img/mazda/mazda-cx30-2024/2024/74a01c8266d1be20-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mazda_CX30_2.0_M_HEV_Hybrid_2025.jpg/1280px-Mazda_CX30_2.0_M_HEV_Hybrid_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mazda_CX30_2.0_M_HEV_Hybrid_2025.jpg",
+          "credit": "Captainmorlypogi1959 / CC BY-SA 4.0",
           "width": 1200,
-          "height": 638,
+          "height": 900,
           "type": "exterior",
           "color_name": null,
-          "year": 2020
+          "year": 2025
         }
       ]
     }

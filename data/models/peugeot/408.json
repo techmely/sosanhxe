@@ -371,15 +371,15 @@
       ],
       "images": [
         {
-          "url_local": "img/peugeot/peugeot-408/2024/d8de9d14d6bdd6a7-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Peugeot_408_%28crossover%29_1X7A7195.jpg/1280px-Peugeot_408_%28crossover%29_1X7A7195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Peugeot_408_(crossover)_1X7A7195.jpg",
-          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "url_local": "img/peugeot/peugeot-408/2024/7c7b16e198a55a9b-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Peugeot_408_PureTech_130_%282025%29_%2855076659188%29.jpg/1280px-Peugeot_408_PureTech_130_%282025%29_%2855076659188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Peugeot_408_PureTech_130_(2025)_(55076659188).jpg",
+          "credit": "Charles from Port Chester, New York / CC0",
           "width": 1200,
-          "height": 688,
+          "height": 822,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

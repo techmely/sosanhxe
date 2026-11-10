@@ -235,15 +235,15 @@
       ],
       "images": [
         {
-          "url_local": "img/volkswagen/volkswagen-virtus/2025/1b6ef76d130b3285-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Volkswagen_Virtus_Topline_front_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_front_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Virtus_Topline_front_20230520.jpg",
-          "credit": "Dairokkan9 / CC BY-SA 4.0",
+          "url_local": "img/volkswagen/volkswagen-virtus/2025/e2bcbad5053a0c96-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Volkswagen_Virtus_1.6_MSi_Trendline_2023_%2854992007987%29.jpg/1280px-Volkswagen_Virtus_1.6_MSi_Trendline_2023_%2854992007987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Virtus_1.6_MSi_Trendline_2023_(54992007987).jpg",
+          "credit": "RL GNZLZ / CC BY-SA 4.0",
           "width": 1200,
-          "height": 675,
+          "height": 676,
           "type": "exterior",
           "color_name": null,
-          "year": 2023
+          "year": 2025
         }
       ]
     }

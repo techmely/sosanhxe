@@ -701,15 +701,15 @@
       ],
       "images": [
         {
-          "url_local": "img/kia/kia-carens/2025/7cf3f4e7a4d9fe03-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kia_Carens_2024_Model.jpg/1280px-Kia_Carens_2024_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_Carens_2024_Model.jpg",
-          "credit": "Ganesh Mohan T / CC BY-SA 4.0",
+          "url_local": "img/kia/kia-carens/2025/877ccbbff1e3f112-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/KIA_CARENS_%28RP%29_China_%287%29.jpg/1280px-KIA_CARENS_%28RP%29_China_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:KIA_CARENS_(RP)_China_(7).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
           "width": 1200,
-          "height": 900,
+          "height": 706,
           "type": "exterior",
           "color_name": null,
-          "year": 2024
+          "year": 2026
         }
       ]
     }

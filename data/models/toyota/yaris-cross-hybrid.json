@@ -341,15 +341,15 @@
       ],
       "images": [
         {
-          "url_local": "img/toyota/toyota-yaris-cross-hybrid/2024/ebf8806ee9a08830-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Toyota_Yaris_Cross_Hybrid_%28XP210%29_1X7A1848.jpg/1280px-Toyota_Yaris_Cross_Hybrid_%28XP210%29_1X7A1848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_Hybrid_(XP210)_1X7A1848.jpg",
-          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "url_local": "img/toyota/toyota-yaris-cross-hybrid/2024/32061bf666b1a8a6-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg/1280px-2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg",
+          "credit": "TTTNIS / CC0",
           "width": 1200,
-          "height": 684,
+          "height": 553,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

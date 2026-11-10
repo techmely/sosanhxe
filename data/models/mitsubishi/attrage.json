@@ -19,7 +19,19 @@
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
-      "images": [],
+      "images": [
+        {
+          "url_local": "img/mitsubishi/mitsubishi-attrage/2024/b583cc7ca6235faf-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mitsubishi_Attrage_%2854415081898%29.jpg/1280px-Mitsubishi_Attrage_%2854415081898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Attrage_(54415081898).jpg",
+          "credit": "Jason Lawrence from New York / CC BY 2.0",
+          "width": 1200,
+          "height": 900,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ],
       "variants": [
         {
           "id": "mitsubishi-attrage-2024",

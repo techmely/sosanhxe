@@ -59,7 +59,7 @@ test('model page: variants, specs accordion, empty-state gallery and report link
   await page.goto('toyota-corolla-cross/');
   await expect(page.getByRole('heading', { level: 1, name: 'Toyota Corolla Cross' })).toBeVisible();
   await expect(page.locator('.model-hero img')).toBeVisible();
-  await page.goto('toyota-camry-hybrid/');
+  await page.goto('toyota-innova-hev/');
   await expect(page.getByText('Chưa có ảnh cho dòng xe này')).toBeVisible();
   await page.goto('toyota-corolla-cross/');
   await expect(page.getByRole('cell', { name: /860\.000\.000/ })).toBeVisible();

@@ -359,15 +359,15 @@
       ],
       "images": [
         {
-          "url_local": "img/lexus/lexus-rx350/2025/69657791013c4823-1200.webp",
-          "url_original": "https://upload.wikimedia.org/wikipedia/commons/1/14/2022_Lexus_RX350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "source_page": "https://commons.wikimedia.org/wiki/File:2022_Lexus_RX350.jpg",
-          "credit": "Throwawayacc222 / CC0",
-          "width": 1145,
-          "height": 615,
+          "url_local": "img/lexus/lexus-rx350/2025/fa9905f5de295161-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lexus_RX350_%28AL20%29_Washington_DC_Metro_Area%2C_USA_%283%29.jpg/1280px-Lexus_RX350_%28AL20%29_Washington_DC_Metro_Area%2C_USA_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lexus_RX350_(AL20)_Washington_DC_Metro_Area,_USA_(3).jpg",
+          "credit": "OWS Photography / CC BY 4.0",
+          "width": 1200,
+          "height": 800,
           "type": "exterior",
           "color_name": null,
-          "year": 2022
+          "year": 2025
         }
       ]
     }

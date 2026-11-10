@@ -247,15 +247,15 @@
       ],
       "images": [
         {
-          "url_local": "img/toyota/toyota-wigo/2025/ee490f86b4032d91-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Toyota_Wigo_1.0_E_%2820221126%29.jpg/1280px-Toyota_Wigo_1.0_E_%2820221126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Wigo_1.0_E_(20221126).jpg",
+          "url_local": "img/toyota/toyota-wigo/2025/a52a6f38e51e0f36-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Toyota_Wigo_B100LA_FL2_1.0_G_Silver_Metallic.jpg/1280px-Toyota_Wigo_B100LA_FL2_1.0_G_Silver_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Wigo_B100LA_FL2_1.0_G_Silver_Metallic.jpg",
           "credit": "Ethan Llamas / CC BY-SA 4.0",
           "width": 1200,
-          "height": 704,
+          "height": 675,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

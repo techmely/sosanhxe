@@ -135,15 +135,15 @@
       ],
       "images": [
         {
-          "url_local": "img/bmw/bmw-z4/2025/8f470b9aca3cd714-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/BMW_G29_Z4_M40i_%28Facelift%29_1X7A6946.jpg/1280px-BMW_G29_Z4_M40i_%28Facelift%29_1X7A6946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_(Facelift)_1X7A6946.jpg",
-          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "url_local": "img/bmw/bmw-z4/2025/290425a88c819dce-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2011_BMW_Z4_23i_sDrive_M_Sport_9.jpg/1280px-2011_BMW_Z4_23i_sDrive_M_Sport_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2011_BMW_Z4_23i_sDrive_M_Sport_9.jpg",
+          "credit": "Calreyn88 / CC BY-SA 4.0",
           "width": 1200,
-          "height": 592,
+          "height": 900,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2025
         }
       ]
     }

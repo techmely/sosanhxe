@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mazda/mazda-cx-30/2025/10b99db1bf8cac63-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2024_Mazda_CX-30_Select_in_Platinum_Quartz%2C_front_left.jpg/1280px-2024_Mazda_CX-30_Select_in_Platinum_Quartz%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-30_Select_in_Platinum_Quartz,_front_left.jpg",
+          "credit": "Mr.choppers / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 734,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2026
+        }
+      ]
     }
   ]
 }

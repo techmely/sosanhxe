@@ -135,15 +135,15 @@
       ],
       "images": [
         {
-          "url_local": "img/subaru/subaru-brz/2024/f696744a790600e0-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Subaru_BRZ_%2C_Toronto.jpg/1280px-Subaru_BRZ_%2C_Toronto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_,_Toronto.jpg",
-          "credit": "Fabian Roudra Baroi / CC BY-SA 4.0",
+          "url_local": "img/subaru/subaru-brz/2024/53b5e0cf0618e047-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/SUBARU_BRZ_%28ZN6%2CZC6%29_China_%289%29.jpg/1280px-SUBARU_BRZ_%28ZN6%2CZC6%29_China_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:SUBARU_BRZ_(ZN6,ZC6)_China_(9).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
           "width": 1200,
-          "height": 800,
+          "height": 483,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

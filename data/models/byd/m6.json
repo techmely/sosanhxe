@@ -127,7 +127,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/byd/byd-m6/2025/1e6d0f2fea2f2b52-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2026_BYD_M6_Cross_DM-i_Advanced_%28Indonesia%29_rear_view.jpg/1280px-2026_BYD_M6_Cross_DM-i_Advanced_%28Indonesia%29_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2026_BYD_M6_Cross_DM-i_Advanced_(Indonesia)_rear_view.jpg",
+          "credit": "Andra Febrian / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 720,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2026
+        }
+      ]
     }
   ]
 }

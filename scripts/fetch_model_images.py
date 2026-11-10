@@ -3,7 +3,8 @@
 Only CC0 / public domain / CC BY / CC BY-SA files are accepted; author, licence and the Commons page are
 stored on the image record (credit + source_page) and shown in the gallery. The file title must contain the
 model's name so a Vios page never gets a Yaris photo. Images go through crawler.core.images (WebP 1200/400, no EXIF).
-Usage: python -m scripts.fetch_model_images [--limit N] [--force]
+Usage: python -m scripts.fetch_model_images [--limit N] [--force | --upgrade]
+--upgrade replaces an existing photo only when a free photo taken in 2022 or later (and newer than the current one) exists.
 """
 from __future__ import annotations
 
@@ -19,10 +20,12 @@ from pathlib import Path
 from crawler.core.images import process_image
 
 ROOT = Path(__file__).resolve().parents[1]
+MIN_NEW_YEAR = 2022
+ONLY = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else set()
 API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "SoSanhXe/1.0 (https://github.com/techmely/sosanhxe; image attribution kept per file)"}
 OK_LICENSE = re.compile(r"^(cc0|public domain|pd|cc[- ]by(?:[- ]sa)?[- ]?\d?(?:\.\d)?)", re.I)
-BAD_TITLE = re.compile(r"\b(?:concept|prototype|render|miniature|model car|toy|autonomous|interior|dashboard|engine|logo|badge|emblem|wheel|steering|seat|cockpit|tail ?light|headlight|diagram|brochure|poster|screenshot|key|sales|chassis|nội thất)\b", re.I)
+BAD_TITLE = re.compile(r"\b(?:concept|prototype|render|miniature|model car|toy|autonomous|interior|dashboard|engine|logo|badge|emblem|wheel|steering|seat|cockpit|tail ?light|headlight|diagram|brochure|poster|screenshot|key|sales|chassis|nội thất|interieur|innenraum|ambulance|polizei|police|taxi|rückansicht|finanzpolizei)\b", re.I)
 
 
 def call(**params) -> dict:
@@ -48,11 +51,27 @@ def tokens_ok(title: str, model_name: str, brand_name: str) -> bool:
     return norm(brand_name.split()[0]) in "".join(words) and not (after and after[0] in extra_variant and after[0] not in wanted)
 
 
-def find(model_name: str, brand_name: str) -> dict | None:
-    r = call(action="query", generator="search", gsrsearch=f"{model_name} filetype:bitmap", gsrnamespace=6, gsrlimit=12,
-             prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=1200)
-    pages = sorted((r.get("query", {}).get("pages") or {}).values(), key=lambda p: p.get("index", 99))
-    for p in pages:
+def photo_year(meta: dict, title: str) -> int | None:
+    """Year the photo was taken (EXIF/upload date from Commons metadata), falling back to a year in the title."""
+    for key in ("DateTimeOriginal", "DateTime"):
+        m = re.search(r"\b(20[0-3]\d|19\d\d)\b", re.sub(r"<[^>]+>", "", meta.get(key, {}).get("value", "")))
+        if m:
+            return int(m.group(1))
+    m = re.search(r"\b(20[0-3]\d)\b", title)
+    return int(m.group(1)) if m else None
+
+
+def find(model_name: str, brand_name: str, min_year: int = 0) -> dict | None:
+    """Best free exterior photo; among valid candidates the most recent one wins (needs a known date >= min_year)."""
+    seen: dict[str, dict] = {}
+    for q in (model_name, f"{model_name} 2025", f"{model_name} 2024", f"{model_name} 2023"):
+        r = call(action="query", generator="search", gsrsearch=f"{q} filetype:bitmap", gsrnamespace=6, gsrlimit=30,
+                 prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=1200)
+        for p in (r.get("query", {}).get("pages") or {}).values():
+            seen.setdefault(p["title"], p)
+        time.sleep(0.5)
+    best = None
+    for p in seen.values():
         info = (p.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata", {})
         lic = meta.get("LicenseShortName", {}).get("value", "")
@@ -60,14 +79,17 @@ def find(model_name: str, brand_name: str) -> dict | None:
         if (info.get("mime") not in {"image/jpeg", "image/png"} or not OK_LICENSE.match(lic) or BAD_TITLE.search(title)
                 or not tokens_ok(title, model_name, brand_name) or info.get("width", 0) < 1000 or info.get("width", 0) < info.get("height", 1)):
             continue
-        artist = re.sub(r"<[^>]+>", "", unescape(meta.get("Artist", {}).get("value", ""))).strip() or "Unknown author"
-        year_m = re.search(r"\b(20[0-2]\d)\b", title)
-        return {"thumb": info["thumburl"], "page": info["descriptionurl"], "credit": f"{artist[:80]} / {lic}", "title": title,
-                "year": int(year_m.group(1)) if year_m else None}
-    return None
+        year = photo_year(meta, title)
+        if min_year and (year is None or year < min_year):
+            continue
+        key = (year or 0, info.get("width", 0))
+        if best is None or key > best[0]:
+            artist = re.sub(r"<[^>]+>", "", unescape(meta.get("Artist", {}).get("value", ""))).strip() or "Unknown author"
+            best = (key, {"thumb": info["thumburl"], "page": info["descriptionurl"], "credit": f"{artist[:80]} / {lic}", "title": title, "year": year})
+    return best[1] if best else None
 
 
-def main(limit: int | None, force: bool) -> int:
+def main(limit: int | None, force: bool, upgrade: bool = False) -> int:
     brands = {b["id"]: b["name"] for b in json.loads((ROOT / "data" / "brands.json").read_text(encoding="utf-8"))}
     paths = sorted((ROOT / "data" / "models").glob("*/*.json"))
     done = missing = 0
@@ -75,10 +97,15 @@ def main(limit: int | None, force: bool) -> int:
         if limit and done + missing >= limit:
             break
         model = json.loads(path.read_text(encoding="utf-8"))
-        if not force and any(y["images"] for y in model["model_years"]):
+        if ONLY and model["id"] not in ONLY:
+            continue
+        current = next((i for y in model["model_years"] for i in y["images"]), None)
+        if current and not (force or upgrade):
             continue
         try:
-            hit = find(model["name"], brands[model["brand_id"]])
+            # upgrade: only replace when a photo taken in MIN_NEW_YEAR or later (and newer than the current one) exists
+            floor = max(MIN_NEW_YEAR, (current.get("year") or 0) + 1) if current and upgrade else 0
+            hit = find(model["name"], brands[model["brand_id"]], floor)
             if not hit:
                 missing += 1
                 print(f"- {model['id']}: no suitable free photo")
@@ -91,6 +118,8 @@ def main(limit: int | None, force: bool) -> int:
             continue
         year_entry = model["model_years"][0]
         out = process_image(data, ROOT / "public", model["brand_id"], model["id"], year_entry["year"])
+        for y in model["model_years"]:
+            y["images"] = []
         year_entry["images"] = [{
             "url_local": out["url_local"], "url_original": hit["thumb"], "source_page": hit["page"], "credit": hit["credit"],
             "width": out["width"], "height": out["height"], "type": "exterior", "color_name": None, "year": hit["year"],
@@ -105,4 +134,4 @@ def main(limit: int | None, force: bool) -> int:
 
 if __name__ == "__main__":
     lim = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
-    sys.exit(main(lim, "--force" in sys.argv))
+    sys.exit(main(lim, "--force" in sys.argv, "--upgrade" in sys.argv))

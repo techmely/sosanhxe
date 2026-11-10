@@ -247,15 +247,15 @@
       ],
       "images": [
         {
-          "url_local": "img/bmw/bmw-x7/2024/31ecf6dd454d3f1f-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/BMW_G07_X7_M60i_DSC_8564.jpg/1280px-BMW_G07_X7_M60i_DSC_8564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_G07_X7_M60i_DSC_8564.jpg",
-          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "url_local": "img/bmw/bmw-x7/2024/0f7db36670f64ffe-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2025_BMW_X7_xDrive40d_3.0_M-Sport_facelift_front.jpg/1280px-2025_BMW_X7_xDrive40d_3.0_M-Sport_facelift_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2025_BMW_X7_xDrive40d_3.0_M-Sport_facelift_front.jpg",
+          "credit": "LuvsMG481 / CC BY-SA 4.0",
           "width": 1200,
-          "height": 689,
+          "height": 592,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }

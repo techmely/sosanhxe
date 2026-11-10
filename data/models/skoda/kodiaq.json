@@ -247,15 +247,15 @@
       ],
       "images": [
         {
-          "url_local": "img/skoda/skoda-kodiaq/2025/814b8353231ed924-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Skoda_Kodiaq_Facelift_1X7A6163.jpg/1280px-Skoda_Kodiaq_Facelift_1X7A6163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_Facelift_1X7A6163.jpg",
-          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "url_local": "img/skoda/skoda-kodiaq/2025/d613a181b5d4cc41-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Skoda_Kodiaq_1.5_TSI_iV_Selection_%28II%29_%E2%80%93_f_01032025.jpg/1280px-Skoda_Kodiaq_1.5_TSI_iV_Selection_%28II%29_%E2%80%93_f_01032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_1.5_TSI_iV_Selection_(II)_%E2%80%93_f_01032025.jpg",
+          "credit": "© M 93 / CC BY-SA 3.0 de",
           "width": 1200,
-          "height": 702,
+          "height": 645,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2025
         }
       ]
     }

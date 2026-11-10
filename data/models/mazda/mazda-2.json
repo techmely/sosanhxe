@@ -593,7 +593,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mazda/mazda-2/2024/b71023baefd10338-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/MAZDA_CX-3_China_%282%29.jpg/1280px-MAZDA_CX-3_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:MAZDA_CX-3_China_(2).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 682,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
     }
   ]
 }

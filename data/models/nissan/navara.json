@@ -358,15 +358,15 @@
       ],
       "images": [
         {
-          "url_local": "img/nissan/nissan-navara/2026/0a587e7331afd36a-1200.webp",
-          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/20200512_Nissan_Navara_02.jpg/1280px-20200512_Nissan_Navara_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source_page": "https://commons.wikimedia.org/wiki/File:20200512_Nissan_Navara_02.jpg",
-          "credit": "Kahvilokki / CC0",
+          "url_local": "img/nissan/nissan-navara/2026/c9e0dce57d73e327-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2026_Nissan_Navara_ST-X_Dual_Cab_4x4_%28Australia%29_rear_view.png/1280px-2026_Nissan_Navara_ST-X_Dual_Cab_4x4_%28Australia%29_rear_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Navara_ST-X_Dual_Cab_4x4_(Australia)_rear_view.png",
+          "credit": "carsales / CC BY 3.0",
           "width": 1200,
-          "height": 675,
+          "height": 720,
           "type": "exterior",
           "color_name": null,
-          "year": null
+          "year": 2026
         }
       ]
     }
