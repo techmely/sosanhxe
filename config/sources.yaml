@@ -21,3 +21,4 @@
 - { id: official-gac-18, domain: gacmotor.vn, allowed: true, kind: official }
 - { id: wayback, domain: web.archive.org, allowed: true, kind: archive }
 - { id: aseancap, domain: aseancap.org, allowed: true, kind: safety }
+- { id: giaxeoto, domain: giaxeoto.vn, allowed: true, kind: aggregator }  # robots.txt Allow: / (checked 2026-11-10); facts only, link back to source
