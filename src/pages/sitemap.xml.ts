@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { BRAND_LIST, MODEL_LIST } from '../lib/data';
+import { BRAND_LIST, MODEL_LIST, getSegments } from '../lib/data';
 
 const paths = [
   '',
@@ -9,10 +9,17 @@ const paths = [
   'tim-xe',
   'tinh-gia-lan-banh',
   'phuong-phap',
-  ...BRAND_LIST.flatMap((brand) => [brand.id, `hang/${brand.id}`]),
+  'nguon-anh',
+  'xe-dien',
+  'an-toan',
+  'ban-chay',
+  'trieu-hoi',
+  'xep-hang',
+  'bang-gia/lich-su',
+  ...BRAND_LIST.map((brand) => brand.id),
+  ...getSegments().map((s) => `phan-khuc/${s.id}`),
   ...MODEL_LIST.flatMap((model) => [
     model.id,
-    `xe/${model.id}`,
     ...model.model_years.flatMap((year) => year.variants.map((variant) => `xe/${model.id}/${year.year}/${variant.id}`)),
   ]),
 ];

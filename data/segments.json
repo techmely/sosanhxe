@@ -1,5 +1,50 @@
 [
-  {"id": "sedan-hang-b", "label": "Sedan hạng B", "segment": "B", "body_type": "sedan"},
-  {"id": "suv-hang-b", "label": "SUV hạng B", "segment": "B", "body_type": "suv"},
-  {"id": "suv-hang-c", "label": "SUV hạng C", "segment": "C", "body_type": "suv"}
+  {
+    "id": "cuv-hang-c",
+    "label": "CUV hạng C",
+    "segment": "C",
+    "body_type": "cuv"
+  },
+  {
+    "id": "hatchback-hang-c",
+    "label": "Hatchback hạng C",
+    "segment": "C",
+    "body_type": "hatchback"
+  },
+  {
+    "id": "mpv-hang-b",
+    "label": "MPV hạng B",
+    "segment": "B",
+    "body_type": "mpv"
+  },
+  {
+    "id": "pickup-hang-d",
+    "label": "Bán tải hạng D",
+    "segment": "D",
+    "body_type": "pickup"
+  },
+  {
+    "id": "sedan-hang-b",
+    "label": "Sedan hạng B",
+    "segment": "B",
+    "body_type": "sedan"
+  },
+  {
+    "id": "suv-hang-a",
+    "label": "SUV hạng A",
+    "segment": "A",
+    "body_type": "suv"
+  },
+  {
+    "id": "suv-hang-b",
+    "label": "SUV hạng B",
+    "segment": "B",
+    "body_type": "suv"
+  },
+  {
+    "id": "suv-hang-c",
+    "label": "SUV hạng C",
+    "segment": "C",
+    "body_type": "suv"
+  }
 ]

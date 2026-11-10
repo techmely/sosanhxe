@@ -7,7 +7,10 @@
   "segment_label": "SUV hạng C",
   "origin": "CBU",
   "origin_country": "Thái Lan",
-  "powertrain_types": ["ice", "hev"],
+  "powertrain_types": [
+    "ice",
+    "hev"
+  ],
   "status": "on_sale",
   "model_years": [
     {
@@ -25,14 +28,17 @@
           "price_source_url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
           "promotion_note": null,
           "specs": {
-            "transmission": { "type": "CVT", "gears": null }
+            "transmission": {
+              "type": "CVT",
+              "gears": null
+            }
           },
           "sources": [
             {
               "field_group": "price",
               "url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
               "crawled_at": "2026-11-01",
-              "method": "html"
+              "method": "manual"
             }
           ]
         },
@@ -45,14 +51,17 @@
           "price_source_url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
           "promotion_note": null,
           "specs": {
-            "transmission": { "type": "eCVT", "gears": null }
+            "transmission": {
+              "type": "eCVT",
+              "gears": null
+            }
           },
           "sources": [
             {
               "field_group": "price",
               "url": "https://www.toyota.com.vn/o-to/toyota-corolla-cross",
               "crawled_at": "2026-11-01",
-              "method": "html"
+              "method": "manual"
             }
           ]
         }

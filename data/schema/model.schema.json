@@ -1,0 +1,1427 @@
+{
+  "$defs": {
+    "Chassis": {
+      "additionalProperties": false,
+      "properties": {
+        "platform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Platform"
+        },
+        "construction": {
+          "anyOf": [
+            {
+              "enum": [
+                "unibody",
+                "body_on_frame"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Construction"
+        },
+        "suspension_front": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Suspension Front"
+        },
+        "suspension_rear": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Suspension Rear"
+        },
+        "brakes_front": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Brakes Front"
+        },
+        "brakes_rear": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Brakes Rear"
+        },
+        "steering": {
+          "anyOf": [
+            {
+              "enum": [
+                "EPS",
+                "HPS"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Steering"
+        }
+      },
+      "title": "Chassis",
+      "type": "object"
+    },
+    "Comfort": {
+      "additionalProperties": false,
+      "properties": {
+        "screen_inch": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Screen Inch"
+        },
+        "apple_carplay": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Apple Carplay"
+        },
+        "android_auto": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Android Auto"
+        },
+        "sound_speakers": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sound Speakers"
+        },
+        "climate": {
+          "anyOf": [
+            {
+              "enum": [
+                "manual",
+                "auto",
+                "dual_zone"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Climate"
+        },
+        "sunroof": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sunroof"
+        },
+        "seat_material": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seat Material"
+        },
+        "power_driver_seat": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Power Driver Seat"
+        },
+        "ventilated_seats": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ventilated Seats"
+        },
+        "push_start": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Push Start"
+        }
+      },
+      "title": "Comfort",
+      "type": "object"
+    },
+    "Dimensions": {
+      "additionalProperties": false,
+      "properties": {
+        "length_mm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Length Mm"
+        },
+        "width_mm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width Mm"
+        },
+        "height_mm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height Mm"
+        },
+        "wheelbase_mm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wheelbase Mm"
+        },
+        "ground_clearance_mm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ground Clearance Mm"
+        },
+        "curb_weight_kg": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Curb Weight Kg"
+        },
+        "gross_weight_kg": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gross Weight Kg"
+        },
+        "turning_radius_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Turning Radius M"
+        },
+        "seats": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seats"
+        },
+        "trunk_l": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trunk L"
+        },
+        "fuel_tank_l": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fuel Tank L"
+        }
+      },
+      "title": "Dimensions",
+      "type": "object"
+    },
+    "Electric": {
+      "additionalProperties": false,
+      "properties": {
+        "motor_power_kw": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Motor Power Kw"
+        },
+        "motor_torque_nm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Motor Torque Nm"
+        },
+        "battery_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Battery Kwh"
+        },
+        "range_km": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Range Km"
+        },
+        "range_standard": {
+          "anyOf": [
+            {
+              "enum": [
+                "NEDC",
+                "WLTP",
+                "CLTC"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Range Standard"
+        },
+        "dc_fast_kw": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dc Fast Kw"
+        },
+        "ac_kw": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ac Kw"
+        },
+        "battery_lease_available": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Battery Lease Available"
+        }
+      },
+      "title": "Electric",
+      "type": "object"
+    },
+    "Engine": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Type"
+        },
+        "code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Code"
+        },
+        "displacement_cc": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Displacement Cc"
+        },
+        "cylinders": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cylinders"
+        },
+        "aspiration": {
+          "anyOf": [
+            {
+              "enum": [
+                "na",
+                "turbo"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aspiration"
+        },
+        "fuel": {
+          "anyOf": [
+            {
+              "enum": [
+                "xang",
+                "dau",
+                "dien",
+                "hybrid"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fuel"
+        },
+        "power_hp": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Power Hp"
+        },
+        "power_hp_original": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Power Hp Original"
+        },
+        "power_unit_original": {
+          "anyOf": [
+            {
+              "enum": [
+                "hp",
+                "ps",
+                "kw"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Power Unit Original"
+        },
+        "power_rpm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Power Rpm"
+        },
+        "torque_nm": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Torque Nm"
+        },
+        "torque_rpm": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Torque Rpm"
+        }
+      },
+      "title": "Engine",
+      "type": "object"
+    },
+    "FuelConsumption": {
+      "additionalProperties": false,
+      "properties": {
+        "combined": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Combined"
+        },
+        "urban": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Urban"
+        },
+        "extra_urban": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Extra Urban"
+        }
+      },
+      "title": "FuelConsumption",
+      "type": "object"
+    },
+    "Image": {
+      "additionalProperties": false,
+      "properties": {
+        "url_local": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url Local"
+        },
+        "url_original": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url Original"
+        },
+        "source_page": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Page"
+        },
+        "credit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Credit"
+        },
+        "width": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width"
+        },
+        "height": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height"
+        },
+        "type": {
+          "default": "exterior",
+          "enum": [
+            "exterior",
+            "interior",
+            "detail"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "color_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Color Name"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "title": "Image",
+      "type": "object"
+    },
+    "ModelYear": {
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "title": "Year",
+          "type": "integer"
+        },
+        "generation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generation"
+        },
+        "facelift": {
+          "default": false,
+          "title": "Facelift",
+          "type": "boolean"
+        },
+        "launch_date_vn": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Launch Date Vn"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/Variant"
+          },
+          "title": "Variants",
+          "type": "array"
+        },
+        "images": {
+          "items": {
+            "$ref": "#/$defs/Image"
+          },
+          "title": "Images",
+          "type": "array"
+        }
+      },
+      "required": [
+        "year"
+      ],
+      "title": "ModelYear",
+      "type": "object"
+    },
+    "Ncap": {
+      "additionalProperties": false,
+      "properties": {
+        "org": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Org"
+        },
+        "stars": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stars"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "title": "Ncap",
+      "type": "object"
+    },
+    "Safety": {
+      "additionalProperties": false,
+      "properties": {
+        "airbags": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Airbags"
+        },
+        "abs": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abs"
+        },
+        "esc": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Esc"
+        },
+        "hill_assist": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hill Assist"
+        },
+        "camera": {
+          "anyOf": [
+            {
+              "enum": [
+                0,
+                1,
+                360
+              ],
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Camera"
+        },
+        "adas": {
+          "anyOf": [
+            {
+              "items": {
+                "enum": [
+                  "acc",
+                  "lka",
+                  "lda",
+                  "aeb",
+                  "bsm",
+                  "rcta",
+                  "auto_high_beam"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Adas"
+        },
+        "ncap": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Ncap"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Safety",
+      "type": "object"
+    },
+    "SourceRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "field_group": {
+          "title": "Field Group",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "crawled_at": {
+          "title": "Crawled At",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "html",
+            "pdf",
+            "wayback",
+            "manual"
+          ],
+          "title": "Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_group",
+        "url",
+        "crawled_at",
+        "method"
+      ],
+      "title": "SourceRecord",
+      "type": "object"
+    },
+    "Specs": {
+      "additionalProperties": false,
+      "properties": {
+        "dimensions": {
+          "$ref": "#/$defs/Dimensions"
+        },
+        "engine": {
+          "$ref": "#/$defs/Engine"
+        },
+        "electric": {
+          "$ref": "#/$defs/Electric"
+        },
+        "hybrid_system_power_hp": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hybrid System Power Hp"
+        },
+        "transmission": {
+          "$ref": "#/$defs/Transmission"
+        },
+        "drivetrain": {
+          "anyOf": [
+            {
+              "enum": [
+                "FWD",
+                "RWD",
+                "AWD",
+                "4WD"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Drivetrain"
+        },
+        "chassis": {
+          "$ref": "#/$defs/Chassis"
+        },
+        "wheels": {
+          "$ref": "#/$defs/Wheels"
+        },
+        "fuel_consumption_l100km": {
+          "$ref": "#/$defs/FuelConsumption"
+        },
+        "safety": {
+          "$ref": "#/$defs/Safety"
+        },
+        "comfort": {
+          "$ref": "#/$defs/Comfort"
+        },
+        "warranty": {
+          "$ref": "#/$defs/Warranty"
+        }
+      },
+      "title": "Specs",
+      "type": "object"
+    },
+    "Transmission": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "anyOf": [
+            {
+              "enum": [
+                "MT",
+                "AT",
+                "CVT",
+                "DCT",
+                "eCVT",
+                "single_speed"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Type"
+        },
+        "gears": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gears"
+        }
+      },
+      "title": "Transmission",
+      "type": "object"
+    },
+    "Variant": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "year": {
+          "title": "Year",
+          "type": "integer"
+        },
+        "price_listed_vnd": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Listed Vnd"
+        },
+        "price_updated_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Updated At"
+        },
+        "price_source_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Price Source Url"
+        },
+        "promotion_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Promotion Note"
+        },
+        "needs_review": {
+          "default": false,
+          "title": "Needs Review",
+          "type": "boolean"
+        },
+        "specs": {
+          "$ref": "#/$defs/Specs"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/SourceRecord"
+          },
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "year"
+      ],
+      "title": "Variant",
+      "type": "object"
+    },
+    "Warranty": {
+      "additionalProperties": false,
+      "properties": {
+        "years": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Years"
+        },
+        "km": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Km"
+        }
+      },
+      "title": "Warranty",
+      "type": "object"
+    },
+    "Wheels": {
+      "additionalProperties": false,
+      "properties": {
+        "tire_size": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tire Size"
+        },
+        "rim_inch": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rim Inch"
+        }
+      },
+      "title": "Wheels",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "brand_id": {
+      "title": "Brand Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "body_type": {
+      "enum": [
+        "sedan",
+        "hatchback",
+        "suv",
+        "cuv",
+        "mpv",
+        "pickup",
+        "van",
+        "coupe"
+      ],
+      "title": "Body Type",
+      "type": "string"
+    },
+    "segment": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "title": "Segment",
+      "type": "string"
+    },
+    "segment_label": {
+      "title": "Segment Label",
+      "type": "string"
+    },
+    "segment_inferred": {
+      "default": false,
+      "title": "Segment Inferred",
+      "type": "boolean"
+    },
+    "origin": {
+      "anyOf": [
+        {
+          "enum": [
+            "CKD",
+            "CBU"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Origin"
+    },
+    "origin_country": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Origin Country"
+    },
+    "powertrain_types": {
+      "items": {
+        "enum": [
+          "ice",
+          "hev",
+          "phev",
+          "bev"
+        ],
+        "type": "string"
+      },
+      "title": "Powertrain Types",
+      "type": "array"
+    },
+    "status": {
+      "enum": [
+        "on_sale",
+        "discontinued",
+        "upcoming"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "needs_review": {
+      "default": false,
+      "title": "Needs Review",
+      "type": "boolean"
+    },
+    "model_years": {
+      "items": {
+        "$ref": "#/$defs/ModelYear"
+      },
+      "title": "Model Years",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "brand_id",
+    "name",
+    "body_type",
+    "segment",
+    "segment_label",
+    "powertrain_types",
+    "status"
+  ],
+  "title": "Model",
+  "type": "object"
+}

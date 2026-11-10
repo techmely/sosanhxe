@@ -1,21 +1,41 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { MODEL_LIST } from '../../lib/data';
+import SegmentRanking from '../../components/SegmentRanking';
+import { getSegments, getModelsBySegment, getBrand } from '../../lib/data';
 
 export function getStaticPaths() {
-  const segmentOptions = Array.from(new Set(MODEL_LIST.map((item) => item.segment.toLowerCase())));
-  return segmentOptions.map((segment) => ({ params: { segment } }));
+  return getSegments().map((s) => ({ params: { segment: s.id }, props: { segment: s } }));
 }
 
-const segment = Astro.params.segment?.toUpperCase();
-const models = MODEL_LIST.filter((model) => model.segment === segment);
+const { segment } = Astro.props;
+const models = getModelsBySegment(segment.id);
+const rows = models.flatMap((model) => {
+  const brand = getBrand(model.brand_id);
+  return model.model_years.flatMap((y) =>
+    y.variants.map((v) => ({
+      id: v.id,
+      href: `${import.meta.env.BASE_URL}${model.id}`,
+      model: model.name,
+      brand: brand?.name ?? model.brand_id,
+      variant: v.name,
+      year: y.year,
+      price: v.price_listed_vnd,
+      power: v.specs.engine?.power_hp ?? null,
+      fuel: v.specs.fuel_consumption_l100km?.combined ?? null,
+      clearance: v.specs.dimensions?.ground_clearance_mm ?? null,
+      seats: v.specs.dimensions?.seats ?? null,
+    })),
+  );
+});
 ---
 
-<BaseLayout title={`Phân khúc ${segment} | XeScope`}>
-  <h1 class="text-2xl font-bold">Phân khúc {segment}</h1>
-  <div class="mt-4 grid gap-3 sm:grid-cols-2">
-    {models.map((model) => (
-      <a class="rounded border bg-white p-3" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>{model.name}</a>
-    ))}
+<BaseLayout title={`${segment.label}: bảng xếp hạng và so sánh | XeScope`} description={`Danh sách và bảng xếp hạng các xe thuộc phân khúc ${segment.label} tại Việt Nam.`}>
+  <div class="page-heading">
+    <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Trang chủ</a>
+    <h1>{segment.label}</h1>
+    <p>{models.length} dòng xe · bấm tiêu đề cột để sắp xếp</p>
+  </div>
+  <div class="mt-6">
+    <SegmentRanking client:load rows={rows} />
   </div>
 </BaseLayout>

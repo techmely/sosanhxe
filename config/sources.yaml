@@ -1,9 +1,23 @@
-- id: official-toyota
-  domain: toyota.com.vn
-  allowed: true
-- id: official-hyundai
-  domain: hyundai.com
-  allowed: true
-- id: official-vinfast
-  domain: vinfastauto.com
-  allowed: true
+# Mỗi nguồn khai báo allowed. Crawler từ chối domain không có trong danh sách hoặc allowed: false.
+# Domain chính hãng lấy từ official_site/price_list_url trong brands.yaml (chưa kiểm tra robots.txt thực tế).
+# Nguồn bên thứ ba chỉ bật sau khi kiểm tra robots.txt và điều khoản; chỉ lấy số liệu (dữ kiện).
+- { id: official-toyota-1, domain: toyota.com.vn, allowed: true, kind: official }
+- { id: official-hyundai-2, domain: hyundai.com, allowed: true, kind: official }
+- { id: official-vinfast-3, domain: vinfastauto.com, allowed: true, kind: official }
+- { id: official-kia-4, domain: kia.com, allowed: true, kind: official }
+- { id: official-mazda-5, domain: mazdamotors.vn, allowed: true, kind: official }
+- { id: official-honda-6, domain: honda.com.vn, allowed: true, kind: official }
+- { id: official-ford-7, domain: ford.com.vn, allowed: true, kind: official }
+- { id: official-mitsubishi-8, domain: mitsubishi-motors.com.vn, allowed: true, kind: official }
+- { id: official-nissan-9, domain: nissan.com.vn, allowed: true, kind: official }
+- { id: official-suzuki-10, domain: suzuki.com.vn, allowed: true, kind: official }
+- { id: official-isuzu-11, domain: isuzu-vietnam.com, allowed: true, kind: official }
+- { id: official-peugeot-12, domain: peugeotvietnam.vn, allowed: true, kind: official }
+- { id: official-volkswagen-13, domain: vw.com.vn, allowed: true, kind: official }
+- { id: official-mg-14, domain: mgmotor.vn, allowed: true, kind: official }
+- { id: official-subaru-15, domain: subaru.asia, allowed: true, kind: official }
+- { id: official-byd-16, domain: bydvn.com.vn, allowed: true, kind: official }
+- { id: official-skoda-17, domain: skoda-vietnam.com, allowed: true, kind: official }
+- { id: official-gac-18, domain: gacmotor.vn, allowed: true, kind: official }
+- { id: wayback, domain: web.archive.org, allowed: true, kind: archive }
+- { id: aseancap, domain: aseancap.org, allowed: true, kind: safety }
