@@ -1,0 +1,251 @@
+{
+  "id": "skoda-karoq",
+  "brand_id": "skoda",
+  "name": "Skoda Karoq",
+  "body_type": "suv",
+  "segment": "C",
+  "segment_label": "SUV hạng C",
+  "segment_inferred": true,
+  "origin": "CBU",
+  "origin_country": "Cộng hòa Séc",
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "skoda-karoq-ambition-2025",
+          "name": "Ambition",
+          "year": 2025,
+          "price_listed_vnd": 999000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/skoda/karoq",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": 6,
+              "wheelbase_mm": 2638,
+              "ground_clearance_mm": 164,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Xăng,1.4TSI Turbo",
+              "code": null,
+              "displacement_cc": 1395,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 150.0,
+              "power_hp_original": 150.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": "FWD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 7,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 8.0,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/skoda/karoq",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/skoda/karoq",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "skoda-karoq-style-2025",
+          "name": "Style",
+          "year": 2025,
+          "price_listed_vnd": 1089000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/skoda/karoq",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": 6,
+              "wheelbase_mm": 2638,
+              "ground_clearance_mm": 64,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Xăng,1.4TSI Turbo",
+              "code": null,
+              "displacement_cc": 1395,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 150.0,
+              "power_hp_original": 150.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": "FWD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 7,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 8.0,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/skoda/karoq",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/skoda/karoq",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

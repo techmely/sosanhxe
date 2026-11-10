@@ -142,5 +142,69 @@
     "logo": null,
     "official_site": "https://gacmotor.vn",
     "distributor_vn": "GAC Motor Việt Nam"
+  },
+  {
+    "id": "lexus",
+    "name": "Lexus",
+    "country": "Nhật Bản",
+    "logo": null,
+    "official_site": "https://www.lexus.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "country": "Đức",
+    "logo": null,
+    "official_site": "https://www.audi.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "country": "Đức",
+    "logo": null,
+    "official_site": "https://www.bmw.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "mercedes-benz",
+    "name": "Mercedes-Benz",
+    "country": "Đức",
+    "logo": null,
+    "official_site": "https://www.mercedes-benz.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "volvo",
+    "name": "Volvo",
+    "country": "Thụy Điển",
+    "logo": null,
+    "official_site": "https://www.volvocars.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "land-rover",
+    "name": "Land Rover",
+    "country": "Anh Quốc",
+    "logo": null,
+    "official_site": "https://www.landrover.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "porsche",
+    "name": "Porsche",
+    "country": "Đức",
+    "logo": null,
+    "official_site": "https://www.porsche.com",
+    "distributor_vn": null
+  },
+  {
+    "id": "mini",
+    "name": "MINI",
+    "country": "Anh Quốc",
+    "logo": null,
+    "official_site": "https://www.mini.com",
+    "distributor_vn": null
   }
 ]

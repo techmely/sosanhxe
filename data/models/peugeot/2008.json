@@ -1,0 +1,251 @@
+{
+  "id": "peugeot-2008",
+  "brand_id": "peugeot",
+  "name": "Peugeot",
+  "body_type": "suv",
+  "segment": "B",
+  "segment_label": "SUV hạng B",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "peugeot-2008-2008-premium-2025",
+          "name": "2008 Premium",
+          "year": 2025,
+          "price_listed_vnd": 829000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/peugeot/2008",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4300,
+              "width_mm": 1770,
+              "height_mm": 1550,
+              "wheelbase_mm": 2605,
+              "ground_clearance_mm": 175,
+              "curb_weight_kg": 1225,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": 5,
+              "trunk_l": 434,
+              "fuel_tank_l": 44.0
+            },
+            "engine": {
+              "type": "Xăng, 1.2L PureTech, i3",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 133.0,
+              "power_hp_original": 133.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": 230.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "215/60 R17",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": 5.9,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 10.0,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/peugeot/2008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/peugeot/2008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "peugeot-2008-2008-gt-2025",
+          "name": "2008 GT",
+          "year": 2025,
+          "price_listed_vnd": 899000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/peugeot/2008",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4300,
+              "width_mm": 1770,
+              "height_mm": 1550,
+              "wheelbase_mm": 2605,
+              "ground_clearance_mm": 175,
+              "curb_weight_kg": 1225,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": 5,
+              "trunk_l": 434,
+              "fuel_tank_l": 44.0
+            },
+            "engine": {
+              "type": "Xăng, 1.2L PureTech, i3",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 133.0,
+              "power_hp_original": 133.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": 230.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "215/60 R17",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": 5.9,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 10.0,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/peugeot/2008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/peugeot/2008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

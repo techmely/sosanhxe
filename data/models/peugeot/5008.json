@@ -1,0 +1,251 @@
+{
+  "id": "peugeot-5008",
+  "brand_id": "peugeot",
+  "name": "Peugeot 5008",
+  "body_type": "suv",
+  "segment": "D",
+  "segment_label": "SUV hạng D",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "peugeot-5008-premium-2024",
+          "name": "Premium",
+          "year": 2024,
+          "price_listed_vnd": 1109000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/peugeot/5008",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4670,
+              "width_mm": 1855,
+              "height_mm": 1655,
+              "wheelbase_mm": 2840,
+              "ground_clearance_mm": 165,
+              "curb_weight_kg": 1570,
+              "gross_weight_kg": 2200,
+              "turning_radius_m": null,
+              "seats": 7,
+              "trunk_l": 780,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Xăng, 1.6L, i4, Turbo",
+              "code": null,
+              "displacement_cc": 1599,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 165.0,
+              "power_hp_original": 165.0,
+              "power_unit_original": "hp",
+              "power_rpm": 6000,
+              "torque_nm": 245.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "225/55 R18",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 6,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/peugeot/5008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/peugeot/5008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "peugeot-5008-gt-2024",
+          "name": "GT",
+          "year": 2024,
+          "price_listed_vnd": 1209000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/peugeot/5008",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4670,
+              "width_mm": 1855,
+              "height_mm": 1655,
+              "wheelbase_mm": 2840,
+              "ground_clearance_mm": 165,
+              "curb_weight_kg": 1570,
+              "gross_weight_kg": 2200,
+              "turning_radius_m": null,
+              "seats": 7,
+              "trunk_l": 780,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Xăng, 1.6L, i4, Turbo",
+              "code": null,
+              "displacement_cc": 1599,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 165.0,
+              "power_hp_original": 165.0,
+              "power_unit_original": "hp",
+              "power_rpm": 6000,
+              "torque_nm": 245.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "235/50 R19",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 6,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/peugeot/5008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/peugeot/5008",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

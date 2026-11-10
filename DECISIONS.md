@@ -16,3 +16,12 @@
 - **Chưa làm (P3):** giá xe cũ, bình luận Giscus, song ngữ.
 - Hình so sánh kích thước dùng hình chữ nhật đúng tỉ lệ dài/rộng/cao, không vẽ silhouette xe.
 - Lighthouse đo cục bộ (mobile, preview): Performance ≥ 98, Accessibility 100, SEO 100 cho trang chủ, dòng xe, so sánh, lăn bánh. Font Be Vietnam Pro tự host qua `@fontsource` để bỏ yêu cầu render-blocking tới Google Fonts.
+
+## Nguồn thứ ba giaxeoto.vn (2026-11-10)
+- Official sites are JS-heavy and the adapters could not be verified live, so `scripts/import_giaxeoto.py` (pickup list) and `scripts/import_giaxeoto_all.py` (every model page in the site's own `sitemap-products.xml`) import price tables and spec tables from giaxeoto.vn. robots.txt allows it; 1 request / 2 s; every record keeps its page URL + crawl date, `method: html`.
+- Prices are an aggregator's, not the brands': all imported models/variants are `needs_review: true`.
+- Segment is inferred (`segment_inferred: true`): from body type + length via `config/segments.yaml`, or, when the page has no dimensions, from coarse price bands (A <450tr, B <700tr, C <1 tỷ, D <1,8 tỷ, E above; pickups = D). Treat as a heuristic.
+- Pages without a price table (not yet on sale / news-style pages) are skipped; trim-level pages that repeat a base model are listed in `SKIP_PAGES`.
+- Spec values are filled only when a spec table exists and its column matches the variant name; everything else stays null.
+- 8 non-Vietnamese-market-first brands (Lexus, Audi, BMW, Mercedes-Benz, Volvo, Land Rover, Porsche, MINI) were added with `enabled: false` (no adapter), official_site = global brand site, so the importer has somewhere to put their models.
+

@@ -1,10 +1,10 @@
 {
-  "id": "mitsubishi-xforce-ultimate",
-  "brand_id": "mitsubishi",
-  "name": "Mitsubishi Xforce Ultimate",
-  "body_type": "suv",
-  "segment": "C",
-  "segment_label": "SUV hạng C",
+  "id": "bmw-i4",
+  "brand_id": "bmw",
+  "name": "BMW i4",
+  "body_type": "coupe",
+  "segment": "D",
+  "segment_label": "Coupe hạng D",
   "segment_inferred": true,
   "origin": null,
   "origin_country": null,
@@ -15,18 +15,18 @@
   "needs_review": true,
   "model_years": [
     {
-      "year": 2024,
+      "year": 2025,
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
       "variants": [
         {
-          "id": "mitsubishi-xforce-ultimate-xforce-ultimate-2024",
-          "name": "Xforce Ultimate",
-          "year": 2024,
-          "price_listed_vnd": 705000000,
+          "id": "bmw-i4-edrive40-2025",
+          "name": "eDrive40",
+          "year": 2025,
+          "price_listed_vnd": 3739000000,
           "price_updated_at": "2026-11-10",
-          "price_source_url": "https://giaxeoto.vn/mitsubishi/xforce-ultimate",
+          "price_source_url": "https://giaxeoto.vn/bmw/i4",
           "promotion_note": null,
           "needs_review": true,
           "specs": {
@@ -34,27 +34,27 @@
               "length_mm": null,
               "width_mm": null,
               "height_mm": null,
-              "wheelbase_mm": null,
-              "ground_clearance_mm": null,
+              "wheelbase_mm": 2856,
+              "ground_clearance_mm": 125,
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
               "seats": null,
-              "trunk_l": null,
+              "trunk_l": 470,
               "fuel_tank_l": null
             },
             "engine": {
-              "type": null,
+              "type": "Có",
               "code": null,
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
               "fuel": null,
-              "power_hp": null,
-              "power_hp_original": null,
-              "power_unit_original": null,
+              "power_hp": 340.0,
+              "power_hp_original": 340.0,
+              "power_unit_original": "hp",
               "power_rpm": null,
-              "torque_nm": null,
+              "torque_nm": 430.0,
               "torque_rpm": null
             },
             "electric": {
@@ -63,8 +63,8 @@
               "battery_kwh": null,
               "range_km": null,
               "range_standard": null,
-              "dc_fast_kw": null,
-              "ac_kw": null,
+              "dc_fast_kw": 31.0,
+              "ac_kw": 8.25,
               "battery_lease_available": null
             },
             "hybrid_system_power_hp": null,
@@ -72,7 +72,7 @@
               "type": null,
               "gears": null
             },
-            "drivetrain": null,
+            "drivetrain": "RWD",
             "chassis": {
               "platform": null,
               "construction": null,
@@ -101,7 +101,7 @@
               "ncap": null
             },
             "comfort": {
-              "screen_inch": null,
+              "screen_inch": 14.9,
               "apple_carplay": null,
               "android_auto": null,
               "sound_speakers": null,
@@ -120,7 +120,13 @@
           "sources": [
             {
               "field_group": "price",
-              "url": "https://giaxeoto.vn/mitsubishi/xforce-ultimate",
+              "url": "https://giaxeoto.vn/bmw/i4",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/bmw/i4",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
