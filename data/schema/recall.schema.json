@@ -1,0 +1,59 @@
+{
+  "additionalProperties": false,
+  "description": "One recall campaign taken from an official announcement; source_url is mandatory.",
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "model_id": {
+      "title": "Model Id",
+      "type": "string"
+    },
+    "date": {
+      "title": "Date",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Description"
+    },
+    "affected_units": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Affected Units"
+    },
+    "source_url": {
+      "title": "Source Url",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "model_id",
+    "date",
+    "title",
+    "source_url"
+  ],
+  "title": "Recall",
+  "type": "object"
+}

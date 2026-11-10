@@ -4,34 +4,34 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-XeScope (`sosanhxe`): a Vietnamese-language, mobile-first static site for analysing and comparing cars in Vietnam. Astro 5 + Preact + Tailwind 4, deployed to GitHub Pages. UI copy, route names (`so-sanh`, `bang-gia`, `tim-xe`, `phan-khuc`, ...) and docs are in Vietnamese.
+XeScope (`sosanhxe`): a Vietnamese-language, mobile-first static site for analysing and comparing cars in Vietnam. Astro 5 + Preact islands + Tailwind 4, deployed to GitHub Pages under `/sosanhxe/`. UI copy, route names (`so-sanh`, `bang-gia`, `tim-xe`, `goi-y`, ...) and docs are Vietnamese; code/comments are English. See README.md for the full command and workflow guide.
+
+**Hard rule: never invent data.** Unknown value = `null` → UI shows "Chưa có dữ liệu". Fee table and assumptions are samples with `verified: false` and the UI must keep warning about it (see `DECISIONS.md`).
 
 ## Commands
 
 ```bash
-npm ci
-npm run dev            # astro dev
-npm run build          # astro build && pagefind --site dist (search index)
-npm test               # vitest run (tests/vitest/*.test.ts)
-npx vitest run tests/vitest/fees.test.ts   # single test file
-npm run validate:data  # python -m scripts.validate (needs crawler/requirements.txt in a venv)
-npm run crawl          # python -m crawler.run --brand all --mode current
+npm ci && npm run dev          # http://localhost:4321/sosanhxe/
+npm run build                  # prebuild (search-index.json) + astro build + pagefind
+npm test                       # Vitest (tests/vitest); single file: npx vitest run tests/vitest/fees.test.ts
+npm run test:e2e               # Playwright against `astro preview` (needs prior build + `npx playwright install chromium`)
+.venv/bin/pytest -q            # crawler tests (tests/pytests, fixtures in tests/fixtures); one test: pytest -k name
+.venv/bin/ruff check crawler scripts tests
+python -m scripts.validate     # validates ALL of data/ against Pydantic schema + cross-references
+python -m scripts.export_schema   # regenerates data/schema/*.json after editing crawler/core/schema.py
+python -m crawler.run --brand all --mode current|history|images
 ```
 
-CI (`.github/workflows/ci.yml`) runs `npm test`, `validate:data`, then `build`, so run all three before opening a PR.
+CI (`.github/workflows/ci.yml`) runs ruff, pytest, validate, image budget, Vitest, build, Playwright and Lighthouse CI. Run these locally before a PR.
 
 ## Architecture
 
-- **Data is static JSON/YAML in the repo; there is no backend.** `data/` holds brands, segments, models, fee tables (`data/fees/vn-registration.json`), crawl logs. `config/` holds brand/source/segment/field-alias YAML used by the Python side.
-- **Models must be registered manually in `src/lib/data.ts`**: it imports specific `data/models/{brand}/{model}.json` files and spreads `data/models/catalog.json` (seed catalog of extra models) into `MODEL_LIST`. Adding a model JSON file alone does not surface it on the site.
-- **Overrides**: `data/overrides/{brand}/{model}.yaml` hand-patch values the crawler gets wrong.
-- **Fee/on-road price logic** lives in `src/lib/fees.ts` (tested in `tests/vitest/`); formatting helpers in `src/lib/format.ts`; shared types in `src/lib/types.ts`. All fee entries carry `verified`, `source_url`, `effective_date`; currently all `verified: false` and the UI must keep warning about that (see `DECISIONS.md`).
-- **Crawler** (`crawler/`): Python skeleton. `core/interfaces.py` + `core/schema.py` define the adapter contract; `adapters/{hyundai,toyota,vinfast}.py` are stubs and `run.py` currently returns `not_implemented`. Don't present unverified scraped numbers as real data.
-- **Python validation** (`scripts/validate.py`) checks data files against the schema; `scripts/build_search_index.py` and `scripts/image_budget.py` are auxiliary tooling.
-- **Routing** (`src/pages/`): model and brand pages use short root URLs via `[slug].astro` (e.g. `/hyundai/`, `/toyota-corolla-cross/`) while the legacy `hang/[brand].astro` and `xe/[model].astro` routes are still generated for backward compatibility. Variant pages: `xe/[model]/[year]/[variant].astro`. `sitemap.xml.ts` and `robots.txt.ts` are generated endpoints. Keep all three route families consistent when changing URLs.
-- **Base path**: `astro.config.mjs` sets `site: https://techmely.github.io` and `base: /sosanhxe/` (GitHub Pages project site). Internal links, canonical URLs, sitemap and JSON-LD must respect `base`. Changing the served path requires renaming the repo or using a custom domain, not just editing `base`.
-- **Layout/SEO**: `src/layouts/BaseLayout.astro` emits title, description, canonical, OG/Twitter and JSON-LD for every page. Brand logos are internal SVG marks (`BrandLogo.astro`), not hotlinked images.
-
-## Workflows
-
-`.github/workflows/`: `ci` (PRs), `deploy` (Pages), `crawl` and `history` (scheduled data jobs).
+- **Data is static JSON/YAML in the repo; there is no backend.** `data/models/{brand}/{model}.json` (+ `catalog.json`, an array of stub models) are loaded by `import.meta.glob` in `src/lib/data.ts` and parsed with Zod (`src/lib/schema.ts`). Dropping a new model file is enough; no manual registration.
+- **One schema, two languages:** `crawler/core/schema.py` (Pydantic, source of truth) → `data/schema/*.json` (JSON Schema) and a hand-maintained Zod mirror in `src/lib/schema.ts`. Change both together.
+- **Client islands** (`src/components/*.tsx`, `client:load/visible`) get plain `CatalogRow[]` built by `src/lib/catalog.ts`. All logic lives in pure, tested functions in `src/lib/` (`fees`, `compare`, `filters`, `scoring`, `tco`, `finance`, `history`, `specs`, `rankings`, `yeardiff`). Islands read `?v=`/filter query on mount and must not rewrite the URL before that (see the `ready` flag in `CompareApp`/`FilterApp`).
+- **Selected province** is global state in `src/lib/province-store.ts` (localStorage + `xescope:province-change` event); every price island subscribes to it.
+- **Fees**: `data/fees/vn-registration.json` (34 post-2025 provinces; only `ha-noi`/`tp-ho-chi-minh` have specific rates, others use `default`); TCO/loan assumptions in `data/config/assumptions.json`.
+- **Routing**: canonical brand/model pages are `src/pages/[slug].astro` (`/toyota/`, `/toyota-vios/`); `hang/[brand]` and `xe/[model]` only redirect. Variant pages: `xe/[model]/[year]/[variant]`. Segment id = `${body_type}-hang-${segment.toLowerCase()}`. Generated endpoints: `sitemap.xml`, `robots.txt`, `rss/gia-xe.xml`, `og/[id].png` (satori + resvg).
+- **Base path**: `astro.config.mjs` sets `site` + `base: '/sosanhxe/'`; always build links with `import.meta.env.BASE_URL`. `public/sw.js`/`manifest.webmanifest` hardcode the `/sosanhxe/` scope.
+- **Crawler** (`crawler/`): `core/` (HttpClient with allow-list from `config/sources.yaml`, robots, rate limit, cache; normalizer, units, aliases, ranges, diff, wayback, images, overrides), config-driven `adapters/` (18 brands, selectors in `config/adapters.yaml`), `pipeline.py` merges results **only into models that already exist in `data/`**, `history.py` (Wayback) and `image_job.py`. Large diffs set `needs_pr` so `crawl.yml` opens a PR. Adapters are validated only against synthetic fixtures, not live sites.
+- Per-page extras with no data yet render empty states: price history (`data/prices/history/{brand}/{model}.json`), sales (`data/sales/*.json`), recalls (`data/recalls/*.json`), NCAP (`specs.safety.ncap`). All require a `source_url`.

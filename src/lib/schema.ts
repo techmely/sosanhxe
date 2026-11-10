@@ -109,3 +109,13 @@ export const PriceHistorySchema = z.object({
 export const SegmentSchema = z.object({
   id: z.string(), label: z.string(), segment: z.enum(['A', 'B', 'C', 'D', 'E', 'F']), body_type: z.enum(BODY_TYPES),
 });
+
+export const SalesMonthSchema = z.object({
+  month: z.string().regex(/^\d{4}-\d{2}$/), source_url: z.string(), source_name: z.string(),
+  entries: z.array(z.object({ model_id: z.string(), units: z.number().int().min(0) })).default([]),
+});
+
+export const RecallSchema = z.object({
+  id: z.string(), model_id: z.string(), date: z.string(), title: z.string(), description: n(z.string()),
+  affected_units: num, source_url: z.string(),
+});

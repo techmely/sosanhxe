@@ -1,4 +1,10 @@
 @import "tailwindcss";
+@import "@fontsource/be-vietnam-pro/latin-400.css";
+@import "@fontsource/be-vietnam-pro/latin-600.css";
+@import "@fontsource/be-vietnam-pro/latin-700.css";
+@import "@fontsource/be-vietnam-pro/vietnamese-400.css";
+@import "@fontsource/be-vietnam-pro/vietnamese-600.css";
+@import "@fontsource/be-vietnam-pro/vietnamese-700.css";
 
 :root {
   color-scheme: light;
@@ -103,6 +109,7 @@ a {
 }
 
 .brand-logo-emblem {
+  --emblem-ink: color-mix(in srgb, var(--brand-accent) 70%, #000);
   display: grid;
   width: 48px;
   height: 48px;
@@ -110,7 +117,7 @@ a {
   border: 2px solid currentColor;
   border-radius: 50%;
   background: var(--brand-soft);
-  color: var(--brand-accent);
+  color: var(--emblem-ink);
   font-size: 0.78rem;
   font-weight: 900;
   letter-spacing: -0.05em;
@@ -294,3 +301,24 @@ a {
 .report-link { font-size: 0.75rem; color: var(--blue-dark); text-decoration: underline; }
 .home-search { --pagefind-ui-scale: 0.95; --pagefind-ui-primary: var(--blue); --pagefind-ui-text: var(--ink); --pagefind-ui-background: #fff; --pagefind-ui-border: var(--line); }
 @media (max-width: 640px) { .nav-links { display: none; } .site-nav { gap: 0.5rem; } }
+
+/* ---- dark mode (class-free: data-theme on <html>) ---- */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e6edf7; --muted: #9db0c8; --line: #2a3a52; --surface: #14233a; --wash: #0b1626; --blue: #5aa2ff; --blue-dark: #9cc7ff;
+}
+html[data-theme="dark"] body { background: radial-gradient(circle at 80% -10%, rgba(90, 162, 255, 0.12), transparent 30rem), var(--wash); }
+html[data-theme="dark"] .site-header { background: rgba(11, 22, 38, 0.9); }
+html[data-theme="dark"] .site-footer { background: rgba(20, 35, 58, 0.65); }
+html[data-theme="dark"] .nav-links { color: #b9c8dc; }
+html[data-theme="dark"] .bg-white, html[data-theme="dark"] .variant-card { background: var(--surface); }
+html[data-theme="dark"] .bg-slate-50, html[data-theme="dark"] .bg-slate-100 { background: #1b2d47; }
+html[data-theme="dark"] .text-slate-400, html[data-theme="dark"] .text-slate-500, html[data-theme="dark"] .text-slate-600, html[data-theme="dark"] .text-slate-700 { color: var(--muted); }
+html[data-theme="dark"] .border-slate-100, html[data-theme="dark"] .border-slate-200, html[data-theme="dark"] .border-slate-300 { border-color: var(--line); }
+html[data-theme="dark"] .text-blue-700, html[data-theme="dark"] .text-blue-600 { color: var(--blue); }
+html[data-theme="dark"] .warn { background: #3a2a0a; color: #fde68a; border-color: #b45309; }
+html[data-theme="dark"] .best-cell { background: #0d3b2c; color: #86efac; }
+html[data-theme="dark"] .field, html[data-theme="dark"] .province-select select { background: #0f1d31; color: var(--ink); }
+html[data-theme="dark"] .status-pill { background: #1b2d47; color: var(--blue-dark); }
+html[data-theme="dark"] .home-search { --pagefind-ui-background: #fff; }
+.theme-toggle { padding: 0.3rem 0.6rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--surface); color: var(--ink); font-size: 0.85rem; cursor: pointer; }

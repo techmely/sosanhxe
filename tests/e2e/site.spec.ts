@@ -92,3 +92,29 @@ test('ownership page shows assumption warning and graceful missing-data states',
   await expect(page.getByText('Chi phí sở hữu (5 năm)')).toBeVisible();
   await expect(page.getByText(/Chưa đủ dữ liệu tiêu hao/)).toBeVisible();
 });
+
+const ROUTES = ['', 'so-sanh/', 'tim-xe/', 'goi-y/', 'tinh-gia-lan-banh/', 'chi-phi-so-huu/', 'bang-gia/', 'bang-gia/lich-su/', 'phuong-phap/', 'nguon-anh/',
+  'xep-hang/', 'an-toan/', 'ban-chay/', 'trieu-hoi/', 'xe-dien/', 'toyota/', 'toyota-vios/', 'xe/toyota-vios/2025/vios-g-2025/', 'phan-khuc/sedan-hang-b/'];
+
+for (const route of ROUTES) {
+  test(`smoke: ${route || 'home'} renders without runtime errors`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    const res = await page.goto(route);
+    expect(res?.status()).toBe(200);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await page.waitForTimeout(300);
+    expect(errors).toEqual([]);
+  });
+}
+
+test('dark mode toggle persists and PWA manifest is served', async ({ page, request }) => {
+  await page.goto('');
+  await page.locator('#theme-toggle').click();
+  const theme = await page.locator('html').getAttribute('data-theme');
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', theme!);
+  const manifest = await request.get('manifest.webmanifest');
+  expect((await manifest.json()).short_name).toBe('XeScope');
+  expect((await request.get('icons/icon-192.png')).ok()).toBeTruthy();
+});

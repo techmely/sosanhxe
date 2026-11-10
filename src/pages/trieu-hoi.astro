@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { RECALLS, getModel } from '../lib/data';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Tra cứu triệu hồi xe ô tô | XeScope" description="Các đợt triệu hồi theo dòng xe, lấy từ thông cáo chính hãng/Cục Đăng kiểm kèm đường dẫn nguồn.">
+  <div class="page-heading"><h1>Triệu hồi xe</h1><p>Chỉ liệt kê đợt triệu hồi có nguồn chính thức.</p></div>
+  <div class="mt-6 space-y-3">
+    {RECALLS.length === 0 && <p class="panel text-slate-600">Chưa có dữ liệu triệu hồi. Thêm file JSON vào <code>data/recalls/</code> (bắt buộc có <code>source_url</code>).</p>}
+    {RECALLS.map((r) => (
+      <article class="panel">
+        <p class="data-note">{r.date} · <a class="underline" href={`${base}${r.model_id}/`}>{getModel(r.model_id)?.name ?? r.model_id}</a></p>
+        <h2 class="font-bold">{r.title}</h2>
+        {r.description && <p class="text-sm">{r.description}</p>}
+        <p class="data-note">{r.affected_units !== null ? `${r.affected_units.toLocaleString('vi-VN')} xe · ` : ''}<a class="underline" href={r.source_url} rel="noopener noreferrer">Nguồn</a></p>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

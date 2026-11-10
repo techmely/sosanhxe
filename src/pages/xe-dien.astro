@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getAllVariants } from '../lib/data';
+import { formatVnd } from '../lib/format';
+
+const base = import.meta.env.BASE_URL;
+const evs = getAllVariants().filter((f) => f.model.powertrain_types.includes('bev'));
+const cell = (v: number | string | boolean | null | undefined, unit = '') => v === null || v === undefined ? null : typeof v === 'boolean' ? (v ? 'Có' : 'Không') : `${v}${unit}`;
+---
+
+<BaseLayout title="Xe điện tại Việt Nam: quãng đường, sạc, thuê pin | XeScope" description="Tổng hợp xe điện: dung lượng pin, quãng đường công bố, công suất sạc và chính sách thuê/mua pin.">
+  <div class="page-heading"><h1>Xe điện</h1><p>Quãng đường là số công bố theo chuẩn ghi bên cạnh; thực tế phụ thuộc điều kiện sử dụng.</p></div>
+  <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+    <table class="w-full min-w-[820px] text-sm">
+      <thead class="bg-slate-50 text-left text-xs uppercase text-slate-500"><tr><th class="p-3">Xe</th><th class="p-3">Giá</th><th class="p-3">Pin</th><th class="p-3">Quãng đường</th><th class="p-3">kWh/100km (suy ra)</th><th class="p-3">Sạc nhanh DC</th><th class="p-3">Sạc AC</th><th class="p-3">Thuê pin</th></tr></thead>
+      <tbody>
+        {evs.length === 0 && <tr><td class="p-3" colspan="8">Chưa có xe điện trong dữ liệu.</td></tr>}
+        {evs.map(({ model, variant }) => {
+          const e = variant.specs.electric ?? {};
+          const derived = e.battery_kwh && e.range_km ? ((e.battery_kwh / e.range_km) * 100).toFixed(1).replace('.', ',') : null;
+          const vals = [formatVnd(variant.price_listed_vnd), cell(e.battery_kwh, ' kWh'), e.range_km ? `${e.range_km} km${e.range_standard ? ` (${e.range_standard})` : ''}` : null, derived, cell(e.dc_fast_kw, ' kW'), cell(e.ac_kw, ' kW'), cell(e.battery_lease_available)];
+          return <tr class="border-t border-slate-100"><td class="p-3"><a class="font-semibold text-blue-700" href={`${base}${model.id}/`}>{model.name}</a><div class="data-note">{variant.name}</div></td>{vals.map((v) => <td class="p-3">{v ?? <span class="text-slate-400">Chưa có dữ liệu</span>}</td>)}</tr>;
+        })}
+      </tbody>
+    </table>
+  </div>
+</BaseLayout>

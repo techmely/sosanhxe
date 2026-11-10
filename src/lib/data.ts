@@ -1,7 +1,7 @@
 import brandsJson from '../../data/brands.json';
 import segmentsJson from '../../data/segments.json';
-import { BrandSchema, ModelSchema, PriceHistorySchema, SegmentSchema } from './schema';
-import type { Brand, FlatVariant, Model, PricePoint, SegmentInfo } from './types';
+import { BrandSchema, ModelSchema, PriceHistorySchema, RecallSchema, SalesMonthSchema, SegmentSchema } from './schema';
+import type { Brand, FlatVariant, Model, PricePoint, Recall, SalesMonth, SegmentInfo } from './types';
 
 // Every file under data/models is picked up automatically (including catalog.json, an array of models).
 const modelModules = import.meta.glob('../../data/models/**/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
@@ -59,3 +59,12 @@ export function getPriceHistory(variantIds?: string[]) {
 
 export const LAST_UPDATED: string | null =
   getAllVariants().map((f) => f.variant.price_updated_at).filter((d): d is string => !!d).sort().at(-1) ?? null;
+
+const salesModules = import.meta.glob('../../data/sales/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+const recallModules = import.meta.glob('../../data/recalls/*.json', { eager: true, import: 'default' }) as Record<string, unknown>;
+
+export const SALES: SalesMonth[] = Object.values(salesModules).map((s) => SalesMonthSchema.parse(s)).sort((a, b) => b.month.localeCompare(a.month));
+export const RECALLS: Recall[] = Object.values(recallModules)
+  .flatMap((r) => (Array.isArray(r) ? r : [r]))
+  .map((r) => RecallSchema.parse(r))
+  .sort((a, b) => b.date.localeCompare(a.date));

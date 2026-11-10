@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCatalogRows } from '../lib/catalog';
+import { safetyBySegment } from '../lib/rankings';
+
+const groups = safetyBySegment(getCatalogRows());
+---
+
+<BaseLayout title="Xe an toàn nhất theo phân khúc (ASEAN NCAP) | XeScope" description="Bảng xếp hạng xe an toàn nhất mỗi phân khúc theo số sao ASEAN NCAP, kèm số túi khí.">
+  <div class="page-heading"><h1>Xe an toàn nhất mỗi phân khúc</h1><p>Theo số sao ASEAN NCAP công bố. Điểm có thể áp dụng cho phiên bản cụ thể, hãy kiểm tra nguồn.</p></div>
+  <div class="mt-6 space-y-5">
+    {groups.length === 0 && <p class="panel text-slate-600">Chưa có dữ liệu ASEAN NCAP. Trường <code>specs.safety.ncap</code> sẽ được điền khi có nguồn chính thức từ aseancap.org.</p>}
+    {groups.map((g) => (
+      <section class="panel">
+        <h2 class="text-lg font-extrabold">{g.segmentLabel}</h2>
+        <ol class="mt-2 space-y-1 text-sm">{g.rows.map((r) => <li>{'★'.repeat(r.ncapStars ?? 0)}{'☆'.repeat(5 - (r.ncapStars ?? 0))} <a class="font-semibold text-blue-700" href={r.href}>{r.model} {r.name}</a>{r.airbags !== null ? ` · ${r.airbags} túi khí` : ''}</li>)}</ol>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

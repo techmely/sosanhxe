@@ -7,7 +7,7 @@ from pathlib import Path
 
 import yaml
 
-from crawler.core.schema import Brand, Model, PriceHistory, SegmentDef
+from crawler.core.schema import Brand, Model, PriceHistory, Recall, SalesMonth, SegmentDef
 
 ROOT = Path(__file__).resolve().parents[1]
 errors: list[str] = []
@@ -54,6 +54,7 @@ def validate_models(brand_ids: set[str], segment_ids: set[str]) -> None:
                 if variant.price_listed_vnd is not None and not (variant.price_source_url and variant.price_updated_at):
                     errors.append(f"{variant.id}: price without source url/date")
     validate_history(seen, variant_ids)
+    validate_extras(seen)
 
 
 def validate_history(model_ids: set[str], variant_ids: set[str]) -> None:
@@ -64,6 +65,24 @@ def validate_history(model_ids: set[str], variant_ids: set[str]) -> None:
                 raise ValueError(f"unknown model {h.model_id}")
             # Variant ids may refer to older trims that no longer exist, so only the model is checked.
         check(str(path.relative_to(ROOT)), one)
+
+
+def validate_extras(model_ids: set[str]) -> None:
+    for path in sorted((ROOT / "data" / "sales").glob("*.json")):
+        def sales(p=path):
+            m = SalesMonth.model_validate(load(p))
+            for e in m.entries:
+                if e.model_id not in model_ids:
+                    raise ValueError(f"unknown model {e.model_id}")
+        check(str(path.relative_to(ROOT)), sales)
+    for path in sorted((ROOT / "data" / "recalls").glob("*.json")):
+        def recalls(p=path):
+            items = load(p)
+            for it in items if isinstance(items, list) else [items]:
+                r = Recall.model_validate(it)
+                if r.model_id not in model_ids:
+                    raise ValueError(f"unknown model {r.model_id}")
+        check(str(path.relative_to(ROOT)), recalls)
 
 
 def validate_fees() -> None:

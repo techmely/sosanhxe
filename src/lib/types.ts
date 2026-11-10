@@ -74,7 +74,7 @@ export interface RegistrationBreakdown {
 
 import type { z } from 'zod';
 import type {
-  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema,
+  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema, SalesMonthSchema, RecallSchema,
 } from './schema';
 
 export type Brand = z.infer<typeof BrandSchema>;
@@ -84,6 +84,8 @@ export type Variant = z.infer<typeof VariantSchema>;
 export type Specs = z.infer<typeof SpecsSchema>;
 export type CarImage = z.infer<typeof ImageSchema>;
 export type SegmentInfo = z.infer<typeof SegmentSchema>;
+export type SalesMonth = z.infer<typeof SalesMonthSchema>;
+export type Recall = z.infer<typeof RecallSchema>;
 
 /** A variant flattened with the context needed by compare/filter/quiz code. */
 export interface FlatVariant {
@@ -102,7 +104,7 @@ export interface PricePoint {
 
 import type { z } from 'zod';
 import type {
-  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema,
+  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema, SalesMonthSchema, RecallSchema,
 } from './schema';
 
 export type Brand = z.infer<typeof BrandSchema>;
@@ -112,6 +114,8 @@ export type Variant = z.infer<typeof VariantSchema>;
 export type Specs = z.infer<typeof SpecsSchema>;
 export type CarImage = z.infer<typeof ImageSchema>;
 export type SegmentInfo = z.infer<typeof SegmentSchema>;
+export type SalesMonth = z.infer<typeof SalesMonthSchema>;
+export type Recall = z.infer<typeof RecallSchema>;
 
 /** A variant flattened with the context needed by compare/filter/quiz code. */
 export interface FlatVariant {

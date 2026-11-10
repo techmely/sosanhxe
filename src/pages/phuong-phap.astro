@@ -1,13 +1,62 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { BRAND_LIST, LAST_UPDATED } from '../lib/data';
+import { getFeeWarningMessage } from '../lib/fees';
+import { DEFAULT_ASSUMPTIONS } from '../lib/assumptions';
+import { REPO_URL } from '../lib/report';
+
+const base = import.meta.env.BASE_URL;
+const feeWarning = getFeeWarningMessage();
 ---
 
-<BaseLayout title="Phương pháp | XeScope">
-  <h1 class="text-2xl font-bold">Phương pháp dữ liệu</h1>
-  <ul class="mt-4 list-disc space-y-2 pl-5 text-slate-700">
-    <li>Thông tin chỉ mang tính tham khảo, giá thực tế vui lòng liên hệ đại lý.</li>
-    <li>XeScope không liên kết chính thức với bất kỳ hãng xe nào.</li>
-    <li>Mọi giá và thông số đều lưu nguồn URL và ngày crawl.</li>
-    <li>Có thể yêu cầu gỡ ảnh qua GitHub Issue.</li>
-  </ul>
+<BaseLayout title="Phương pháp, nguồn dữ liệu và miễn trừ trách nhiệm | XeScope" description="Cách XeScope thu thập, chuẩn hóa và tính toán dữ liệu xe; danh sách nguồn, credit ảnh và miễn trừ trách nhiệm.">
+  <div class="page-heading"><h1>Phương pháp & nguồn dữ liệu</h1><p>{LAST_UPDATED ? `Giá cập nhật gần nhất: ${LAST_UPDATED}.` : 'Chưa có giá nào được xác minh.'}</p></div>
+  <div class="mt-6 space-y-6">
+    <section class="panel space-y-2">
+      <h2 class="text-xl font-extrabold">Miễn trừ trách nhiệm</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm">
+        <li>Thông tin chỉ mang tính tham khảo, <strong>giá thực tế vui lòng liên hệ đại lý</strong>.</li>
+        <li>XeScope <strong>không liên kết chính thức</strong> với bất kỳ hãng xe hay đại lý nào. Logo/tên hãng chỉ dùng để nhận diện (nominative use) và không bị chỉnh sửa.</li>
+        <li>Không có giá trị tư vấn tài chính hay pháp lý.</li>
+      </ul>
+    </section>
+
+    <section class="panel space-y-2">
+      <h2 class="text-xl font-extrabold">Dữ liệu thiếu và dữ liệu chưa xác minh</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm">
+        <li>Trường nào không lấy được từ nguồn thì để trống và hiển thị “Chưa có dữ liệu”; hệ thống không điền số phỏng đoán.</li>
+        <li>Mỗi giá và nhóm thông số có nguồn (URL), ngày thu thập và cách lấy (HTML, PDF, Wayback hoặc nhập tay). Trường nào ngoài khoảng hợp lệ sẽ bị gắn “cần kiểm tra”.</li>
+        <li>Khi giá hoặc số trường thay đổi bất thường, bản cập nhật đi qua Pull Request để người duyệt xem trước.</li>
+        <li>Báo sai dữ liệu bằng liên kết “Báo sai dữ liệu” trên từng trang (GitHub Issue điền sẵn).</li>
+      </ul>
+    </section>
+
+    <section class="panel space-y-2">
+      <h2 class="text-xl font-extrabold">Nguồn dữ liệu (theo thứ tự ưu tiên)</h2>
+      <ol class="list-decimal space-y-1 pl-5 text-sm">
+        <li>Website chính hãng tại Việt Nam: bảng giá, thông số, brochure PDF.</li>
+        <li>Thông cáo báo chí chính hãng (giá/ngày ra mắt).</li>
+        <li>Wayback Machine cho lịch sử giá và thông số các đời trước (khoảng 1 bản chụp mỗi tháng).</li>
+        <li>Nguồn bên thứ ba chỉ để lấp trường còn thiếu, chỉ lấy số liệu (dữ kiện), không sao chép bài viết; chỉ dùng khi robots.txt và điều khoản cho phép.</li>
+        <li>ASEAN NCAP cho điểm an toàn.</li>
+      </ol>
+      <p class="data-note">Crawler tôn trọng robots.txt, tối đa 1 yêu cầu/2 giây/tên miền, không vượt đăng nhập, captcha hay paywall. User-Agent ghi rõ <a class="underline" href={REPO_URL}>địa chỉ dự án</a>.</p>
+      <p class="data-note">Hãng trong danh mục: {BRAND_LIST.map((b) => b.name).join(', ')}.</p>
+    </section>
+
+    <section class="panel space-y-2">
+      <h2 class="text-xl font-extrabold">Cách tính</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm">
+        <li><strong>Giá lăn bánh</strong> = giá niêm yết + lệ phí trước bạ (theo tỉnh/loại xe) + phí biển số + đăng kiểm + phí đường bộ 12 tháng + bảo hiểm TNDS (+ tùy chọn bảo hiểm vật chất, phí dịch vụ). Biểu phí nằm trong <code>data/fees/vn-registration.json</code>, mỗi mục có ngày hiệu lực và nguồn; <strong>hiện chưa được xác minh</strong>.{feeWarning ? ` ${feeWarning}` : ''}</li>
+        <li><strong>Radar 6 trục</strong> chuẩn hóa min–max trong cùng phân khúc; trục thiếu dữ liệu để trống thay vì cho điểm.</li>
+        <li><strong>TCO, trả góp, hòa vốn</strong> dùng giả định có thể chỉnh (giá xăng/điện, khấu hao, lãi suất). {DEFAULT_ASSUMPTIONS.metadata.message}</li>
+        <li><strong>Phân khúc</strong> theo hãng/báo chí; nếu suy theo luật (kiểu dáng + chiều dài) thì đánh dấu suy luận.</li>
+      </ul>
+    </section>
+
+    <section class="panel space-y-2" id="anh">
+      <h2 class="text-xl font-extrabold">Ảnh và yêu cầu gỡ</h2>
+      <p class="text-sm">Ảnh có credit và trang nguồn dưới mỗi ảnh. Xem <a class="underline" href={`${base}nguon-anh/`}>trang nguồn ảnh</a> để biết quy trình yêu cầu gỡ.</p>
+    </section>
+  </div>
 </BaseLayout>

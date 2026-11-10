@@ -7,6 +7,7 @@ import { formatVnd } from '../lib/format';
 import { getProvince, onProvinceChange } from '../lib/province-store';
 import { RADAR_AXES, radarScores } from '../lib/scoring';
 import { calculateTco, monthlyEnergyCost, primaryPowertrain } from '../lib/tco';
+import SizeOverlay from './SizeOverlay';
 
 const RECENT_KEY = 'xescope:recent-compare';
 const COLORS = ['#1769e0', '#e11d48', '#16a34a', '#d97706'];
@@ -158,7 +159,7 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
                 {picked.map((r) => (
                   <th class="p-3 text-left align-top" key={r.id}>
                     <a class="font-bold text-blue-700" href={r.href}>{label(r)}</a>
-                    <button type="button" class="ml-2 text-xs text-slate-400" aria-label={`Bỏ ${label(r)}`} onClick={() => remove(r.id)}>✕</button>
+                    <button type="button" class="ml-1 inline-flex min-h-[24px] min-w-[24px] items-center justify-center text-xs text-slate-600" aria-label={`Bỏ ${label(r)}`} onClick={() => remove(r.id)}>✕</button>
                     <div class="text-xs font-normal text-slate-500">{r.segmentLabel}</div>
                   </th>
                 ))}
@@ -166,7 +167,7 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
               <tbody>
                 {table.map(({ def, values, best }, i) => (
                   <>
-                    {(i === 0 || table[i - 1].def.group !== def.group) && <tr key={`g-${def.group}`}><td class="bg-slate-100 p-2 text-xs font-bold uppercase text-slate-500" colSpan={picked.length + 1}>{def.group}</td></tr>}
+                    {(i === 0 || table[i - 1].def.group !== def.group) && <tr key={`g-${def.group}`}><td class="bg-slate-100 p-2 text-xs font-bold uppercase text-slate-700" colSpan={picked.length + 1}>{def.group}</td></tr>}
                     <tr class="border-t border-slate-100" key={def.key}>
                       <td class="sticky left-0 bg-white p-3 font-medium">{def.label}</td>
                       {values.map((v, c) => (
@@ -186,6 +187,10 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
             <h2 class="text-lg font-extrabold">So sánh nhanh theo 6 trục (so với phân khúc)</h2>
             {radarHasData ? <div class="mx-auto mt-3 max-w-md"><canvas ref={radarRef} aria-label="Biểu đồ radar so sánh" role="img" /></div>
               : <p class="mt-2 text-sm text-slate-500">Chưa đủ dữ liệu thông số để vẽ biểu đồ radar.</p>}
+          </section>
+          <section class="panel">
+            <h2 class="text-lg font-extrabold">So sánh kích thước trực quan</h2>
+            <div class="mt-3"><SizeOverlay rows={picked} /></div>
           </section>
         </>
       )}

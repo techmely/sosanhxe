@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandLogo from '../components/BrandLogo.astro';
 import ModelDetail from '../components/ModelDetail';
 import Gallery from '../components/Gallery';
-import { BRAND_LIST, MODEL_LIST, getBrand, getModelsByBrand, getModelsBySegment, getPriceHistory, segmentIdOf } from '../lib/data';
+import { BRAND_LIST, MODEL_LIST, RECALLS, getBrand, getModelsByBrand, getModelsBySegment, getPriceHistory, segmentIdOf } from '../lib/data';
 import { formatVnd } from '../lib/format';
 import { reportUrl } from '../lib/report';
 
@@ -32,6 +32,8 @@ const rivals = model ? getModelsBySegment(segmentIdOf(model)).filter((m) => m.id
 const prices = model ? model.model_years.flatMap((y) => y.variants.map((v) => v.price_listed_vnd).filter((p): p is number => p !== null)) : [];
 const firstVariant = model?.model_years.at(-1)?.variants.find((v) => v.price_listed_vnd !== null);
 const yearLabel = model?.model_years.at(-1)?.year ?? '';
+const recalls = model ? RECALLS.filter((r) => r.model_id === model.id) : [];
+const timeline = model ? [...model.model_years].sort((a, b) => a.year - b.year) : [];
 const offerLd = model && prices.length ? {
   '@type': 'AggregateOffer', priceCurrency: 'VND', lowPrice: Math.min(...prices), highPrice: Math.max(...prices), offerCount: prices.length,
 } : undefined;
@@ -100,6 +102,23 @@ const crumbs = (items: Array<[string, string]>) => ({
     <div class="mt-6 space-y-8">
       <Gallery client:visible modelName={model!.name} years={model!.model_years.map((y) => ({ year: y.year, images: y.images }))} base={base} />
       <ModelDetail client:load modelId={model!.id} powertrain={model!.powertrain_types} years={model!.model_years} history={history} today={today} base={base} />
+
+      <section class="panel">
+        <h2 class="text-xl font-extrabold">Dòng thời gian thế hệ</h2>
+        <ol class="mt-3 space-y-2 border-l-2 border-blue-200 pl-4 text-sm">
+          {timeline.map((y) => (
+            <li><strong>{y.year}</strong> · {y.generation ?? 'Chưa rõ thế hệ'}{y.facelift ? ' · nâng cấp giữa vòng đời (facelift)' : ''}{y.launch_date_vn ? ` · ra mắt tại VN ${y.launch_date_vn}` : ''}</li>
+          ))}
+          {model!.status !== 'on_sale' && <li><strong>{model!.status === 'discontinued' ? 'Đã ngừng bán' : 'Sắp ra mắt'}</strong></li>}
+        </ol>
+      </section>
+
+      <section class="panel">
+        <h2 class="text-xl font-extrabold">Triệu hồi</h2>
+        {recalls.length === 0 ? <p class="mt-2 text-sm text-slate-500">Chưa có dữ liệu triệu hồi có nguồn cho dòng xe này.</p> : (
+          <ul class="mt-2 space-y-2 text-sm">{recalls.map((r) => <li><strong>{r.date}</strong> · {r.title} · <a class="underline" href={r.source_url} rel="noopener noreferrer">nguồn</a></li>)}</ul>
+        )}
+      </section>
 
       {rivals.length > 0 && (
         <section class="panel">

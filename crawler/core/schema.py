@@ -219,10 +219,38 @@ class SegmentDef(Base):
     body_type: BodyType
 
 
+class SalesEntry(Base):
+    model_id: str
+    units: int = Field(ge=0)
+
+
+class SalesMonth(Base):
+    """Monthly sales (VAMA or brand-published). Entered by hand or parsed from PDF; the source is mandatory."""
+
+    month: str = Field(pattern=r"^\d{4}-\d{2}$")
+    source_url: str
+    source_name: str
+    entries: list[SalesEntry] = Field(default_factory=list)
+
+
+class Recall(Base):
+    """One recall campaign taken from an official announcement; source_url is mandatory."""
+
+    id: str
+    model_id: str
+    date: str
+    title: str
+    description: str | None = None
+    affected_units: int | None = None
+    source_url: str
+
+
 # Registry used by scripts/export_schema.py
 EXPORTED = {
     "model": Model,
     "brand": Brand,
     "price-history": PriceHistory,
     "segment": SegmentDef,
+    "sales-month": SalesMonth,
+    "recall": Recall,
 }
