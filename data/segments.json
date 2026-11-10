@@ -42,6 +42,12 @@
     "body_type": "hatchback"
   },
   {
+    "id": "hatchback-hang-e",
+    "label": "Hatchback hạng E",
+    "segment": "E",
+    "body_type": "hatchback"
+  },
+  {
     "id": "mpv-hang-a",
     "label": "MPV hạng A",
     "segment": "A",

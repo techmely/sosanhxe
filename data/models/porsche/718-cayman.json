@@ -1,0 +1,263 @@
+{
+  "id": "porsche-718-cayman",
+  "brand_id": "porsche",
+  "name": "Porsche 718 Cayman",
+  "body_type": "coupe",
+  "segment": "D",
+  "segment_label": "Coupe hạng D",
+  "segment_inferred": true,
+  "origin": "CBU",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "porsche-718-cayman-tieu-chuan-2025",
+          "name": "Tiêu chuẩn",
+          "year": 2025,
+          "price_listed_vnd": 3950000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4379,
+              "width_mm": 1801,
+              "height_mm": 1295,
+              "wheelbase_mm": 2475,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": 1365,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": 2,
+              "trunk_l": 150,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 295.0,
+              "power_hp_original": 220.0,
+              "power_unit_original": "kw",
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "porsche-718-cayman-s-2025",
+          "name": "S",
+          "year": 2025,
+          "price_listed_vnd": 4870000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 4379,
+              "width_mm": 1801,
+              "height_mm": 1295,
+              "wheelbase_mm": 2475,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": 1385,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": 2,
+              "trunk_l": 150,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 344.6,
+              "power_hp_original": 257.0,
+              "power_unit_original": "kw",
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/porsche-718-cayman-487.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url_local": "img/porsche/porsche-718-cayman/2025/fbbe3f806679965e-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Porsche_718_Cayman_GT4_RS_at_the_2026_Adelaide_Rally_Street_Party_on_King_William_Road_%28028A4166%29.jpg/1280px-Porsche_718_Cayman_GT4_RS_at_the_2026_Adelaide_Rally_Street_Party_on_King_William_Road_%28028A4166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_RS_at_the_2026_Adelaide_Rally_Street_Party_on_King_William_Road_(028A4166).jpg",
+          "credit": "Yu Chu Chin / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2026
+        }
+      ]
+    }
+  ]
+}

@@ -34,7 +34,7 @@ SKIP_PAGES = {
     "hyundai/stargazer-x", "hyundai/i10-sedan",
 }
 # The page text of these mentions another body style (e.g. "Coupe") more often than the real one.
-BODY_OVERRIDE = {"audi-q8": "suv"}
+BODY_OVERRIDE = {"audi-q8": "suv", "honda-civic-type-r": "hatchback", "porsche-718-boxster": "coupe", "porsche-718-cayman": "coupe", "porsche-911-carrera": "coupe", "porsche-911-targa": "coupe", "porsche-taycan-cross-turismo": "suv"}
 # Older-style pages ("...-NNN.html") that the sitemap lists outside /brand/model: (brand, slug, path, display name or None).
 EXTRA_PAGES = [
     ("bmw", "x3", "danh-gia-bmw-x3-moi-236.html", None),
@@ -44,8 +44,13 @@ EXTRA_PAGES = [
     ("bmw", "530i", "danh-gia-bmw-530i-moi-nhat-214.html", None),
     ("bmw", "735i", "bmw-735i-1307.html", None),
     ("bmw", "i7", "bmw-i7-xdrive60-1159.html", "BMW i7"),
+    ("porsche", "718-boxster", "porsche-718-boxster-486.html", None),
+    ("porsche", "718-cayman", "porsche-718-cayman-487.html", None),
+    ("porsche", "911-carrera", "porsche-911-carrera-1-489.html", "Porsche 911 Carrera"),
+    ("porsche", "911-targa", "porsche-911-targa-495.html", None),
+    ("porsche", "taycan-cross-turismo", "porsche-taycan-cross-turismo-729.html", None),
 ]
-POWERTRAIN_OVERRIDE = {"bmw-i7": ["bev"]}
+POWERTRAIN_OVERRIDE = {"bmw-i7": ["bev"], "byd-sealion-6": ["phev"], "porsche-cayenne": ["ice", "phev"], "porsche-panamera": ["ice", "phev"], "porsche-taycan": ["bev"], "porsche-taycan-cross-turismo": ["bev"]}
 BODY_WORDS = [
     ("bán tải", "pickup"), ("pickup", "pickup"), ("crossover", "cuv"), ("cuv", "cuv"), ("hatchback", "hatchback"),
     ("sedan", "sedan"), ("minivan", "mpv"), ("mpv", "mpv"), ("đa dụng", "mpv"), ("suv", "suv"), ("coupe", "coupe"),
@@ -140,17 +145,17 @@ def parse_page(page: str):
     return h1, prices, spec_cols
 
 
-TEXT_PRICE = re.compile(r"^Giá xe\s+(.+?)(?:\s+(?:tại Việt Nam|mới nhất))?\s*:\s*(?:từ\s+)?(\d{1,2}(?:[.,]\d{1,3})?)\s*(tỷ|triệu)", re.I)
+TEXT_PRICE = re.compile(
+    r"Giá xe\s+([^:.]{3,70}?)(?:\s+(?:tại Việt Nam|mới nhất))?\s*:\s*(?:từ\s+)?(\d{1,4}(?:[.,]\d{1,3})?)\s*(tỷ|triệu)(?!\s*(?:Rp|IDR|baht|USD|RM|THB|AUD|MYR|NDT|CNY|Yên|JPY))", re.I)
 
 
 def text_prices(tree) -> list[tuple[str, int]]:
-    """Pages without a price table state prices as lines like "Giá xe Audi Q5: 2,390 tỷ VNĐ"; one variant per distinct name."""
+    """Pages without a price table state prices as phrases like "Giá xe Audi Q5: 2,390 tỷ VNĐ"; one variant per distinct name.
+    Prices quoted in another currency ("271,9 triệu Rp") are not Vietnamese prices and are ignored."""
     out: dict[str, int] = {}
     body = tree.body
-    for line in (nfc(x) for x in (body.text(separator="\n") if body else "").split("\n")):
-        m = TEXT_PRICE.match(line)
-        if not m:
-            continue
+    text = nfc(body.text(separator=" ") if body else "")
+    for m in TEXT_PRICE.finditer(text):
         num = float(m.group(2).replace(",", "."))
         price = int(round(num * (1_000_000_000 if m.group(3).lower() == "tỷ" else 1_000_000)))
         if 100_000_000 <= price <= 30_000_000_000:

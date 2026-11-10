@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandLogo from '../components/BrandLogo.astro';
 import ModelCard from '../components/ModelCard.astro';
 import HomeSearch from '../components/HomeSearch';
-import { BRAND_LIST, MODEL_LIST, getAllVariants, getModelsByBrand, LAST_UPDATED } from '../lib/data';
+import { BRAND_LIST, MODEL_LIST, getAllVariants, getModelsByBrand, getSegments, LAST_UPDATED } from '../lib/data';
 import { BODY_LABELS, groupByBody, modelCard } from '../lib/cards';
 import { formatVndCompact } from '../lib/format';
 
@@ -88,6 +88,13 @@ const pricedModels = priced.length;
         {g.cards.map((c) => <ModelCard card={c} />)}
       </div>
     ))}
+  </section>
+
+  <section class="section" id="phan-khuc">
+    <div class="section-head"><h2 class="block-title">Xe theo phân khúc</h2></div>
+    <div class="chips-row">
+      {getSegments().map((s) => <a class="tab" href={`${base}phan-khuc/${s.id}/`}>{s.label}</a>)}
+    </div>
   </section>
 
   <div class="mt-6 grid gap-4 md:grid-cols-3">

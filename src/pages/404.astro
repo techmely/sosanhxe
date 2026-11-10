@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Không tìm thấy trang | SoSanhXe" description="Trang bạn tìm không tồn tại hoặc đã được chuyển đi.">
+  <div class="page-heading">
+    <h1>Không tìm thấy trang</h1>
+    <p>Đường dẫn này không tồn tại hoặc đã được chuyển. Hãy thử tìm xe hoặc quay về trang chủ.</p>
+  </div>
+  <div class="hero-ctas mt-6">
+    <a class="btn btn-primary" href={base}>Về trang chủ</a>
+    <a class="btn" href={`${base}tim-xe/`}>Tìm xe</a>
+    <a class="btn" href={`${base}so-sanh/`}>So sánh xe</a>
+    <a class="btn" href={`${base}bang-gia/`}>Bảng giá</a>
+  </div>
+</BaseLayout>

@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { BRAND_LIST, MODEL_LIST, getSegments } from '../lib/data';
+import { BRAND_LIST, LAST_UPDATED, MODEL_LIST, getSegments } from '../lib/data';
 
 const paths = [
   '',
@@ -27,9 +27,12 @@ const paths = [
 
 export const GET: APIRoute = ({ site }) => {
   const base = new URL(import.meta.env.BASE_URL, site ?? new URL('https://techmely.github.io'));
+  const built = new Date().toISOString().slice(0, 10);
+  const lastmod = LAST_UPDATED ?? built;
   const urls = paths.map((path) => {
-    const loc = new URL(path, base).href;
-    return `<url><loc>${loc}</loc><changefreq>weekly</changefreq></url>`;
+    // canonical URLs end with "/" (GitHub Pages 301-redirects the bare form), so the sitemap must list the slash form
+    const loc = new URL(path && !path.endsWith('/') ? `${path}/` : path, base).href;
+    return `<url><loc>${loc}</loc><lastmod>${lastmod}</lastmod><changefreq>weekly</changefreq></url>`;
   }).join('');
   return new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`, {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
