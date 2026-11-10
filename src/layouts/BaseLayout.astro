@@ -1,16 +1,19 @@
 ---
 import '../styles.css';
 import AppLogo from '../components/AppLogo.astro';
+import ProvinceSelect from '../components/ProvinceSelect';
+import { LAST_UPDATED } from '../lib/data';
 
 const {
   title = 'XeScope | So sánh xe ô tô tại Việt Nam',
   description = 'Tra cứu giá xe, phiên bản, thông số và chi phí lăn bánh tại Việt Nam với dữ liệu minh bạch.',
   ogType = 'website',
+  ogImage = undefined,
   structuredData = [],
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site);
-const socialImage = new URL('og-image.svg', siteUrl);
+const socialImage = ogImage ? new URL(ogImage, Astro.site) : new URL('og/default.png', siteUrl);
 const defaultStructuredData = [
   {
     '@context': 'https://schema.org',
@@ -51,32 +54,57 @@ const defaultStructuredData = [
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <link rel="canonical" href={canonical} />
+    <link rel="manifest" href={`${import.meta.env.BASE_URL}manifest.webmanifest`} />
+    <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL}icons/icon-192.png`} />
+    <script is:inline>
+      (function () {
+        try {
+          var t = localStorage.getItem('xescope:theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
     <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
     <link rel="alternate" href={canonical} hreflang="vi-VN" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
     {defaultStructuredData.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
   </head>
   <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
     <header class="site-header">
       <nav class="site-nav">
         <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}><AppLogo /></a>
         <div class="nav-links">
-          <a href={`${import.meta.env.BASE_URL}bang-gia`}>Bảng giá</a>
-          <a href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh</a>
-          <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Lăn bánh</a>
+          <a href={`${import.meta.env.BASE_URL}tim-xe/`}>Tìm xe</a>
+          <a href={`${import.meta.env.BASE_URL}so-sanh/`}>So sánh</a>
+          <a href={`${import.meta.env.BASE_URL}bang-gia/`}>Bảng giá</a>
+          <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh/`}>Lăn bánh</a>
+          <a href={`${import.meta.env.BASE_URL}goi-y/`}>Gợi ý</a>
         </div>
+        <div class="flex items-center gap-2"><ProvinceSelect client:load /><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button></div>
       </nav>
     </header>
-    <main class="site-main">
+    <main class="site-main" id="main" data-pagefind-body>
       <slot />
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
         <div><AppLogo compact /><p class="mt-2">Dữ liệu minh bạch, dễ so sánh xe tại Việt Nam.</p></div>
-        <a href={`${import.meta.env.BASE_URL}phuong-phap`}>Phương pháp & nguồn</a>
+        <div class="space-y-1 text-right">
+          <p class="data-note">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}` : 'Chưa có dữ liệu giá đã xác minh'}</p>
+          <p><a href={`${import.meta.env.BASE_URL}xep-hang/`}>Xếp hạng</a> · <a href={`${import.meta.env.BASE_URL}an-toan/`}>An toàn</a> · <a href={`${import.meta.env.BASE_URL}xe-dien/`}>Xe điện</a> · <a href={`${import.meta.env.BASE_URL}ban-chay/`}>Bán chạy</a> · <a href={`${import.meta.env.BASE_URL}trieu-hoi/`}>Triệu hồi</a> · <a href={`${import.meta.env.BASE_URL}chi-phi-so-huu/`}>Chi phí sở hữu</a> · <a href={`${import.meta.env.BASE_URL}phuong-phap/`}>Phương pháp & nguồn</a> · <a href={`${import.meta.env.BASE_URL}nguon-anh/`}>Nguồn ảnh</a> · <a href={`${import.meta.env.BASE_URL}bang-gia/lich-su/`}>Lịch sử giá</a></p>
+        </div>
       </div>
     </footer>
+    <script is:inline define:vars={{ base: import.meta.env.BASE_URL }}>
+      document.getElementById('theme-toggle')?.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('xescope:theme', next); } catch (e) {}
+      });
+      if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') {
+        navigator.serviceWorker && navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(function () {});
+      }
+    </script>
   </body>
 </html>

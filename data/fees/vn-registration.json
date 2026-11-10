@@ -2,13 +2,29 @@
   "metadata": {
     "verified": false,
     "message": "Biểu phí cần xác minh trước khi sử dụng cho quyết định tài chính.",
-    "updated_at": "2026-11-09"
+    "updated_at": "2026-11-09",
+    "provinces_note": "Danh sách 34 tỉnh/thành theo đơn vị hành chính sau sáp nhập 2025; cần đối chiếu với văn bản chính thức."
   },
   "registration_tax": {
     "by_province": {
-      "ha-noi": { "amount": 0.12, "verified": false, "source_url": null, "effective_date": null },
-      "tp-ho-chi-minh": { "amount": 0.10, "verified": false, "source_url": null, "effective_date": null },
-      "default": { "amount": 0.10, "verified": false, "source_url": null, "effective_date": null }
+      "ha-noi": {
+        "amount": 0.12,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      "tp-ho-chi-minh": {
+        "amount": 0.1,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      "default": {
+        "amount": 0.1,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      }
     },
     "bev_incentive": {
       "rate": 0,
@@ -21,9 +37,24 @@
   },
   "plate_fee": {
     "by_province": {
-      "ha-noi": { "amount": 20000000, "verified": false, "source_url": null, "effective_date": null },
-      "tp-ho-chi-minh": { "amount": 20000000, "verified": false, "source_url": null, "effective_date": null },
-      "default": { "amount": 1000000, "verified": false, "source_url": null, "effective_date": null }
+      "ha-noi": {
+        "amount": 20000000,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      "tp-ho-chi-minh": {
+        "amount": 20000000,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      "default": {
+        "amount": 1000000,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      }
     }
   },
   "inspection_fee": {
@@ -40,9 +71,199 @@
   },
   "compulsory_liability_insurance": {
     "seat_bands": [
-      { "max_seats": 5, "amount": 480700, "verified": false, "source_url": null, "effective_date": null },
-      { "max_seats": 11, "amount": 873400, "verified": false, "source_url": null, "effective_date": null },
-      { "max_seats": 100, "amount": 1437000, "verified": false, "source_url": null, "effective_date": null }
+      {
+        "max_seats": 5,
+        "amount": 480700,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      {
+        "max_seats": 11,
+        "amount": 873400,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      },
+      {
+        "max_seats": 100,
+        "amount": 1437000,
+        "verified": false,
+        "source_url": null,
+        "effective_date": null
+      }
     ]
-  }
+  },
+  "provinces": [
+    {
+      "id": "ha-noi",
+      "name": "Hà Nội",
+      "type": "city"
+    },
+    {
+      "id": "tp-ho-chi-minh",
+      "name": "TP. Hồ Chí Minh",
+      "type": "city"
+    },
+    {
+      "id": "hai-phong",
+      "name": "Hải Phòng",
+      "type": "city"
+    },
+    {
+      "id": "da-nang",
+      "name": "Đà Nẵng",
+      "type": "city"
+    },
+    {
+      "id": "can-tho",
+      "name": "Cần Thơ",
+      "type": "city"
+    },
+    {
+      "id": "hue",
+      "name": "Huế",
+      "type": "city"
+    },
+    {
+      "id": "tuyen-quang",
+      "name": "Tuyên Quang",
+      "type": "province"
+    },
+    {
+      "id": "cao-bang",
+      "name": "Cao Bằng",
+      "type": "province"
+    },
+    {
+      "id": "lai-chau",
+      "name": "Lai Châu",
+      "type": "province"
+    },
+    {
+      "id": "lao-cai",
+      "name": "Lào Cai",
+      "type": "province"
+    },
+    {
+      "id": "thai-nguyen",
+      "name": "Thái Nguyên",
+      "type": "province"
+    },
+    {
+      "id": "dien-bien",
+      "name": "Điện Biên",
+      "type": "province"
+    },
+    {
+      "id": "lang-son",
+      "name": "Lạng Sơn",
+      "type": "province"
+    },
+    {
+      "id": "son-la",
+      "name": "Sơn La",
+      "type": "province"
+    },
+    {
+      "id": "phu-tho",
+      "name": "Phú Thọ",
+      "type": "province"
+    },
+    {
+      "id": "bac-ninh",
+      "name": "Bắc Ninh",
+      "type": "province"
+    },
+    {
+      "id": "quang-ninh",
+      "name": "Quảng Ninh",
+      "type": "province"
+    },
+    {
+      "id": "ninh-binh",
+      "name": "Ninh Bình",
+      "type": "province"
+    },
+    {
+      "id": "thanh-hoa",
+      "name": "Thanh Hóa",
+      "type": "province"
+    },
+    {
+      "id": "nghe-an",
+      "name": "Nghệ An",
+      "type": "province"
+    },
+    {
+      "id": "ha-tinh",
+      "name": "Hà Tĩnh",
+      "type": "province"
+    },
+    {
+      "id": "quang-tri",
+      "name": "Quảng Trị",
+      "type": "province"
+    },
+    {
+      "id": "quang-ngai",
+      "name": "Quảng Ngãi",
+      "type": "province"
+    },
+    {
+      "id": "gia-lai",
+      "name": "Gia Lai",
+      "type": "province"
+    },
+    {
+      "id": "khanh-hoa",
+      "name": "Khánh Hòa",
+      "type": "province"
+    },
+    {
+      "id": "lam-dong",
+      "name": "Lâm Đồng",
+      "type": "province"
+    },
+    {
+      "id": "dak-lak",
+      "name": "Đắk Lắk",
+      "type": "province"
+    },
+    {
+      "id": "dong-nai",
+      "name": "Đồng Nai",
+      "type": "province"
+    },
+    {
+      "id": "tay-ninh",
+      "name": "Tây Ninh",
+      "type": "province"
+    },
+    {
+      "id": "vinh-long",
+      "name": "Vĩnh Long",
+      "type": "province"
+    },
+    {
+      "id": "dong-thap",
+      "name": "Đồng Tháp",
+      "type": "province"
+    },
+    {
+      "id": "ca-mau",
+      "name": "Cà Mau",
+      "type": "province"
+    },
+    {
+      "id": "an-giang",
+      "name": "An Giang",
+      "type": "province"
+    },
+    {
+      "id": "hung-yen",
+      "name": "Hưng Yên",
+      "type": "province"
+    }
+  ]
 }

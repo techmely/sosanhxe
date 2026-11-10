@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { MODEL_LIST } from '../lib/data';
+import { REPO_URL } from '../lib/report';
+
+const images = MODEL_LIST.flatMap((m) => m.model_years.flatMap((y) => y.images.map((i) => ({ m, y: y.year, i }))));
+---
+
+<BaseLayout title="Nguồn ảnh và yêu cầu gỡ ảnh | XeScope" description="Credit, nguồn gốc ảnh trên XeScope và quy trình gỡ ảnh khi chủ sở hữu yêu cầu.">
+  <div class="page-heading"><h1>Nguồn ảnh</h1><p>Ảnh chỉ dùng để nhận diện và minh họa; bản quyền thuộc chủ sở hữu.</p></div>
+  <section class="panel mt-6 space-y-2 text-sm">
+    <h2 class="text-lg font-extrabold">Yêu cầu gỡ ảnh</h2>
+    <p>Nếu bạn là chủ sở hữu ảnh và muốn gỡ, hãy <a class="underline" href={`${REPO_URL}/issues/new?title=${encodeURIComponent('[Gỡ ảnh] ')}&labels=takedown`} rel="noopener noreferrer">mở một GitHub Issue</a> kèm URL trang chứa ảnh. Ảnh sẽ được gỡ khỏi repository trong thời gian sớm nhất và thêm vào danh sách loại trừ của crawler.</p>
+  </section>
+  <section class="mt-6">
+    <h2 class="mb-3 text-lg font-extrabold">Danh sách ảnh đang dùng ({images.length})</h2>
+    {images.length === 0 ? <p class="panel text-slate-600">Hiện chưa có ảnh nào được lưu. Khi có, từng ảnh sẽ được liệt kê cùng credit và trang nguồn.</p> : (
+      <ul class="space-y-2 text-sm">
+        {images.map(({ m, y, i }) => <li class="panel"><strong>{m.name} {y}</strong> · {i.credit ?? 'Không rõ credit'} · {i.source_page ? <a class="underline" href={i.source_page} rel="noopener noreferrer">trang nguồn</a> : 'chưa có trang nguồn'}</li>)}
+      </ul>
+    )}
+  </section>
+</BaseLayout>

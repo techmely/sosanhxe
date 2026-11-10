@@ -7,7 +7,14 @@ export interface FeeRule {
   effective_date: string;
 }
 
+export interface Province {
+  id: string;
+  name: string;
+  type: 'city' | 'province';
+}
+
 export interface FeeData {
+  provinces: Province[];
   metadata: {
     verified: boolean;
     message: string;
@@ -63,4 +70,64 @@ export interface RegistrationBreakdown {
   serviceFeeVnd: number;
   totalVnd: number;
   feeDataVerified: boolean;
+}
+
+import type { z } from 'zod';
+import type {
+  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema, SalesMonthSchema, RecallSchema,
+} from './schema';
+
+export type Brand = z.infer<typeof BrandSchema>;
+export type Model = z.infer<typeof ModelSchema>;
+export type ModelYear = z.infer<typeof ModelYearSchema>;
+export type Variant = z.infer<typeof VariantSchema>;
+export type Specs = z.infer<typeof SpecsSchema>;
+export type CarImage = z.infer<typeof ImageSchema>;
+export type SegmentInfo = z.infer<typeof SegmentSchema>;
+export type SalesMonth = z.infer<typeof SalesMonthSchema>;
+export type Recall = z.infer<typeof RecallSchema>;
+
+/** A variant flattened with the context needed by compare/filter/quiz code. */
+export interface FlatVariant {
+  variant: Variant;
+  model: Model;
+  brand: Brand;
+  year: number;
+}
+
+export interface PricePoint {
+  variant_id: string;
+  date: string;
+  price_listed_vnd: number | null;
+  source_url: string;
+}
+
+import type { z } from 'zod';
+import type {
+  BrandSchema, ModelSchema, ModelYearSchema, VariantSchema, SpecsSchema, ImageSchema, SegmentSchema, SalesMonthSchema, RecallSchema,
+} from './schema';
+
+export type Brand = z.infer<typeof BrandSchema>;
+export type Model = z.infer<typeof ModelSchema>;
+export type ModelYear = z.infer<typeof ModelYearSchema>;
+export type Variant = z.infer<typeof VariantSchema>;
+export type Specs = z.infer<typeof SpecsSchema>;
+export type CarImage = z.infer<typeof ImageSchema>;
+export type SegmentInfo = z.infer<typeof SegmentSchema>;
+export type SalesMonth = z.infer<typeof SalesMonthSchema>;
+export type Recall = z.infer<typeof RecallSchema>;
+
+/** A variant flattened with the context needed by compare/filter/quiz code. */
+export interface FlatVariant {
+  variant: Variant;
+  model: Model;
+  brand: Brand;
+  year: number;
+}
+
+export interface PricePoint {
+  variant_id: string;
+  date: string;
+  price_listed_vnd: number | null;
+  source_url: string;
 }

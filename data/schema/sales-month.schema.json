@@ -1,0 +1,55 @@
+{
+  "$defs": {
+    "SalesEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "units": {
+          "minimum": 0,
+          "title": "Units",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "model_id",
+        "units"
+      ],
+      "title": "SalesEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Monthly sales (VAMA or brand-published). Entered by hand or parsed from PDF; the source is mandatory.",
+  "properties": {
+    "month": {
+      "pattern": "^\\d{4}-\\d{2}$",
+      "title": "Month",
+      "type": "string"
+    },
+    "source_url": {
+      "title": "Source Url",
+      "type": "string"
+    },
+    "source_name": {
+      "title": "Source Name",
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "$ref": "#/$defs/SalesEntry"
+      },
+      "title": "Entries",
+      "type": "array"
+    }
+  },
+  "required": [
+    "month",
+    "source_url",
+    "source_name"
+  ],
+  "title": "SalesMonth",
+  "type": "object"
+}

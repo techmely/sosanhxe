@@ -1,0 +1,16 @@
+{
+  "name": "XeScope – So sánh xe ô tô tại Việt Nam",
+  "short_name": "XeScope",
+  "description": "Tra cứu giá, thông số và so sánh xe ô tô tại Việt Nam.",
+  "lang": "vi",
+  "start_url": "/sosanhxe/",
+  "scope": "/sosanhxe/",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#1552c8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

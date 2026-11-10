@@ -1,0 +1,18 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "npx astro preview --port 4321",
+      "startServerReadyPattern": "Local",
+      "url": ["http://localhost:4321/sosanhxe/", "http://localhost:4321/sosanhxe/toyota-vios/", "http://localhost:4321/sosanhxe/so-sanh/?v=vios-g-2025,creta-dac-biet-2025"],
+      "numberOfRuns": 1,
+      "settings": { "formFactor": "mobile", "screenEmulation": { "mobile": true, "width": 390, "height": 844, "deviceScaleFactor": 2, "disabled": false } }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.9 }],
+        "categories:accessibility": ["error", { "minScore": 0.9 }],
+        "categories:seo": ["error", { "minScore": 0.9 }]
+      }
+    }
+  }
+}

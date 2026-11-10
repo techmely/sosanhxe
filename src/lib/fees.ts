@@ -1,5 +1,5 @@
 import feeData from '../../data/fees/vn-registration.json';
-import type { FeeData, RegistrationBreakdown, RegistrationInput } from './types';
+import type { FeeData, Province, RegistrationBreakdown, RegistrationInput } from './types';
 
 const FEES = feeData as FeeData;
 
@@ -76,4 +76,16 @@ export function getFeeWarningMessage(): string | null {
 
 export function listSupportedProvinces(): string[] {
   return Object.keys(FEES.registration_tax.by_province).sort();
+}
+
+export function listProvinces(): Province[] {
+  return FEES.provinces;
+}
+
+export function getProvinceName(id: string): string {
+  return FEES.provinces.find((p) => p.id === id)?.name ?? id;
+}
+
+export function getRegistrationTaxRateFor(province: string, powertrain: RegistrationInput['powertrain'], calculationDate: string): number {
+  return getRegistrationTaxRate(province, powertrain, calculationDate);
 }

@@ -3,4 +3,16 @@
 ## 2026-11-09
 - Khởi tạo bản MVP theo Phase 1 với dữ liệu seed tay cho 2 hãng và 3 mẫu xe để ưu tiên khả năng build/deploy trước.
 - Biểu phí lăn bánh được tạo với cấu trúc đầy đủ và `verified: false` cho toàn bộ mục; UI luôn cảnh báo cần xác minh.
-- Các phần crawler adapter mới tạo skeleton interface, chưa crawl thật để tránh đưa số liệu không xác minh.
+- Các phần crawler adapter mới tạo skeleton interface, chưa crawl thật để tránh đưa số liệu không xác minh vào.
+
+## 2026-11-10 (hoàn thiện theo PLAN)
+- **Giữ 18 hãng** trong config (thêm Nissan, Isuzu, Volkswagen, Subaru, Skoda, GAC so với 12 hãng trong plan) theo quyết định của người dùng.
+- **Seed cũ bị làm sạch:** 4 giá seed của Toyota/Hyundai trước đây ghi `method: html`/`crawled_at` dù được nhập tay, nay đổi `method: manual`; vẫn là số chưa xác minh. Mẫu stub trong `catalog.json` được đánh `needs_review: true` và bỏ các `price_source_url` đoán. `body_type` chuẩn hóa về danh sách trong schema (`mini-suv`→`suv`, `crossover`→`cuv`); `origin`/`segment` của stub là nhập tay, cần người duyệt.
+- **Adapter 18 hãng chưa kiểm chứng với web thật:** dùng parser HTML chung theo selector cấu hình (`config/adapters.yaml`) và test bằng fixture tự dựng. Lần chạy thử `crawl --brand toyota` trả 404 ở URL trong `brands.yaml`, nên URL/selector từng hãng phải được kiểm tra trước khi dùng cho dữ liệu thật. Không có số liệu crawl giả nào được ghi vào `data/`.
+- **Crawler chỉ cập nhật mẫu đã có trong `data/`** (phân khúc/kiểu dáng là dữ liệu do người duyệt nhập, không suy đoán). Mẫu lạ chỉ vào `crawl-report.md`.
+- **Giả định TCO/trả góp** (`data/config/assumptions.json`: giá xăng, điện, lãi suất, khấu hao) là giá trị mẫu để minh họa, `verified: false`, chỉnh được trên UI. Danh sách 34 tỉnh/thành sau sáp nhập 2025 viết theo hiểu biết hiện có, cần đối chiếu văn bản chính thức.
+- **Hàm tính lăn bánh** dùng mức mặc định cho tỉnh chưa khai báo riêng (chỉ Hà Nội, TP.HCM có mức riêng trong dữ liệu mẫu).
+- **P2 cần nguồn ngoài** (NCAP, VAMA bán chạy, triệu hồi): dựng cấu trúc dữ liệu + UI + trạng thái rỗng + validate (`data/sales/`, `data/recalls/`, `specs.safety.ncap`); chưa điền dữ liệu vì không có nguồn đã xác minh. “Quãng đường thực tế” của xe điện chỉ hiển thị số công bố và kWh/100km suy ra từ pin/quãng đường, không ước lượng thêm.
+- **Chưa làm (P3):** giá xe cũ, bình luận Giscus, song ngữ.
+- Hình so sánh kích thước dùng hình chữ nhật đúng tỉ lệ dài/rộng/cao, không vẽ silhouette xe.
+- Lighthouse đo cục bộ (mobile, preview): Performance ≥ 98, Accessibility 100, SEO 100 cho trang chủ, dòng xe, so sánh, lăn bánh. Font Be Vietnam Pro tự host qua `@fontsource` để bỏ yêu cầu render-blocking tới Google Fonts.

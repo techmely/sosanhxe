@@ -7,7 +7,9 @@
   "segment_label": "SUV hạng B",
   "origin": "CKD",
   "origin_country": "Việt Nam",
-  "powertrain_types": ["ice"],
+  "powertrain_types": [
+    "ice"
+  ],
   "status": "on_sale",
   "model_years": [
     {
@@ -25,14 +27,17 @@
           "price_source_url": "https://www.hyundai.com/vn/vi/xe-creta",
           "promotion_note": null,
           "specs": {
-            "transmission": { "type": "CVT", "gears": null }
+            "transmission": {
+              "type": "CVT",
+              "gears": null
+            }
           },
           "sources": [
             {
               "field_group": "price",
               "url": "https://www.hyundai.com/vn/vi/xe-creta",
               "crawled_at": "2026-11-01",
-              "method": "html"
+              "method": "manual"
             }
           ]
         }

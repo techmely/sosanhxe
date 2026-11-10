@@ -6,3 +6,7 @@ dist/
 __pycache__/
 *.pyc
 coverage/
+public/search-index.json
+crawl-report*.md
+test-results/
+playwright-report/

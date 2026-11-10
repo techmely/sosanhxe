@@ -1,48 +1,21 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import BrandLogo from '../../components/BrandLogo.astro';
-import { BRAND_LIST, getModelsByBrand } from '../../lib/data';
+// Legacy route kept for old links: canonical page is /{brand}/.
+import { BRAND_LIST } from '../../lib/data';
 
 export function getStaticPaths() {
   return BRAND_LIST.map((brand) => ({ params: { brand: brand.id } }));
 }
-
-const { brand } = Astro.params;
-const brandData = BRAND_LIST.find((item) => item.id === brand);
-const models = getModelsByBrand(brand!);
-if (!brandData) {
-  throw new Error(`Brand not found: ${brand}`);
-}
+const target = `${import.meta.env.BASE_URL}${Astro.params.brand}/`;
 ---
 
-<BaseLayout
-  title={`${brandData.name}: giá xe và các mẫu xe | XeScope`}
-  description={`Tra cứu giá xe ${brandData.name}, phiên bản đang bán, phân khúc và thông tin tham khảo tại Việt Nam.`}
-  structuredData={[{
-    '@context': 'https://schema.org',
-    '@type': 'Brand',
-    name: brandData.name,
-    url: new URL(`${import.meta.env.BASE_URL}hang/${brandData.id}`, Astro.site),
-    sameAs: brandData.official_site,
-  }]}
->
-  <div class="page-heading">
-    <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Tất cả hãng xe</a>
-    <BrandLogo brand={brandData} size="lg" />
-    <h1>{brandData.name}</h1>
-    <p>{brandData.distributor_vn} · {brandData.country}</p>
-  </div>
-  <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-600">
-    <span class="status-pill">{models.length} mẫu xe tham khảo</span>
-    <a class="font-semibold text-blue-700 underline-offset-4 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a>
-  </div>
-  <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-    {models.map((model) => (
-      <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${import.meta.env.BASE_URL}${model.id}`}>
-        <p class="text-lg font-extrabold">{model.name}</p>
-        <p class="mt-1 text-sm text-slate-500">{model.segment_label}</p>
-        <span class="mt-5 inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Xem chi tiết →</span>
-      </a>
-    ))}
-  </div>
-</BaseLayout>
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Chuyển hướng…</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={new URL(target, Astro.site)} />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+  </head>
+  <body><a href={target}>Chuyển đến trang hãng</a></body>
+</html>

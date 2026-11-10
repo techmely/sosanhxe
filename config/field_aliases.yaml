@@ -1,7 +1,33 @@
-power_hp:
-  - Công suất cực đại
-  - Công suất tối đa
-  - Max power
-length_mm:
-  - Dài x Rộng x Cao
-  - Overall length
+# Nhãn tiếng Việt/Anh -> field chuẩn (đường dẫn trong Specs). So khớp không phân biệt hoa thường/dấu cách thừa.
+price_listed_vnd: [Giá niêm yết, Giá bán lẻ đề xuất, Giá từ, Price, MSRP]
+dimensions.length_mm: [Dài x Rộng x Cao, Kích thước tổng thể (DxRxC), Kích thước (DxRxC), Chiều dài, Dài, Overall length, Length]
+dimensions.width_mm: [Chiều rộng, Rộng, Overall width, Width]
+dimensions.height_mm: [Chiều cao, Cao, Overall height, Height]
+dimensions.wheelbase_mm: [Chiều dài cơ sở, Wheelbase]
+dimensions.ground_clearance_mm: [Khoảng sáng gầm xe, Khoảng sáng gầm, Ground clearance]
+dimensions.curb_weight_kg: [Trọng lượng không tải, Khối lượng không tải, Curb weight]
+dimensions.gross_weight_kg: [Trọng lượng toàn tải, Khối lượng toàn tải, Gross weight]
+dimensions.turning_radius_m: [Bán kính quay vòng, Bán kính vòng quay tối thiểu, Turning radius]
+dimensions.seats: [Số chỗ ngồi, Số chỗ, Seats]
+dimensions.trunk_l: [Dung tích khoang hành lý, Thể tích khoang hành lý, Cargo volume]
+dimensions.fuel_tank_l: [Dung tích bình nhiên liệu, Dung tích thùng nhiên liệu, Fuel tank]
+engine.type: [Loại động cơ, Động cơ, Engine type]
+engine.displacement_cc: [Dung tích xy lanh, Dung tích công tác, Displacement]
+engine.cylinders: [Số xy lanh, Cylinders]
+engine.power_hp: [Công suất cực đại, Công suất tối đa, Công suất, Max power, Power]
+engine.torque_nm: [Mô men xoắn cực đại, Mô-men xoắn cực đại, Mô men xoắn tối đa, Max torque, Torque]
+electric.motor_power_kw: [Công suất động cơ điện, Motor power]
+electric.battery_kwh: [Dung lượng pin, Dung lượng ắc quy, Battery capacity]
+electric.range_km: [Quãng đường di chuyển, Quãng đường một lần sạc, Range]
+electric.dc_fast_kw: [Công suất sạc nhanh DC, Sạc nhanh DC, DC fast charging]
+electric.ac_kw: [Công suất sạc AC, Sạc AC, AC charging]
+transmission.type: [Hộp số, Loại hộp số, Transmission]
+drivetrain: [Hệ dẫn động, Dẫn động, Drivetrain]
+wheels.tire_size: [Kích thước lốp, Lốp xe, Tire size]
+wheels.rim_inch: [Kích thước mâm, Mâm xe, Wheel size]
+fuel_consumption_l100km.combined: [Mức tiêu hao nhiên liệu kết hợp, Tiêu hao nhiên liệu hỗn hợp, Combined consumption]
+fuel_consumption_l100km.urban: [Mức tiêu hao nhiên liệu trong đô thị, Trong đô thị, Urban]
+fuel_consumption_l100km.extra_urban: [Mức tiêu hao nhiên liệu ngoài đô thị, Ngoài đô thị, Extra-urban]
+safety.airbags: [Số túi khí, Túi khí, Airbags]
+comfort.screen_inch: [Màn hình giải trí, Màn hình cảm ứng, Display]
+warranty.years: [Bảo hành, Thời gian bảo hành, Warranty]

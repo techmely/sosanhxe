@@ -3,16 +3,32 @@ name: Crawl History
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   history:
     strategy:
+      fail-fast: false
       matrix:
-        brand: [toyota, hyundai, vinfast]
+        brand: [toyota, hyundai, vinfast, kia, mazda, honda, ford, mitsubishi, nissan, suzuki, isuzu, peugeot, volkswagen, mg, subaru, byd, skoda, gac]
     runs-on: ubuntu-latest
+    timeout-minutes: 340 # GitHub caps a job at 6 hours
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
       - run: pip install -r crawler/requirements.txt
-      - run: python -m crawler.run --brand "${{ matrix.brand }}" --mode history
+      - run: python -m crawler.run --brand "${{ matrix.brand }}" --mode history --report "crawl-report-${{ matrix.brand }}.md"
+      - run: python -m scripts.validate
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/history-${{ matrix.brand }}
+          title: "data: lịch sử giá ${{ matrix.brand }} (Wayback)"
+          body-path: crawl-report-${{ matrix.brand }}.md
+          add-paths: data/prices
+          commit-message: "chore(data): price history ${{ matrix.brand }}"

@@ -1,8 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import FilterApp from '../components/FilterApp';
+import { BRAND_LIST, getSegments } from '../lib/data';
+
+const brands = BRAND_LIST.map((b) => ({ id: b.id, label: b.name }));
+const segments = getSegments().map((s) => ({ id: s.id, label: s.label }));
 ---
 
-<BaseLayout title="Tìm xe | XeScope">
-  <h1 class="text-2xl font-bold">Tìm xe nâng cao</h1>
-  <p class="mt-2 text-slate-600">Bản MVP: bộ lọc nâng cao sẽ dùng dữ liệu từ search-index.json ở phase tiếp theo.</p>
+<BaseLayout title="Tìm xe theo ngân sách và nhu cầu | XeScope" description="Lọc xe theo giá, hãng, kiểu dáng, phân khúc, nhiên liệu, hộp số, dẫn động, số chỗ, ADAS và ASEAN NCAP.">
+  <div class="page-heading">
+    <h1>Tìm xe</h1>
+    <p>Bộ lọc được lưu trên URL để chia sẻ.</p>
+  </div>
+  <div class="mt-6"><FilterApp client:load base={import.meta.env.BASE_URL} brands={brands} segments={segments} /></div>
 </BaseLayout>

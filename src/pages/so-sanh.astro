@@ -1,41 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { MODEL_LIST } from '../lib/data';
-import { formatVnd } from '../lib/format';
+import CompareApp from '../components/CompareApp';
+import { getCatalogRows } from '../lib/catalog';
 
-const selected = Astro.url.searchParams.get('v')?.split(',').filter(Boolean) ?? [];
-const selectedVariants = MODEL_LIST.flatMap((model) =>
-  model.model_years.flatMap((yearData) =>
-    yearData.variants
-      .filter((variant) => selected.includes(variant.id))
-      .map((variant) => ({ modelName: model.name, year: yearData.year, ...variant })),
-  ),
-).slice(0, 4);
+const rows = getCatalogRows();
+const today = new Date().toISOString().slice(0, 10);
 ---
 
-<BaseLayout title="So sánh xe | XeScope">
-  <h1 class="text-2xl font-bold">So sánh xe</h1>
-  <p class="text-slate-600">Chọn tối đa 4 phiên bản bằng URL: ?v=id1,id2...</p>
-  <div class="mt-4 overflow-x-auto rounded-lg border bg-white">
-    <table class="min-w-full border-collapse text-sm">
-      <thead>
-        <tr class="bg-slate-100">
-          <th class="sticky left-0 bg-slate-100 p-3 text-left">Thông số</th>
-          {selectedVariants.map((variant) => (
-            <th class="p-3 text-left">{variant.modelName} {variant.name}</th>
-          ))}
-        </tr>
-      </thead>
-      <tbody>
-        <tr class="border-t">
-          <td class="sticky left-0 bg-white p-3 font-medium">Giá niêm yết</td>
-          {selectedVariants.map((variant) => <td class="p-3">{formatVnd(variant.price_listed_vnd)}</td>)}
-        </tr>
-        <tr class="border-t">
-          <td class="sticky left-0 bg-white p-3 font-medium">Hộp số</td>
-          {selectedVariants.map((variant) => <td class="p-3">{variant.specs.transmission.type ?? 'Chưa có dữ liệu'}</td>)}
-        </tr>
-      </tbody>
-    </table>
+<BaseLayout title="So sánh xe ô tô tại Việt Nam | XeScope" description="So sánh tối đa 4 phiên bản xe: giá niêm yết, lăn bánh, thông số, an toàn và chi phí sở hữu.">
+  <div class="page-heading">
+    <h1>So sánh xe</h1>
+    <p>Chọn tối đa 4 phiên bản. Liên kết trên thanh địa chỉ có thể chia sẻ.</p>
+  </div>
+  <div class="mt-6">
+    <CompareApp client:load rows={rows} today={today} base={import.meta.env.BASE_URL} />
   </div>
 </BaseLayout>

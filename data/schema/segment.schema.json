@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "label": {
+      "title": "Label",
+      "type": "string"
+    },
+    "segment": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "title": "Segment",
+      "type": "string"
+    },
+    "body_type": {
+      "enum": [
+        "sedan",
+        "hatchback",
+        "suv",
+        "cuv",
+        "mpv",
+        "pickup",
+        "van",
+        "coupe"
+      ],
+      "title": "Body Type",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "label",
+    "segment",
+    "body_type"
+  ],
+  "title": "SegmentDef",
+  "type": "object"
+}
