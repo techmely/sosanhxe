@@ -181,7 +181,7 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
                 ))}
               </tbody>
             </table>
-            <p class="p-3 text-xs text-slate-500">Giá niêm yết tham khảo, giá lăn bánh và TCO là ước tính theo biểu phí/giả định chưa xác minh. Giá thực tế liên hệ đại lý.</p>
+            <p class="p-3 text-xs text-slate-500">Giá niêm yết tham khảo, giá lăn bánh và TCO là ước tính theo biểu phí/giả định tham khảo. Giá thực tế liên hệ đại lý.</p>
           </div>
           <section class="panel">
             <h2 class="text-lg font-extrabold">So sánh nhanh theo 6 trục (so với phân khúc)</h2>

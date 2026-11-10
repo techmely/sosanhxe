@@ -40,7 +40,7 @@ const defaultStructuredData = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#e5322d" />
+    <meta name="theme-color" content="#ffb703" />
     <meta property="og:type" content={ogType} />
     <meta property="og:locale" content="vi_VN" />
     <meta property="og:site_name" content="SoSanhXe" />
@@ -62,6 +62,8 @@ const defaultStructuredData = [
           var t = localStorage.getItem('xescope:theme');
           if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           document.documentElement.setAttribute('data-theme', t);
+          var a = localStorage.getItem('sosanhxe:accent');
+          if (a && a !== 'yellow') document.documentElement.setAttribute('data-accent', a);
         } catch (e) {}
       })();
     </script>
@@ -73,11 +75,29 @@ const defaultStructuredData = [
     <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
     <div class="util-bar">
       <div class="util-inner">
-        <span class="util-note">{LAST_UPDATED ? `Giá cập nhật ${LAST_UPDATED}` : 'Giá chưa xác minh'} · chỉ mang tính tham khảo</span>
+        <span class="util-note">{LAST_UPDATED ? `Giá cập nhật ${LAST_UPDATED}` : 'Giá tham khảo'} · chỉ mang tính tham khảo</span>
         <div class="util-right">
           <span class="util-label">Khu vực lăn bánh:</span><ProvinceSelect client:load />
           <a href={`${import.meta.env.BASE_URL}phuong-phap/`}>Nguồn dữ liệu</a>
-          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button>
+          <div class="theme-wrap">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Tuỳ chỉnh giao diện" aria-haspopup="true" aria-expanded="false" aria-controls="theme-panel">🎨 Giao diện</button>
+            <div class="theme-panel" id="theme-panel" role="dialog" aria-label="Tuỳ chỉnh giao diện" hidden>
+              <h3>Chế độ</h3>
+              <div class="theme-modes">
+                <button type="button" data-mode="light" aria-pressed="false">☀️ Sáng</button>
+                <button type="button" data-mode="dark" aria-pressed="false">🌙 Tối</button>
+                <button type="button" data-mode="auto" aria-pressed="false">Tự động</button>
+              </div>
+              <h3>Màu chủ đạo</h3>
+              <div class="swatches">
+                <button type="button" class="swatch" data-accent="yellow" aria-label="Vàng" title="Vàng" aria-pressed="false"><i style="background:#ffc400"></i></button>
+                <button type="button" class="swatch" data-accent="red" aria-label="Đỏ" title="Đỏ" aria-pressed="false"><i style="background:#e5322d"></i></button>
+                <button type="button" class="swatch" data-accent="blue" aria-label="Xanh dương" title="Xanh dương" aria-pressed="false"><i style="background:#2563eb"></i></button>
+                <button type="button" class="swatch" data-accent="green" aria-label="Xanh lá" title="Xanh lá" aria-pressed="false"><i style="background:#059669"></i></button>
+                <button type="button" class="swatch" data-accent="purple" aria-label="Tím" title="Tím" aria-pressed="false"><i style="background:#7c3aed"></i></button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -117,17 +137,50 @@ const defaultStructuredData = [
       <div class="site-footer-inner">
         <div><AppLogo compact /><p class="mt-2">Dữ liệu minh bạch, dễ so sánh xe tại Việt Nam.</p></div>
         <div class="space-y-1 text-right">
-          <p class="data-note">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}` : 'Chưa có dữ liệu giá đã xác minh'}</p>
+          <p class="data-note">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}` : 'Chưa có dữ liệu giá cập nhật'}</p>
           <p><a href={`${import.meta.env.BASE_URL}xep-hang/`}>Xếp hạng</a> · <a href={`${import.meta.env.BASE_URL}an-toan/`}>An toàn</a> · <a href={`${import.meta.env.BASE_URL}xe-dien/`}>Xe điện</a> · <a href={`${import.meta.env.BASE_URL}ban-chay/`}>Bán chạy</a> · <a href={`${import.meta.env.BASE_URL}trieu-hoi/`}>Triệu hồi</a> · <a href={`${import.meta.env.BASE_URL}chi-phi-so-huu/`}>Chi phí sở hữu</a> · <a href={`${import.meta.env.BASE_URL}phuong-phap/`}>Phương pháp & nguồn</a> · <a href={`${import.meta.env.BASE_URL}nguon-anh/`}>Nguồn ảnh</a> · <a href={`${import.meta.env.BASE_URL}bang-gia/lich-su/`}>Lịch sử giá</a></p>
         </div>
       </div>
     </footer>
     <script is:inline define:vars={{ base: import.meta.env.BASE_URL }}>
-      document.getElementById('theme-toggle')?.addEventListener('click', function () {
-        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('xescope:theme', next); } catch (e) {}
-      });
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        var panel = document.getElementById('theme-panel');
+        if (!btn || !panel) return;
+        function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+        function set(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+        function sync() {
+          var stored = get('xescope:theme');
+          var mode = stored === 'light' || stored === 'dark' ? stored : 'auto';
+          var accent = get('sosanhxe:accent') || 'yellow';
+          panel.querySelectorAll('[data-mode]').forEach(function (el) { el.setAttribute('aria-pressed', String(el.getAttribute('data-mode') === mode)); });
+          panel.querySelectorAll('[data-accent]').forEach(function (el) { el.setAttribute('aria-pressed', String(el.getAttribute('data-accent') === accent)); });
+        }
+        function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+        btn.addEventListener('click', function () {
+          panel.hidden = !panel.hidden;
+          btn.setAttribute('aria-expanded', String(!panel.hidden));
+          sync();
+        });
+        document.addEventListener('click', function (e) { if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) close(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+        panel.addEventListener('click', function (e) {
+          var t = e.target.closest('button');
+          if (!t) return;
+          var mode = t.getAttribute('data-mode');
+          var accent = t.getAttribute('data-accent');
+          if (mode) {
+            if (mode === 'auto') { set('xescope:theme', null); root.setAttribute('data-theme', window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+            else { set('xescope:theme', mode); root.setAttribute('data-theme', mode); }
+          }
+          if (accent) {
+            set('sosanhxe:accent', accent);
+            if (accent === 'yellow') root.removeAttribute('data-accent'); else root.setAttribute('data-accent', accent);
+          }
+          sync();
+        });
+      })();
       if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') {
         navigator.serviceWorker && navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(function () {});
       }

@@ -10,7 +10,7 @@ const feeWarning = getFeeWarningMessage();
 ---
 
 <BaseLayout title="Phương pháp, nguồn dữ liệu và miễn trừ trách nhiệm | SoSanhXe" description="Cách SoSanhXe thu thập, chuẩn hóa và tính toán dữ liệu xe; danh sách nguồn, credit ảnh và miễn trừ trách nhiệm.">
-  <div class="page-heading"><h1>Phương pháp & nguồn dữ liệu</h1><p>{LAST_UPDATED ? `Giá cập nhật gần nhất: ${LAST_UPDATED}.` : 'Chưa có giá nào được xác minh.'}</p></div>
+  <div class="page-heading"><h1>Phương pháp & nguồn dữ liệu</h1><p>{LAST_UPDATED ? `Giá cập nhật gần nhất: ${LAST_UPDATED}.` : 'Chưa có giá nào được cập nhật.'}</p></div>
   <div class="mt-6 space-y-6">
     <section class="panel space-y-2">
       <h2 class="text-xl font-extrabold">Miễn trừ trách nhiệm</h2>
@@ -22,7 +22,7 @@ const feeWarning = getFeeWarningMessage();
     </section>
 
     <section class="panel space-y-2">
-      <h2 class="text-xl font-extrabold">Dữ liệu thiếu và dữ liệu chưa xác minh</h2>
+      <h2 class="text-xl font-extrabold">Dữ liệu thiếu và dữ liệu tham khảo</h2>
       <ul class="list-disc space-y-1 pl-5 text-sm">
         <li>Trường nào không lấy được từ nguồn thì để trống và hiển thị “Chưa có dữ liệu”; hệ thống không điền số phỏng đoán.</li>
         <li>Mỗi giá và nhóm thông số có nguồn (URL), ngày thu thập và cách lấy (HTML, PDF, Wayback hoặc nhập tay). Trường nào ngoài khoảng hợp lệ sẽ bị gắn “cần kiểm tra”.</li>

@@ -6,8 +6,8 @@
   "start_url": "/sosanhxe/",
   "scope": "/sosanhxe/",
   "display": "standalone",
-  "background_color": "#f4f8fc",
-  "theme_color": "#1552c8",
+  "background_color": "#f5f6f8",
+  "theme_color": "#ffb703",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },

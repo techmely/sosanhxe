@@ -11,7 +11,7 @@ export default function RollingInline({ price, powertrain, seats, today }: { pri
   return (
     <div class="mt-3 rounded-xl bg-slate-50 p-3 text-sm">
       <p>Lăn bánh ước tính tại <strong>{getProvinceName(province)}</strong>: <strong class="text-blue-700">{formatVnd(r.totalVnd)}</strong></p>
-      {getFeeWarningMessage() && <p class="data-note mt-1">Biểu phí cần xác minh.</p>}
+      {getFeeWarningMessage() && <p class="data-note mt-1">Biểu phí chỉ mang tính tham khảo.</p>}
     </div>
   );
 }

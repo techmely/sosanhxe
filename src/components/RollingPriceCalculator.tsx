@@ -59,7 +59,7 @@ export default function RollingPriceCalculator({ rows, today }: { rows: CatalogR
         {service && <label class="block text-sm">Số tiền (₫)<input class="field" inputMode="numeric" value={serviceFee} onInput={(e) => setServiceFee((e.target as HTMLInputElement).value)} /></label>}
       </form>
       <div>
-        {warning && <p class="warn" role="note">⚠️ Biểu phí cần xác minh. {warning}</p>}
+        {warning && <p class="warn" role="note">⚠️ Biểu phí chỉ mang tính tham khảo. {warning}</p>}
         {!result || !row ? <p class="panel">Chưa có dữ liệu giá cho phiên bản này nên chưa thể tính lăn bánh.</p> : (
           <div class="panel overflow-hidden p-0">
             <table class="w-full text-sm"><tbody>

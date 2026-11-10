@@ -30,8 +30,8 @@ export const GET: APIRoute = async ({ params }) => {
     ? `${model.segment_label}${prices.length ? ` · từ ${formatVndCompact(Math.min(...prices))}` : ' · giá đang cập nhật'}`
     : 'Tra cứu và so sánh xe ô tô tại Việt Nam';
   const brand = model ? getBrand(model.brand_id)?.name : undefined;
-  const tree = el('div', { width: '100%', height: '100%', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: '#10233f', color: '#fff', fontFamily: 'BVP, BVPv' }, [
-    el('div', { fontSize: 34, color: '#93c5fd', fontWeight: 700 }, brand ? `SoSanhXe · ${brand}` : 'SoSanhXe'),
+  const tree = el('div', { width: '100%', height: '100%', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: '#1f2430', color: '#fff', fontFamily: 'BVP, BVPv' }, [
+    el('div', { fontSize: 34, color: '#ffd60a', fontWeight: 700 }, brand ? `SoSanhXe · ${brand}` : 'SoSanhXe'),
     el('div', { flexDirection: 'column' }, [
       el('div', { fontSize: 80, fontWeight: 700, lineHeight: 1.1 }, title),
       el('div', { fontSize: 38, color: '#cbd5e1', marginTop: 20 }, sub),

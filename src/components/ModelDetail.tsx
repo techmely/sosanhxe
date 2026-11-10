@@ -72,7 +72,7 @@ export default function ModelDetail({ modelId, powertrain, years, history, today
             </tbody>
           </table>
         </div>
-        <p class="data-note mt-2">Lăn bánh tính theo tỉnh/thành đang chọn ở thanh trên cùng; biểu phí chưa xác minh.</p>
+        <p class="data-note mt-2">Lăn bánh tính theo tỉnh/thành đang chọn ở thanh trên cùng; biểu phí chỉ mang tính tham khảo.</p>
       </section>
 
       <section>

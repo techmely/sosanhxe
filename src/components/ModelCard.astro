@@ -21,6 +21,6 @@ const tag = card.powertrains.includes('bev') ? 'Điện' : card.powertrains.incl
     {card.priceMin !== null
       ? <span class="car-card-price"><b>{formatVndCompact(card.priceMin)}</b>{card.priceMax !== card.priceMin && <small> – {formatVndCompact(card.priceMax)}</small>}</span>
       : <span class="car-card-price car-card-price--na">Chưa có dữ liệu giá</span>}
-    <span class="car-card-meta">{card.variants} phiên bản{card.unverified ? ' · chờ xác minh' : ''}</span>
+    <span class="car-card-meta">{card.variants} phiên bản{card.unverified ? ' · tham khảo' : ''}</span>
   </span>
 </a>

@@ -107,7 +107,7 @@ const pricedModels = priced.length;
     <div class="car-grid">{cheapest.slice(0, 8).map((c, i) => <ModelCard card={c} rank={i < 3 ? i + 1 : undefined} />)}</div>
   </section>
 
-  <p class="data-note mt-6">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}.` : 'Chưa có dữ liệu giá đã xác minh.'} Giá tham khảo, có thể khác giá đại lý. Ảnh: Wikimedia Commons (ghi nguồn từng ảnh).</p>
+  <p class="data-note mt-6">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}.` : 'Chưa có dữ liệu giá cập nhật.'} Giá tham khảo, có thể khác giá đại lý. Ảnh: Wikimedia Commons (ghi nguồn từng ảnh).</p>
 
   <script is:inline>
     document.querySelectorAll('[data-tab]').forEach(function (tab) {

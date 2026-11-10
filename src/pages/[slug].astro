@@ -108,7 +108,7 @@ const crumbs = (items: Array<[string, string]>) => ({
         <h1>{model!.name}</h1>
         <p class="text-sm text-slate-600">{model!.segment_label}{model!.origin_country ? ` · ${model!.origin_country}` : ''}{model!.origin ? ` · ${model!.origin}` : ''}</p>
         <p class="model-hero-price">{prices.length ? <><b>{formatVnd(Math.min(...prices))}</b>{prices.length > 1 && Math.max(...prices) !== Math.min(...prices) ? <small> – {formatVnd(Math.max(...prices))}</small> : null}</> : <span class="text-slate-500 text-base">Chưa có dữ liệu giá</span>}</p>
-        <p class="data-note">{model!.model_years.flatMap((y) => y.variants).length} phiên bản{model!.needs_review ? ' · dữ liệu đang chờ xác minh' : ''}</p>
+        <p class="data-note">{model!.model_years.flatMap((y) => y.variants).length} phiên bản{model!.needs_review ? ' · dữ liệu tham khảo' : ''}</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href={`${base}so-sanh/`}>So sánh</a>
           <a class="btn" href={`${base}tinh-gia-lan-banh/`}>Tính lăn bánh</a>

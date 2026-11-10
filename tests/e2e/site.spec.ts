@@ -33,7 +33,7 @@ test('compare: only-differences toggle hides identical rows', async ({ page }) =
 
 test('rolling price calculator uses the selected province and shows the unverified warning', async ({ page }) => {
   await page.goto('tinh-gia-lan-banh/');
-  await expect(page.getByText('Biểu phí cần xác minh').first()).toBeVisible();
+  await expect(page.getByText('Biểu phí chỉ mang tính tham khảo').first()).toBeVisible();
   await page.locator('#calc-province').selectOption('ha-noi');
   const total = page.getByText('Giá lăn bánh ước tính').locator('xpath=following-sibling::td');
   const hanoi = await total.first().innerText();
@@ -114,9 +114,12 @@ for (const route of ROUTES) {
 test('dark mode toggle persists and PWA manifest is served', async ({ page, request }) => {
   await page.goto('');
   await page.locator('#theme-toggle').click();
-  const theme = await page.locator('html').getAttribute('data-theme');
+  await page.getByRole('button', { name: /Tối/ }).click();
+  await page.getByRole('button', { name: 'Đỏ' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await page.reload();
-  await expect(page.locator('html')).toHaveAttribute('data-theme', theme!);
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(page.locator('html')).toHaveAttribute('data-accent', 'red');
   const manifest = await request.get('manifest.webmanifest');
   expect((await manifest.json()).short_name).toBe('SoSanhXe');
   expect((await request.get('icons/icon-192.png')).ok()).toBeTruthy();
