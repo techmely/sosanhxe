@@ -1081,7 +1081,30 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/porsche/porsche-taycan/2025/7a3afc015b076b82-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/PORSCHE_TAYCAN_China_%2812%29.jpg/1280px-PORSCHE_TAYCAN_China_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:PORSCHE_TAYCAN_China_(12).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 632,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        },
+        {
+          "url_local": "img/porsche/porsche-taycan/2025/f1a026bb9c972629-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Porsche_Taycan_GTS_%28interior%29_%28taken_in_2022%29_%28Kyoto%2C_Japan%29.jpg/1280px-Porsche_Taycan_GTS_%28interior%29_%28taken_in_2022%29_%28Kyoto%2C_Japan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_GTS_(interior)_(taken_in_2022)_(Kyoto,_Japan).jpg",
+          "credit": "Aos.1905 / CC BY 4.0",
+          "width": 1200,
+          "height": 515,
+          "type": "interior",
+          "color_name": null,
+          "year": 2022
+        }
+      ]
     }
   ]
 }

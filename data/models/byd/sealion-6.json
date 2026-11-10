@@ -244,6 +244,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/byd/byd-sealion-6/2026/a5e4ad057842b692-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Sealion_6_DM-i_interior.jpg/1280px-BYD_Sealion_6_DM-i_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_6_DM-i_interior.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2025
         }
       ]
     }
