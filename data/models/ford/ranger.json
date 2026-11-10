@@ -1,0 +1,786 @@
+{
+  "id": "ford-ranger",
+  "brand_id": "ford",
+  "name": "Ford Ranger",
+  "body_type": "pickup",
+  "segment": "D",
+  "segment_label": "Bán tải hạng D",
+  "origin": "CKD",
+  "origin_country": "Việt Nam",
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "model_years": [
+    {
+      "year": 2026,
+      "generation": "Thế hệ 5",
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "ford-ranger-raptor-2026",
+          "name": "Raptor",
+          "year": 2026,
+          "price_listed_vnd": 1202000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-wildtrak-2-0l-4x4at-2026",
+          "name": "Wildtrak 2.0L 4x4AT",
+          "year": 2026,
+          "price_listed_vnd": 965000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 5362,
+              "width_mm": 1918,
+              "height_mm": 1875,
+              "wheelbase_mm": 3270,
+              "ground_clearance_mm": 235,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": 6.35,
+              "seats": 5,
+              "trunk_l": null,
+              "fuel_tank_l": 86.0
+            },
+            "engine": {
+              "type": "Bi Turbo Diesel 2.0L i4 TDCi",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 207.1,
+              "power_hp_original": 210.0,
+              "power_unit_original": "ps",
+              "power_rpm": 3750,
+              "torque_nm": 500.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "AT",
+              "gears": 10
+            },
+            "drivetrain": "4WD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "255/65 R18",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/ford/ranger",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-xlt-2-0l-4x4-at-2026",
+          "name": "XLT 2.0L 4x4 AT",
+          "year": 2026,
+          "price_listed_vnd": 830000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "AT",
+              "gears": null
+            },
+            "drivetrain": "4WD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-xls-2-0l-4x4-at-2026",
+          "name": "XLS 2.0L 4x4 AT",
+          "year": 2026,
+          "price_listed_vnd": 756000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 5362,
+              "width_mm": 1918,
+              "height_mm": 1875,
+              "wheelbase_mm": 3270,
+              "ground_clearance_mm": 235,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": 6.35,
+              "seats": 5,
+              "trunk_l": null,
+              "fuel_tank_l": 86.0
+            },
+            "engine": {
+              "type": "Turbo Diesel 2.0L, i4, TDCi",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 167.7,
+              "power_hp_original": 170.0,
+              "power_unit_original": "ps",
+              "power_rpm": 3500,
+              "torque_nm": 405.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "AT",
+              "gears": 6
+            },
+            "drivetrain": "4WD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "225/70 R16",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/ford/ranger",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-xls-2-0l-4x2at-2026",
+          "name": "XLS 2.0L 4x2AT",
+          "year": 2026,
+          "price_listed_vnd": 688000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": 5362,
+              "width_mm": 1918,
+              "height_mm": 1875,
+              "wheelbase_mm": 3270,
+              "ground_clearance_mm": 235,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": 6.35,
+              "seats": 5,
+              "trunk_l": null,
+              "fuel_tank_l": 86.0
+            },
+            "engine": {
+              "type": "Turbo Diesel 2.0L, i4, TDCi",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 167.7,
+              "power_hp_original": 170.0,
+              "power_unit_original": "ps",
+              "power_rpm": 3500,
+              "torque_nm": 405.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "AT",
+              "gears": 6
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": "225/70 R16",
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/ford/ranger",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-xls-2-0l-4x2-mt-2026",
+          "name": "XLS 2.0L 4x2 MT",
+          "year": 2026,
+          "price_listed_vnd": 665000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "MT",
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "ford-ranger-xl-2-0l-4x4-mt-2026",
+          "name": "XL 2.0L 4x4 MT",
+          "year": 2026,
+          "price_listed_vnd": 659000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": "MT",
+              "gears": null
+            },
+            "drivetrain": "4WD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/gia-xe-ban-tai-pickup-201",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "needs_review": true
+}

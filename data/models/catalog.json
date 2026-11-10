@@ -168,48 +168,6 @@
     "needs_review": true
   },
   {
-    "id": "ford-ranger",
-    "brand_id": "ford",
-    "name": "Ford Ranger",
-    "body_type": "pickup",
-    "segment": "D",
-    "segment_label": "Bán tải hạng D",
-    "origin": "CKD",
-    "origin_country": "Việt Nam",
-    "powertrain_types": [
-      "ice"
-    ],
-    "status": "on_sale",
-    "model_years": [
-      {
-        "year": 2025,
-        "generation": "Thế hệ 5",
-        "facelift": false,
-        "launch_date_vn": null,
-        "variants": [
-          {
-            "id": "ranger-2025",
-            "name": "Ranger",
-            "year": 2025,
-            "price_listed_vnd": null,
-            "price_updated_at": null,
-            "price_source_url": null,
-            "promotion_note": null,
-            "specs": {
-              "transmission": {
-                "type": "AT",
-                "gears": 10
-              }
-            },
-            "sources": []
-          }
-        ],
-        "images": []
-      }
-    ],
-    "needs_review": true
-  },
-  {
     "id": "mitsubishi-xforce",
     "brand_id": "mitsubishi",
     "name": "Mitsubishi Xforce",
@@ -325,48 +283,6 @@
               "transmission": {
                 "type": "AT",
                 "gears": 4
-              }
-            },
-            "sources": []
-          }
-        ],
-        "images": []
-      }
-    ],
-    "needs_review": true
-  },
-  {
-    "id": "isuzu-d-max",
-    "brand_id": "isuzu",
-    "name": "Isuzu D-Max",
-    "body_type": "pickup",
-    "segment": "D",
-    "segment_label": "Bán tải hạng D",
-    "origin": "CBU",
-    "origin_country": "Thái Lan",
-    "powertrain_types": [
-      "ice"
-    ],
-    "status": "on_sale",
-    "model_years": [
-      {
-        "year": 2025,
-        "generation": "Thế hệ 3",
-        "facelift": true,
-        "launch_date_vn": null,
-        "variants": [
-          {
-            "id": "d-max-2025",
-            "name": "D-Max",
-            "year": 2025,
-            "price_listed_vnd": null,
-            "price_updated_at": null,
-            "price_source_url": null,
-            "promotion_note": null,
-            "specs": {
-              "transmission": {
-                "type": "AT",
-                "gears": 6
               }
             },
             "sources": []
