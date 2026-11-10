@@ -6,7 +6,7 @@
   "segment": "E",
   "segment_label": "SUV hạng E",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CBU",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -121,6 +121,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/land-rover/defender",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -155,7 +161,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -229,6 +235,12 @@
               "url": "https://giaxeoto.vn/land-rover/defender",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -261,7 +273,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -333,6 +345,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/land-rover/defender",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

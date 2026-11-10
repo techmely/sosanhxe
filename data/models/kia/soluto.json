@@ -1,0 +1,53 @@
+{
+  "id": "kia-soluto",
+  "brand_id": "kia",
+  "name": "Kia Soluto",
+  "body_type": "sedan",
+  "segment": "B",
+  "segment_label": "Sedan hạng B",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2023,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "kia-soluto-2023",
+          "name": "Soluto",
+          "year": 2023,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 5
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

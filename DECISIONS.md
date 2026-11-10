@@ -25,3 +25,9 @@
 - Spec values are filled only when a spec table exists and its column matches the variant name; everything else stays null.
 - 8 non-Vietnamese-market-first brands (Lexus, Audi, BMW, Mercedes-Benz, Volvo, Land Rover, Porsche, MINI) were added with `enabled: false` (no adapter), official_site = global brand site, so the importer has somewhere to put their models.
 
+## Kaggle "Vietnam Automobile Dataset" (bonbanh.com, MIT) (2026-11-10)
+- `scripts/import_kaggle_bonbanh.py data.csv` (CSV is downloaded by hand, not committed). The rows are classified ads, mostly used cars, so **no ad price is ever written to `price_listed_vnd`**.
+- Existing models: origin (CKD/CBU), seats and fuel are filled only when it is currently null and >= 80% of >= 5 listings agree; each touched variant gets a `model_meta` source record pointing at the dataset.
+- New models: only non-luxury brands, >= 15 listings, with new-car ads from the newest model years; added as price-less stubs (`needs_review`, `segment_inferred` from new-car ad prices). Luxury brands are skipped because a price band cannot separate e.g. a C-Class from an S-Class. `status: on_sale` reflects the dataset snapshot, not today.
+- Used-car prices/market data are not modelled (P3, out of scope).
+

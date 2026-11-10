@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 381.0,
               "power_hp_original": 381.0,
               "power_unit_original": "hp",
@@ -127,6 +127,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/bmw/x5",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 381.0,
               "power_hp_original": 381.0,
               "power_unit_original": "hp",
@@ -241,6 +247,12 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -347,6 +359,12 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -379,7 +397,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -451,6 +469,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/bmw/x5",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

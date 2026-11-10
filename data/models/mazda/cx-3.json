@@ -6,7 +6,7 @@
   "segment": "B",
   "segment_label": "SUV hạng B",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CBU",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 110.0,
               "power_hp_original": 110.0,
               "power_unit_original": "hp",
@@ -129,6 +129,12 @@
               "url": "https://giaxeoto.vn/mazda/cx-3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 110.0,
               "power_hp_original": 110.0,
               "power_unit_original": "hp",
@@ -239,6 +245,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mazda/cx-3",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 110.0,
               "power_hp_original": 110.0,
               "power_unit_original": "hp",
@@ -351,6 +363,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mazda/cx-3",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -385,7 +403,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 110.0,
               "power_hp_original": 110.0,
               "power_unit_original": "hp",
@@ -463,6 +481,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mazda/cx-3",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

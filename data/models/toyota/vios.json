@@ -30,6 +30,12 @@
             "transmission": {
               "type": "CVT",
               "gears": null
+            },
+            "dimensions": {
+              "seats": 5
+            },
+            "engine": {
+              "fuel": "xang"
             }
           },
           "sources": [
@@ -38,6 +44,12 @@
               "url": "https://www.toyota.com.vn/o-to/toyota-vios",
               "crawled_at": "2026-11-01",
               "method": "manual"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }

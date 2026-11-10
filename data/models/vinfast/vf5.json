@@ -6,7 +6,7 @@
   "segment": "B",
   "segment_label": "SUV hạng B",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "bev"
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": 134.0,
               "power_hp_original": 134.0,
               "power_unit_original": "hp",
@@ -127,6 +127,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/vinfast/vf5",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

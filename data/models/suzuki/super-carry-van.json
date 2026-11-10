@@ -1,0 +1,53 @@
+{
+  "id": "suzuki-super-carry-van",
+  "brand_id": "suzuki",
+  "name": "Suzuki Super Carry Van",
+  "body_type": "mpv",
+  "segment": "A",
+  "segment_label": "MPV hạng A",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2023,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "suzuki-super-carry-van-2023",
+          "name": "Super Carry Van",
+          "year": 2023,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 2
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

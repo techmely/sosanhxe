@@ -1,0 +1,53 @@
+{
+  "id": "ford-transit",
+  "brand_id": "ford",
+  "name": "Ford Transit",
+  "body_type": "mpv",
+  "segment": "C",
+  "segment_label": "MPV hạng C",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "ford-transit-2024",
+          "name": "Transit",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": null
+            },
+            "engine": {
+              "fuel": "dau"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

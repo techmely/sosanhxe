@@ -6,6 +6,12 @@
     "body_type": "coupe"
   },
   {
+    "id": "cuv-hang-b",
+    "label": "CUV hạng B",
+    "segment": "B",
+    "body_type": "cuv"
+  },
+  {
     "id": "cuv-hang-c",
     "label": "CUV hạng C",
     "segment": "C",

@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -129,6 +129,12 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -239,6 +245,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -353,6 +365,12 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -385,7 +403,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -463,6 +481,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -497,7 +521,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -575,6 +599,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

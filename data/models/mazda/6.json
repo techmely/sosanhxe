@@ -1,0 +1,53 @@
+{
+  "id": "mazda-6",
+  "brand_id": "mazda",
+  "name": "Mazda 6",
+  "body_type": "sedan",
+  "segment": "C",
+  "segment_label": "Sedan hạng C",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "mazda-6-2024",
+          "name": "6",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 5
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

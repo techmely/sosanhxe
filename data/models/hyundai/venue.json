@@ -6,7 +6,7 @@
   "segment": "B",
   "segment_label": "SUV hạng B",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 118.4,
               "power_hp_original": 120.0,
               "power_unit_original": "ps",
@@ -129,6 +129,12 @@
               "url": "https://giaxeoto.vn/hyundai/venue",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
@@ -151,7 +157,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 118.4,
               "power_hp_original": 120.0,
               "power_unit_original": "ps",
@@ -239,6 +245,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/hyundai/venue",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }

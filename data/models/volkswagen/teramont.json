@@ -1,0 +1,53 @@
+{
+  "id": "volkswagen-teramont",
+  "brand_id": "volkswagen",
+  "name": "Volkswagen Teramont",
+  "body_type": "suv",
+  "segment": "E",
+  "segment_label": "SUV hạng E",
+  "segment_inferred": true,
+  "origin": "CBU",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [],
+      "variants": [
+        {
+          "id": "volkswagen-teramont-2024",
+          "name": "Teramont",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": null
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
