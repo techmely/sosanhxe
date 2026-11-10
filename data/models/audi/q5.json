@@ -1,0 +1,262 @@
+{
+  "id": "audi-q5",
+  "brand_id": "audi",
+  "name": "Audi Q5",
+  "body_type": "suv",
+  "segment": "E",
+  "segment_label": "SUV hạng E",
+  "segment_inferred": true,
+  "origin": null,
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2025,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "audi-q5-audi-q5-2025",
+          "name": "Tiêu chuẩn",
+          "year": 2025,
+          "price_listed_vnd": 2390000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/audi/q5",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/audi/q5",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "audi-q5-sportback-2025",
+          "name": "Sportback",
+          "year": 2025,
+          "price_listed_vnd": 2490000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/audi/q5",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": null,
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": null,
+              "power_hp_original": null,
+              "power_unit_original": null,
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": null,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": null,
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": null,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/audi/q5",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url_local": "img/audi/audi-q5/2025/57e8ad2b944739ee-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/AUDI_Q5_8R_China_%2883%29.jpg/1280px-AUDI_Q5_8R_China_%2883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:AUDI_Q5_8R_China_(83).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 797,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2026
+        },
+        {
+          "url_local": "img/audi/audi-q5/2025/7317afab3c70d742-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Audi_Q5_interior.jpg/1280px-Audi_Q5_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Audi_Q5_interior.jpg",
+          "credit": "Shixart1985 / CC BY 2.0",
+          "width": 1200,
+          "height": 801,
+          "type": "interior",
+          "color_name": null,
+          "year": 2024
+        }
+      ]
+    }
+  ]
+}

@@ -118,7 +118,7 @@ const crumbs = (items: Array<[string, string]>) => ({
       </div>
     </div>
 
-    <div class="mt-6 space-y-8">
+    <div class="model-body">
       <Gallery client:visible modelName={model!.name} years={model!.model_years.map((y) => ({ year: y.year, images: y.images }))} base={base} />
       <ModelDetail client:load modelId={model!.id} powertrain={model!.powertrain_types} years={model!.model_years} history={history} today={today} base={base} />
 

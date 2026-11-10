@@ -5,7 +5,7 @@ keeps its page URL + crawl date, is flagged needs_review, and unknown values sta
 Body type comes from the page ("Kiểu xe"/title); the segment is inferred from body type + length
 (config/segments.yaml) and flagged segment_inferred. Models without a clear body type or length are skipped.
 
-Usage: python -m scripts.import_giaxeoto_all [--limit N] [--dry-run]
+Usage: python -m scripts.import_giaxeoto_all [--limit N] [--dry-run] [--brand id,id]
 """
 from __future__ import annotations
 
@@ -33,6 +33,8 @@ SKIP_PAGES = {
     "ford/territory-sport", "mitsubishi/xforce-ultimate", "mitsubishi/triton-glx", "mitsubishi/xpander-cross",
     "hyundai/stargazer-x", "hyundai/i10-sedan",
 }
+# The page text of these mentions another body style (e.g. "Coupe") more often than the real one.
+BODY_OVERRIDE = {"audi-q8": "suv"}
 BODY_WORDS = [
     ("bán tải", "pickup"), ("pickup", "pickup"), ("crossover", "cuv"), ("cuv", "cuv"), ("hatchback", "hatchback"),
     ("sedan", "sedan"), ("minivan", "mpv"), ("mpv", "mpv"), ("đa dụng", "mpv"), ("suv", "suv"), ("coupe", "coupe"),
@@ -122,7 +124,27 @@ def parse_page(page: str):
         elif not spec_cols and (head.startswith(("thông số", "phiên bản xe")) and len(rows[0]) > 1):
             cols = rows[0][1:]
             spec_cols = {c: [(r[0], r[i + 1]) for r in rows[1:] if len(r) > i + 1] for i, c in enumerate(cols)}
+    if not prices:
+        prices = text_prices(tree)
     return h1, prices, spec_cols
+
+
+TEXT_PRICE = re.compile(r"^Giá xe\s+(.+?)(?:\s+(?:tại Việt Nam|mới nhất))?\s*:\s*(?:từ\s+)?(\d{1,2}(?:[.,]\d{1,3})?)\s*(tỷ|triệu)", re.I)
+
+
+def text_prices(tree) -> list[tuple[str, int]]:
+    """Pages without a price table state prices as lines like "Giá xe Audi Q5: 2,390 tỷ VNĐ"; one variant per distinct name."""
+    out: dict[str, int] = {}
+    body = tree.body
+    for line in (nfc(x) for x in (body.text(separator="\n") if body else "").split("\n")):
+        m = TEXT_PRICE.match(line)
+        if not m:
+            continue
+        num = float(m.group(2).replace(",", "."))
+        price = int(round(num * (1_000_000_000 if m.group(3).lower() == "tỷ" else 1_000_000)))
+        if 100_000_000 <= price <= 30_000_000_000:
+            out.setdefault(m.group(1).strip(), price)
+    return list(out.items())
 
 
 def model_name(h1: str, slug_guess: str) -> str:
@@ -156,7 +178,7 @@ def powertrain(text: str, brand: str) -> list[str]:
     return ["ice"]
 
 
-def main(limit: int | None, dry: bool) -> int:
+def main(limit: int | None, dry: bool, only: set[str] | None = None) -> int:
     brands = {b["id"] for b in json.loads((ROOT / "data" / "brands.json").read_text(encoding="utf-8"))}
     rules = load_segment_rules()
     client = HttpClient(min_interval=2.0)
@@ -167,6 +189,8 @@ def main(limit: int | None, dry: bool) -> int:
     urls = re.findall(r"<loc>(https://giaxeoto\.vn/([a-z0-9-]+)/([a-z0-9-]+))</loc>", sm.text)
     slugs = {(b, s) for _, b, s in urls}
     todo = [(u, b, s) for u, b, s in urls if b in brands and not (re.search(r"-(19|20)\d\d$", s) and (b, re.sub(r"-(19|20)\d\d$", "", s)) in slugs)]
+    if only:
+        todo = [t for t in todo if t[1] in only]
     if limit:
         todo = todo[:limit]
     print(f"{len(todo)} model pages to fetch", flush=True)
@@ -205,6 +229,7 @@ def main(limit: int | None, dry: bool) -> int:
         year = int(year_m.group(1)) if year_m else 2026
         kind_row = next((v for col in cols.values() for (lab, v) in col if lab.lower().startswith("kiểu xe")), "")
         body = body_from(kind_row) or body_from(h1) or body_from(" ".join(p for p, _ in prices)) or body_by_frequency(r.text)
+        body = BODY_OVERRIDE.get(model_id, body)
         variants = []
         length = None
         origin = None
@@ -216,6 +241,8 @@ def main(limit: int | None, dry: bool) -> int:
                 if trimmed and trimmed != short:
                     short = trimmed
                     break
+            if short.lower() in {name.lower(), model_rest.lower()}:
+                short = "Tiêu chuẩn"
             col = column_for(vname, cols) if cols else None
             specs = spec_for(col or [], vname)
             sources = [{"field_group": "price", "url": url, "crawled_at": TODAY, "method": "html"}]
@@ -276,4 +303,5 @@ def main(limit: int | None, dry: bool) -> int:
 
 if __name__ == "__main__":
     lim = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
-    sys.exit(main(lim, "--dry-run" in sys.argv))
+    only = set(sys.argv[sys.argv.index("--brand") + 1].split(",")) if "--brand" in sys.argv else None
+    sys.exit(main(lim, "--dry-run" in sys.argv, only))

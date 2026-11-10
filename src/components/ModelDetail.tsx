@@ -3,7 +3,6 @@ import { calculateRollingPrice } from '../lib/fees';
 import { formatVnd, formatVndCompact } from '../lib/format';
 import { monthOverMonth, toSeries } from '../lib/history';
 import { getProvince, onProvinceChange } from '../lib/province-store';
-import { reportUrl } from '../lib/report';
 import { differingKeys, fieldValue, groupHasData, SPEC_GROUPS } from '../lib/specs';
 import { primaryPowertrain } from '../lib/tco';
 import type { ModelYear, PricePoint } from '../lib/types';
@@ -40,7 +39,7 @@ export default function ModelDetail({ modelId, powertrain, years, history, today
   }));
 
   return (
-    <div class="space-y-8">
+    <div class="flex flex-col gap-10">
       {sorted.length > 1 && (
         <div role="tablist" aria-label="Chọn năm" class="flex gap-2">
           {sorted.map((y) => <button key={y.year} role="tab" aria-selected={y.year === year} type="button" class={`chip ${y.year === year ? 'chip-on' : ''}`} onClick={() => setYear(y.year)}>{y.year}</button>)}
@@ -80,16 +79,16 @@ export default function ModelDetail({ modelId, powertrain, years, history, today
           <h2 class="text-xl font-extrabold">Thông số</h2>
           {variants.length > 1 && <label class="flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff((e.target as HTMLInputElement).checked)} /> Chỉ hiện khác biệt giữa các phiên bản</label>}
         </div>
-        <div class="space-y-2">
+        <div class="grid gap-4">
           {SPEC_GROUPS.map((g) => {
             const fields = g.fields.filter((fd) => (onlyDiff ? diffKeys.has(fd.key) : specsList.some((s) => fieldValue(fd, s) !== null)));
             if (!groupHasData(g, specsList)) {
-              return <details key={g.id} class="rounded-xl border border-slate-200 bg-white p-3"><summary class="cursor-pointer font-bold">{g.title}</summary><p class="data-note mt-2">Chưa có dữ liệu.</p></details>;
+              return <section key={g.id} class="spec-group"><h3 class="font-bold">{g.title}</h3><p class="data-note mt-2">Chưa có dữ liệu.</p></section>;
             }
             const src = variants.flatMap((v) => v.sources).find((s) => s.field_group === 'specs' || s.field_group === g.id);
             return (
-              <details key={g.id} class="rounded-xl border border-slate-200 bg-white p-3" open={g.id === 'dimensions'}>
-                <summary class="cursor-pointer font-bold">{g.title}</summary>
+              <section key={g.id} class="spec-group">
+                <h3 class="font-bold">{g.title}</h3>
                 {fields.length === 0 ? <p class="data-note mt-2">Không có khác biệt giữa các phiên bản.</p> : (
                   <div class="mt-2 overflow-x-auto"><table class="w-full min-w-[420px] text-sm">
                     <thead><tr><th class="p-2 text-left" />{variants.map((v) => <th class="p-2 text-left" key={v.id}>{v.name}</th>)}</tr></thead>
@@ -99,7 +98,7 @@ export default function ModelDetail({ modelId, powertrain, years, history, today
                     ))}</tbody></table></div>
                 )}
                 <p class="data-note mt-2">{src ? <>Nguồn: <a class="underline" href={src.url} rel="noopener noreferrer">{src.url}</a> ({src.crawled_at}, {src.method})</> : 'Nguồn: chưa có'}</p>
-              </details>
+              </section>
             );
           })}
         </div>
@@ -117,7 +116,6 @@ export default function ModelDetail({ modelId, powertrain, years, history, today
         <PriceHistoryChart series={series} />
       </section>
 
-      <p class="text-sm"><a class="report-link" href={reportUrl(modelId, '', `Năm ${year}`)} rel="noopener noreferrer">Báo sai dữ liệu</a></p>
     </div>
   );
 }

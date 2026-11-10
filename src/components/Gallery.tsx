@@ -39,11 +39,11 @@ export default function Gallery({ modelName, years, base }: Props) {
         {years.filter((y) => y.images.length).map((y) => <button key={y.year} type="button" class={`chip ${y.year === year ? 'chip-on' : ''}`} onClick={() => { setYear(y.year); setColor(''); }}>{y.year}</button>)}
         {colors.map((c) => <button key={c} type="button" class={`chip ${c === color ? 'chip-on' : ''}`} onClick={() => setColor(color === c ? '' : c)}>{c}</button>)}
       </div>
-      <div class="grid grid-cols-2 gap-2 md:grid-cols-3">
+      <div class="gallery-grid">
         {shown.map((img, i) => (
           <figure key={src(img)}>
-            <button type="button" class="block w-full overflow-hidden rounded-xl" onClick={() => setOpen(i)} aria-label={`Phóng to: ${alt(img)}`}>
-              <img src={thumb(img)} alt={alt(img)} loading="lazy" width={400} height={Math.round(400 * ((img.height ?? 3) / (img.width ?? 4)))} class="aspect-[4/3] w-full object-cover" />
+            <button type="button" class="block w-full overflow-hidden rounded-lg" onClick={() => setOpen(i)} aria-label={`Phóng to: ${alt(img)}`}>
+              <img src={thumb(img)} alt={alt(img)} loading="lazy" width={400} height={Math.round(400 * ((img.height ?? 3) / (img.width ?? 4)))} class="aspect-[4/3] w-full object-cover transition-transform hover:scale-105" />
             </button>
             {img.credit && <figcaption class="data-note mt-1">{img.credit}{img.source_page ? <> · <a class="underline" href={img.source_page} rel="noopener noreferrer">nguồn</a></> : null}</figcaption>}
           </figure>
