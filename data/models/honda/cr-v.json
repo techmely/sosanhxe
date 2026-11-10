@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-cr-v-crv-g-2025",
-          "name": "CRV G",
+          "name": "G",
           "year": 2025,
           "price_listed_vnd": 1029000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 188.0,
               "power_hp_original": 188.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/honda/cr-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-cr-v-crv-l-fwd-2025",
-          "name": "CRV L FWD",
+          "name": "L FWD",
           "year": 2025,
           "price_listed_vnd": 1099000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 188.0,
               "power_hp_original": 188.0,
               "power_unit_original": "hp",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/honda/cr-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-cr-v-crv-l-awd-2025",
-          "name": "CRV L AWD",
+          "name": "L AWD",
           "year": 2025,
           "price_listed_vnd": 1250000000,
           "price_updated_at": "2026-11-10",
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 188.0,
               "power_hp_original": 188.0,
               "power_unit_original": "hp",
@@ -353,12 +365,18 @@
               "url": "https://giaxeoto.vn/honda/cr-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-cr-v-crv-e-hev-rs-2025",
-          "name": "CRV e:HEV RS",
+          "name": "e:HEV RS",
           "year": 2025,
           "price_listed_vnd": 1259000000,
           "price_updated_at": "2026-11-10",
@@ -385,7 +403,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 204.0,
               "power_hp_original": 204.0,
               "power_unit_original": "hp",
@@ -465,11 +483,29 @@
               "url": "https://giaxeoto.vn/honda/cr-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/honda/honda-cr-v/2025/30fe0e893b16e3bd-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_CRV_3.jpg/1280px-Honda_CRV_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Honda_CRV_3.jpg",
+          "credit": "Calreyn88 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

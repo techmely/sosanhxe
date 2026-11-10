@@ -73,9 +73,22 @@
               "transmission": {
                 "type": "AT",
                 "gears": 4
+              },
+              "dimensions": {
+                "seats": 7
+              },
+              "engine": {
+                "fuel": "xang"
               }
             },
-            "sources": []
+            "sources": [
+              {
+                "field_group": "model_meta",
+                "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+                "crawled_at": "2026-11-10",
+                "method": "html"
+              }
+            ]
           }
         ],
         "images": []

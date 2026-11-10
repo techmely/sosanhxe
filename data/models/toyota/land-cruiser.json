@@ -6,7 +6,7 @@
   "segment": "E",
   "segment_label": "SUV hạng E",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CBU",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-land-cruiser-land-cruiser-2025-2025",
-          "name": "Land Cruiser 2025",
+          "name": "2025",
           "year": 2025,
           "price_listed_vnd": 4286000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -123,11 +123,29 @@
               "url": "https://giaxeoto.vn/toyota/land-cruiser",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/toyota/toyota-land-cruiser/2025/4263afe74ddc07f2-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_Toyota_Land_Cruiser_%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BB%D0%B5_%D0%B1%D0%B8-%D0%91%D1%80%D1%83%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg/1280px-%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_Toyota_Land_Cruiser_%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BB%D0%B5_%D0%B1%D0%B8-%D0%91%D1%80%D1%83%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_Toyota_Land_Cruiser_%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BB%D0%B5_%D0%B1%D0%B8-%D0%91%D1%80%D1%83%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg",
+          "credit": "Nikolai Bulykin / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

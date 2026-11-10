@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 316.0,
               "power_hp_original": 316.0,
               "power_unit_original": "hp",
@@ -127,6 +127,12 @@
             {
               "field_group": "specs",
               "url": "https://giaxeoto.vn/volvo/s60",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 316.0,
               "power_hp_original": 316.0,
               "power_unit_original": "hp",
@@ -241,11 +247,29 @@
               "url": "https://giaxeoto.vn/volvo/s60",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volvo/volvo-s60/2024/93add14c92ee1803-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Volvo_S60_%283rd_generation%29_IMG_8468.jpg/1280px-Volvo_S60_%283rd_generation%29_IMG_8468.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(3rd_generation)_IMG_8468.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 669,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

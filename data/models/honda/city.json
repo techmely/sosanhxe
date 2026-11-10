@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-city-city-1-5g-2025",
-          "name": "City 1.5G",
+          "name": "1.5G",
           "year": 2025,
           "price_listed_vnd": 499000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 119.0,
               "power_hp_original": 119.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/honda/city",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-city-city-1-5l-2025",
-          "name": "City 1.5L",
+          "name": "1.5L",
           "year": 2025,
           "price_listed_vnd": 539000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 119.0,
               "power_hp_original": 119.0,
               "power_unit_original": "hp",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/honda/city",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-city-city-1-5rs-2025",
-          "name": "City 1.5RS",
+          "name": "1.5RS",
           "year": 2025,
           "price_listed_vnd": 569000000,
           "price_updated_at": "2026-11-10",
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 119.0,
               "power_hp_original": 119.0,
               "power_unit_original": "hp",
@@ -353,11 +365,29 @@
               "url": "https://giaxeoto.vn/honda/city",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/honda/honda-city/2025/80b2e8cb6de587f4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Honda_City_2020.jpg/1280px-Honda_City_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Honda_City_2020.jpg",
+          "credit": "Thitichai R / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 674,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2020
+        }
+      ]
     }
   ]
 }

@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mitsubishi-xpander-xpander-mt-2025",
-          "name": "Xpander MT",
+          "name": "MT",
           "year": 2025,
           "price_listed_vnd": 560000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "mitsubishi-xpander-xpander-at-2025",
-          "name": "Xpander AT",
+          "name": "AT",
           "year": 2025,
           "price_listed_vnd": 598000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "mitsubishi-xpander-xpander-at-premium-2025",
-          "name": "Xpander AT Premium",
+          "name": "AT Premium",
           "year": 2025,
           "price_listed_vnd": 658000000,
           "price_updated_at": "2026-11-10",
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -353,12 +365,18 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "mitsubishi-xpander-xpander-cross-2025",
-          "name": "Xpander Cross",
+          "name": "Cross",
           "year": 2025,
           "price_listed_vnd": 698000000,
           "price_updated_at": "2026-11-10",
@@ -385,7 +403,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -465,12 +483,18 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "mitsubishi-xpander-xpander-cross-cam-en-2025",
-          "name": "Xpander Cross (Cam-Đen)",
+          "name": "Cross (Cam-Đen)",
           "year": 2025,
           "price_listed_vnd": 703000000,
           "price_updated_at": "2026-11-10",
@@ -497,7 +521,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 102.6,
               "power_hp_original": 104.0,
               "power_unit_original": "ps",
@@ -577,11 +601,29 @@
               "url": "https://giaxeoto.vn/mitsubishi/xpander",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mitsubishi/mitsubishi-xpander/2025/4b7581ec9a7456e2-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mitsubishi_Xpander_AP4_at_the_2025_Shannons_Adelaide_Rally_%28028A4410%29.jpg/1280px-Mitsubishi_Xpander_AP4_at_the_2025_Shannons_Adelaide_Rally_%28028A4410%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Xpander_AP4_at_the_2025_Shannons_Adelaide_Rally_(028A4410).jpg",
+          "credit": "Yu Chu Chin / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
     }
   ]
 }

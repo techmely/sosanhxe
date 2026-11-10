@@ -6,7 +6,7 @@
   "segment": "B",
   "segment_label": "MPV hạng B",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CBU",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-br-v-brv-g-2025",
-          "name": "BRV G",
+          "name": "G",
           "year": 2025,
           "price_listed_vnd": 661000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": 1265,
               "gross_weight_kg": 1830,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": 42.0
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 119.0,
               "power_hp_original": 119.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/honda/br-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "honda-br-v-brv-l-2025",
-          "name": "BRV L",
+          "name": "L",
           "year": 2025,
           "price_listed_vnd": 705000000,
           "price_updated_at": "2026-11-10",
@@ -151,7 +157,7 @@
               "curb_weight_kg": 1295,
               "gross_weight_kg": 1850,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": 42.0
             },
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 119.0,
               "power_hp_original": 119.0,
               "power_unit_original": "hp",
@@ -241,11 +247,29 @@
               "url": "https://giaxeoto.vn/honda/br-v",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/honda/honda-br-v/2025/4be5b73191963217-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Honda_BRV_1.5_VX_2023.jpg/1280px-Honda_BRV_1.5_VX_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Honda_BRV_1.5_VX_2023.jpg",
+          "credit": "Captainmorlypogi1959 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2023
+        }
+      ]
     }
   ]
 }

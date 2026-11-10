@@ -6,7 +6,7 @@
   "segment": "D",
   "segment_label": "SUV hạng D",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-santafe-santafe-exclusive-2025",
-          "name": "Santafe Exclusive",
+          "name": "Exclusive",
           "year": 2025,
           "price_listed_vnd": 1069000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -123,12 +123,18 @@
               "url": "https://giaxeoto.vn/hyundai/santafe",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-santafe-santafe-prestige-2025",
-          "name": "Santafe Prestige",
+          "name": "Prestige",
           "year": 2025,
           "price_listed_vnd": 1265000000,
           "price_updated_at": "2026-11-10",
@@ -145,7 +151,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -227,6 +233,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/hyundai/santafe",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -234,7 +246,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-6-cho-2025",
-          "name": "Santafe Caligraphy 6 chỗ",
+          "name": "Caligraphy 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1315000000,
           "price_updated_at": "2026-11-10",
@@ -251,7 +263,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -333,6 +345,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/hyundai/santafe",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -340,7 +358,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-7-cho-2025",
-          "name": "Santafe Caligraphy 7 chỗ",
+          "name": "Caligraphy 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1315000000,
           "price_updated_at": "2026-11-10",
@@ -357,7 +375,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -441,12 +459,18 @@
               "url": "https://giaxeoto.vn/hyundai/santafe",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-2-5turbo-2025",
-          "name": "Santafe Caligraphy 2.5Turbo",
+          "name": "Caligraphy 2.5Turbo",
           "year": 2025,
           "price_listed_vnd": 1365000000,
           "price_updated_at": "2026-11-10",
@@ -463,7 +487,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -547,11 +571,29 @@
               "url": "https://giaxeoto.vn/hyundai/santafe",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/hyundai/hyundai-santafe/2025/a89dcd1213304fc4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/00_hyundai_santafe_002.jpg/1280px-00_hyundai_santafe_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:00_hyundai_santafe_002.jpg",
+          "credit": "Benespit / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 616,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

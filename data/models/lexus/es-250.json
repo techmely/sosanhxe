@@ -239,7 +239,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/lexus/lexus-es-250/2025/4dd3411f56f3b61d-1200.webp",
+          "url_original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lexus-ES250-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lexus-ES250-1.jpg",
+          "credit": "IFCAR / Public domain",
+          "width": 1074,
+          "height": 498,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

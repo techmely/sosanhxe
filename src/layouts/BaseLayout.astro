@@ -40,7 +40,7 @@ const defaultStructuredData = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#1552c8" />
+    <meta name="theme-color" content="#e5322d" />
     <meta property="og:type" content={ogType} />
     <meta property="og:locale" content="vi_VN" />
     <meta property="og:site_name" content="XeScope" />
@@ -71,22 +71,48 @@ const defaultStructuredData = [
   </head>
   <body>
     <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+    <div class="util-bar">
+      <div class="util-inner">
+        <span class="util-note">{LAST_UPDATED ? `Giá cập nhật ${LAST_UPDATED}` : 'Giá chưa xác minh'} · chỉ mang tính tham khảo</span>
+        <div class="util-right">
+          <span class="util-label">Khu vực lăn bánh:</span><ProvinceSelect client:load />
+          <a href={`${import.meta.env.BASE_URL}phuong-phap/`}>Nguồn dữ liệu</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button>
+        </div>
+      </div>
+    </div>
     <header class="site-header">
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="Điều hướng chính">
         <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}><AppLogo /></a>
+        <form class="head-search" action={`${import.meta.env.BASE_URL}tim-xe/`} method="get" role="search">
+          <input type="search" name="query" placeholder="Tìm hãng, dòng xe, phiên bản…" aria-label="Tìm xe" />
+          <button type="submit">Tìm</button>
+        </form>
+      </nav>
+      <div class="nav-strip">
         <div class="nav-links">
+          <a href={`${import.meta.env.BASE_URL}`}>Trang chủ</a>
           <a href={`${import.meta.env.BASE_URL}tim-xe/`}>Tìm xe</a>
           <a href={`${import.meta.env.BASE_URL}so-sanh/`}>So sánh</a>
           <a href={`${import.meta.env.BASE_URL}bang-gia/`}>Bảng giá</a>
           <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh/`}>Lăn bánh</a>
-          <a href={`${import.meta.env.BASE_URL}goi-y/`}>Gợi ý</a>
+          <a href={`${import.meta.env.BASE_URL}goi-y/`}>Gợi ý xe</a>
+          <a href={`${import.meta.env.BASE_URL}xe-dien/`}>Xe điện</a>
+          <a href={`${import.meta.env.BASE_URL}xep-hang/`}>Xếp hạng</a>
+          <a href={`${import.meta.env.BASE_URL}chi-phi-so-huu/`}>Chi phí sở hữu</a>
         </div>
-        <div class="flex items-center gap-2"><ProvinceSelect client:load /><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng/tối">◐</button></div>
-      </nav>
+      </div>
     </header>
     <main class="site-main" id="main" data-pagefind-body>
       <slot />
     </main>
+    <nav class="tabbar" aria-label="Điều hướng nhanh">
+      <a href={`${import.meta.env.BASE_URL}`}><span aria-hidden="true">🏠</span>Trang chủ</a>
+      <a href={`${import.meta.env.BASE_URL}tim-xe/`}><span aria-hidden="true">🔍</span>Tìm xe</a>
+      <a href={`${import.meta.env.BASE_URL}so-sanh/`}><span aria-hidden="true">⚖️</span>So sánh</a>
+      <a href={`${import.meta.env.BASE_URL}bang-gia/`}><span aria-hidden="true">💰</span>Bảng giá</a>
+      <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh/`}><span aria-hidden="true">🧾</span>Lăn bánh</a>
+    </nav>
     <footer class="site-footer">
       <div class="site-footer-inner">
         <div><AppLogo compact /><p class="mt-2">Dữ liệu minh bạch, dễ so sánh xe tại Việt Nam.</p></div>

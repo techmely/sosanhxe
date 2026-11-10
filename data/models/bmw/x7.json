@@ -6,7 +6,7 @@
   "segment": "E",
   "segment_label": "SUV hạng E",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CBU",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -121,6 +121,12 @@
             {
               "field_group": "price",
               "url": "https://giaxeoto.vn/bmw/x7",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
               "crawled_at": "2026-11-10",
               "method": "html"
             }
@@ -145,7 +151,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -155,7 +161,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -229,11 +235,29 @@
               "url": "https://giaxeoto.vn/bmw/x7",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/bmw/bmw-x7/2024/31ecf6dd454d3f1f-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/BMW_G07_X7_M60i_DSC_8564.jpg/1280px-BMW_G07_X7_M60i_DSC_8564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_G07_X7_M60i_DSC_8564.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 689,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

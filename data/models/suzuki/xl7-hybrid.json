@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "suzuki-xl7-hybrid-xl7-hybrid-1-tong-mau-2025",
-          "name": "XL7 Hybrid (1 tông màu)",
+          "name": "(1 tông màu)",
           "year": 2025,
           "price_listed_vnd": 599900000,
           "price_updated_at": "2026-11-10",
@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/suzuki/suzuki-xl7-hybrid/2025/2172a749cc8a5d0a-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2023_Suzuki_XL7_Hybrid_Alpha.jpg/1280px-2023_Suzuki_XL7_Hybrid_Alpha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023_Suzuki_XL7_Hybrid_Alpha.jpg",
+          "credit": "Mocarey15 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 1200,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2023
+        }
+      ]
     }
   ]
 }

@@ -339,7 +339,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mercedes-benz/mercedes-benz-s450/2025/786e78b3c7a70718-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mercedes-Benz_S450_%28W222%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Mercedes-Benz_S450_%28W222%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S450_(W222)_Washington_DC_Metro_Area,_USA.jpg",
+          "credit": "OWS Photography / CC BY 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

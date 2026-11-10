@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "subaru-forester-forester-2-0-i-l-2025",
-          "name": "Forester 2.0 i-L",
+          "name": "2.0 i-L",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -123,12 +123,18 @@
               "url": "https://giaxeoto.vn/subaru/forester",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "subaru-forester-forester-2-0-i-l-eyesight-2025",
-          "name": "Forester 2.0 i-L Eyesight",
+          "name": "2.0 i-L Eyesight",
           "year": 2025,
           "price_listed_vnd": 869000000,
           "price_updated_at": "2026-11-10",
@@ -145,7 +151,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -155,7 +161,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -229,12 +235,18 @@
               "url": "https://giaxeoto.vn/subaru/forester",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "subaru-forester-forester-2-0-i-s-eyesight-2025",
-          "name": "Forester 2.0 i-S Eyesight",
+          "name": "2.0 i-S Eyesight",
           "year": 2025,
           "price_listed_vnd": 929000000,
           "price_updated_at": "2026-11-10",
@@ -251,7 +263,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -261,7 +273,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -335,11 +347,29 @@
               "url": "https://giaxeoto.vn/subaru/forester",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/subaru/subaru-forester/2025/cccdee60fa5b143e-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Subaru_Forester_%28SL%29_e-BOXER_DSC_8811.jpg/1280px-Subaru_Forester_%28SL%29_e-BOXER_DSC_8811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8811.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 690,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

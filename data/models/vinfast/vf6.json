@@ -6,7 +6,7 @@
   "segment": "B",
   "segment_label": "SUV hạng B",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "bev"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "vinfast-vf6-vf6-eco-kem-pin-2025",
-          "name": "VF6 Eco (kèm Pin)",
+          "name": "Eco (kèm Pin)",
           "year": 2025,
           "price_listed_vnd": 689000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": 134.1,
               "power_hp_original": 100.0,
               "power_unit_original": "kw",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/vinfast/vf6",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "vinfast-vf6-vf6-plus-kem-pin-2025",
-          "name": "VF6 Plus (kèm Pin)",
+          "name": "Plus (kèm Pin)",
           "year": 2025,
           "price_listed_vnd": 745000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": 201.2,
               "power_hp_original": 150.0,
               "power_unit_original": "kw",
@@ -241,11 +247,29 @@
               "url": "https://giaxeoto.vn/vinfast/vf6",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/vinfast/vinfast-vf6/2025/fe01f6eccaeb8efb-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/VinFast_VF6_%28Zootopia_livery%29_at_GJAW_2025_in_Indonesia.jpg/1280px-VinFast_VF6_%28Zootopia_livery%29_at_GJAW_2025_in_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:VinFast_VF6_(Zootopia_livery)_at_GJAW_2025_in_Indonesia.jpg",
+          "credit": "Sulthan Naufal / CC BY 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
     }
   ]
 }

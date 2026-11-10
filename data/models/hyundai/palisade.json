@@ -6,7 +6,7 @@
   "segment": "D",
   "segment_label": "SUV hạng D",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-palisade-palisade-exclusive-7-cho-2025",
-          "name": "Palisade Exclusive 7 chỗ",
+          "name": "Exclusive 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1469000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 6,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dau",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -123,12 +123,18 @@
               "url": "https://giaxeoto.vn/hyundai/palisade",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-palisade-palisade-exclusive-6-cho-2025",
-          "name": "Palisade Exclusive 6 chỗ",
+          "name": "Exclusive 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1479000000,
           "price_updated_at": "2026-11-10",
@@ -145,7 +151,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 6,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -155,7 +161,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dau",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -229,12 +235,18 @@
               "url": "https://giaxeoto.vn/hyundai/palisade",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-palisade-palisade-prestige-7-cho-2025",
-          "name": "Palisade Prestige 7 chỗ",
+          "name": "Prestige 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1559000000,
           "price_updated_at": "2026-11-10",
@@ -251,7 +263,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 6,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -261,7 +273,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dau",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -335,12 +347,18 @@
               "url": "https://giaxeoto.vn/hyundai/palisade",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-palisade-palisade-prestige-6-cho-2025",
-          "name": "Palisade Prestige 6 chỗ",
+          "name": "Prestige 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1589000000,
           "price_updated_at": "2026-11-10",
@@ -357,7 +375,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 6,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -367,7 +385,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dau",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -441,11 +459,29 @@
               "url": "https://giaxeoto.vn/hyundai/palisade",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/hyundai/hyundai-palisade/2025/f4c6e75e98b4e63d-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hyundai_Palisade_IMG_7301.jpg/1280px-Hyundai_Palisade_IMG_7301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_IMG_7301.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 704,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

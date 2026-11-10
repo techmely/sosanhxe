@@ -1,0 +1,65 @@
+{
+  "id": "ford-transit",
+  "brand_id": "ford",
+  "name": "Ford Transit",
+  "body_type": "mpv",
+  "segment": "C",
+  "segment_label": "MPV hạng C",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [
+        {
+          "url_local": "img/ford/ford-transit/2024/ef60535ff66f8d66-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ford_Transit_Custom_%282023%29_1X7A1605.jpg/1280px-Ford_Transit_Custom_%282023%29_1X7A1605.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ford_Transit_Custom_(2023)_1X7A1605.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 700,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2023
+        }
+      ],
+      "variants": [
+        {
+          "id": "ford-transit-2024",
+          "name": "Transit",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": null
+            },
+            "engine": {
+              "fuel": "dau"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

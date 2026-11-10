@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-seltos-seltos-1-5l-at-2025",
-          "name": "Seltos 1.5L AT",
+          "name": "1.5L AT",
           "year": 2025,
           "price_listed_vnd": 599000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 113.0,
               "power_hp_original": 113.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5l-deluxe-2025",
-          "name": "Seltos 1.5L Deluxe",
+          "name": "1.5L Deluxe",
           "year": 2025,
           "price_listed_vnd": 639000000,
           "price_updated_at": "2026-11-10",
@@ -151,7 +157,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -235,12 +241,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5l-luxury-2025",
-          "name": "Seltos 1.5L Luxury",
+          "name": "1.5L Luxury",
           "year": 2025,
           "price_listed_vnd": 679000000,
           "price_updated_at": "2026-11-10",
@@ -257,7 +269,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -267,7 +279,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -341,12 +353,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5l-premium-2025",
-          "name": "Seltos 1.5L Premium",
+          "name": "1.5L Premium",
           "year": 2025,
           "price_listed_vnd": 739000000,
           "price_updated_at": "2026-11-10",
@@ -363,7 +381,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -373,7 +391,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -447,12 +465,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5t-luxury-2025",
-          "name": "Seltos 1.5T Luxury",
+          "name": "1.5T Luxury",
           "year": 2025,
           "price_listed_vnd": 749000000,
           "price_updated_at": "2026-11-10",
@@ -479,7 +503,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 158.0,
               "power_hp_original": 158.0,
               "power_unit_original": "hp",
@@ -559,12 +583,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5l-turbo-luxury-2025",
-          "name": "Seltos 1.5L Turbo Luxury",
+          "name": "1.5L Turbo Luxury",
           "year": 2025,
           "price_listed_vnd": 749000000,
           "price_updated_at": "2026-11-10",
@@ -581,7 +611,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -591,7 +621,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -665,12 +695,18 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-seltos-seltos-1-5t-gt-line-2025",
-          "name": "Seltos 1.5T GT-Line",
+          "name": "1.5T GT-Line",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
@@ -687,7 +723,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -697,7 +733,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -771,11 +807,29 @@
               "url": "https://giaxeoto.vn/kia/seltos",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/kia/kia-seltos/2025/1329d2f623d74566-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kia_Seltos_%28SP3%29_IMG_7812.jpg/1280px-Kia_Seltos_%28SP3%29_IMG_7812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_(SP3)_IMG_7812.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 799,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

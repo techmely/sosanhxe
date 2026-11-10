@@ -1,0 +1,62 @@
+{
+  "id": "kia-sportage",
+  "brand_id": "kia",
+  "name": "Kia Sportage",
+  "body_type": "cuv",
+  "segment": "C",
+  "segment_label": "CUV hạng C",
+  "segment_inferred": true,
+  "origin": null,
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [
+        {
+          "url_local": "img/kia/kia-sportage/2024/5f9e636f2dd06a23-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kia_Sportage_Plug-in-Hybrid_%28NQ5%29_1X7A0317.jpg/1280px-Kia_Sportage_Plug-in-Hybrid_%28NQ5%29_1X7A0317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_Plug-in-Hybrid_(NQ5)_1X7A0317.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 745,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ],
+      "variants": [
+        {
+          "id": "kia-sportage-2024",
+          "name": "Sportage",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 5
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

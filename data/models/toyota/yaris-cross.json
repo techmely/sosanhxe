@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5g-en-2026",
-          "name": "Yaris Cross 1.5G (Đen)",
+          "name": "1.5G (Đen)",
           "year": 2026,
           "price_listed_vnd": 650000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5g-trang-ngoc-trai-2026",
-          "name": "Yaris Cross 1.5G (Trắng ngọc trai)",
+          "name": "1.5G (Trắng ngọc trai)",
           "year": 2026,
           "price_listed_vnd": 658000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5g-2-tone-mau-2026",
-          "name": "Yaris Cross 1.5G (2 tone màu)",
+          "name": "1.5G (2 tone màu)",
           "year": 2026,
           "price_listed_vnd": 662000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5hev-en-2026",
-          "name": "Yaris Cross 1.5HEV (Đen)",
+          "name": "1.5HEV (Đen)",
           "year": 2026,
           "price_listed_vnd": 728000000,
           "price_updated_at": "2026-11-10",
@@ -464,7 +464,7 @@
         },
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5hev-trang-ngoc-trai-2026",
-          "name": "Yaris Cross 1.5HEV (Trắng ngọc trai)",
+          "name": "1.5HEV (Trắng ngọc trai)",
           "year": 2026,
           "price_listed_vnd": 736000000,
           "price_updated_at": "2026-11-10",
@@ -570,7 +570,7 @@
         },
         {
           "id": "toyota-yaris-cross-yaris-cross-1-5h-2-tone-mau-2026",
-          "name": "Yaris Cross 1.5H (2 tone màu)",
+          "name": "1.5H (2 tone màu)",
           "year": 2026,
           "price_listed_vnd": 740000000,
           "price_updated_at": "2026-11-10",

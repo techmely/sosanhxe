@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "bmw-x5-x5-xdrive40i-xline-2025",
-          "name": "X5 xDrive40i xLine",
+          "name": "xDrive40i xLine",
           "year": 2025,
           "price_listed_vnd": 3909000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 381.0,
               "power_hp_original": 381.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "bmw-x5-x5-xdrive40i-msport-2025",
-          "name": "X5 xDrive40i MSport",
+          "name": "xDrive40i MSport",
           "year": 2025,
           "price_listed_vnd": 4159000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 381.0,
               "power_hp_original": 381.0,
               "power_unit_original": "hp",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "bmw-x5-x5-pre-lci-x-line-2022-2025",
-          "name": "X5 Pre LCI X-Line 2022",
+          "name": "Pre LCI X-Line 2022",
           "year": 2025,
           "price_listed_vnd": 3299000000,
           "price_updated_at": "2026-11-10",
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -347,12 +359,18 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "bmw-x5-x5-pre-lci-m-sport-2022-2025",
-          "name": "X5 Pre LCI M-Sport 2022",
+          "name": "Pre LCI M-Sport 2022",
           "year": 2025,
           "price_listed_vnd": 3129000000,
           "price_updated_at": "2026-11-10",
@@ -379,7 +397,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -453,11 +471,29 @@
               "url": "https://giaxeoto.vn/bmw/x5",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/bmw/bmw-x5/2025/06fc19fc83d10a70-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BMW_X5_M_%28G05%29_1X7A7047.jpg/1280px-BMW_X5_M_%28G05%29_1X7A7047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_X5_M_(G05)_1X7A7047.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 620,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

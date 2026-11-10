@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mazda-cx30-2024-cx30-luxury-2024-2024",
-          "name": "CX30 Luxury 2024",
+          "name": "Luxury 2024",
           "year": 2024,
           "price_listed_vnd": 664000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "mazda-cx30-2024-cx30-premium-2024-2024",
-          "name": "CX30 Premium 2024",
+          "name": "Premium 2024",
           "year": 2024,
           "price_listed_vnd": 704000000,
           "price_updated_at": "2026-11-10",
@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mazda/mazda-cx30-2024/2024/7c888cb5866c941c-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2020_Mazda_CX30_02-15-2020.jpg/1280px-2020_Mazda_CX30_02-15-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX30_02-15-2020.jpg",
+          "credit": "SsmIntrigue / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 638,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2020
+        }
+      ]
     }
   ]
 }

@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "volkswagen-teramont-x-teramont-x-luxury-2025",
-          "name": "Teramont X Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 1998000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "volkswagen-teramont-x-teramont-x-platinum-2025",
-          "name": "Teramont X Platinum",
+          "name": "Platinum",
           "year": 2025,
           "price_listed_vnd": 2168000000,
           "price_updated_at": "2026-11-10",
@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volkswagen/volkswagen-teramont-x/2025/13630439f8737824-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/VOLKSWAGEN_TERAMONT_X_China_%283%29.jpg/1280px-VOLKSWAGEN_TERAMONT_X_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TERAMONT_X_China_(3).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 589,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

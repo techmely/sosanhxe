@@ -1,0 +1,108 @@
+"""Find one freely licensed exterior photo per model on Wikimedia Commons.
+
+Only CC0 / public domain / CC BY / CC BY-SA files are accepted; author, licence and the Commons page are
+stored on the image record (credit + source_page) and shown in the gallery. The file title must contain the
+model's name so a Vios page never gets a Yaris photo. Images go through crawler.core.images (WebP 1200/400, no EXIF).
+Usage: python -m scripts.fetch_model_images [--limit N] [--force]
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from html import unescape
+from pathlib import Path
+
+from crawler.core.images import process_image
+
+ROOT = Path(__file__).resolve().parents[1]
+API = "https://commons.wikimedia.org/w/api.php"
+UA = {"User-Agent": "XeScope/1.0 (https://github.com/techmely/sosanhxe; image attribution kept per file)"}
+OK_LICENSE = re.compile(r"^(cc0|public domain|pd|cc[- ]by(?:[- ]sa)?[- ]?\d?(?:\.\d)?)", re.I)
+BAD_TITLE = re.compile(r"\b(?:concept|prototype|render|miniature|model car|toy|autonomous|interior|dashboard|engine|logo|badge|emblem|wheel|steering|seat|cockpit|tail ?light|headlight|diagram|brochure|poster|screenshot|key|sales|chassis|nội thất)\b", re.I)
+
+
+def call(**params) -> dict:
+    params["format"] = "json"
+    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers=UA)
+    return json.load(urllib.request.urlopen(req, timeout=30))
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def tokens_ok(title: str, model_name: str, brand_name: str) -> bool:
+    """Brand and every model word must be whole words of the file title (so "Seal" does not match "Seal U")."""
+    rest = re.sub(rf"^{re.escape(brand_name)}\s*", "", model_name, flags=re.I)
+    words = re.findall(r"[a-z0-9]+", re.sub(r"(\d)([a-z])", r"\1 \2", title.lower()))
+    wanted = re.findall(r"[a-z0-9]+", rest.lower())
+    joined = " ".join(words)
+    if not re.search(rf"(?<![a-z0-9]){re.escape(' '.join(wanted))}(?![a-z0-9])", joined):
+        return False
+    after = joined.split(" ".join(wanted), 1)[1].split()
+    extra_variant = {"u", "l", "plus", "pro", "max", "sport", "sedan", "hybrid", "ev", "phev", "gt"}
+    return norm(brand_name.split()[0]) in "".join(words) and not (after and after[0] in extra_variant and after[0] not in wanted)
+
+
+def find(model_name: str, brand_name: str) -> dict | None:
+    r = call(action="query", generator="search", gsrsearch=f"{model_name} filetype:bitmap", gsrnamespace=6, gsrlimit=12,
+             prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=1200)
+    pages = sorted((r.get("query", {}).get("pages") or {}).values(), key=lambda p: p.get("index", 99))
+    for p in pages:
+        info = (p.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata", {})
+        lic = meta.get("LicenseShortName", {}).get("value", "")
+        title = p["title"].removeprefix("File:")
+        if (info.get("mime") not in {"image/jpeg", "image/png"} or not OK_LICENSE.match(lic) or BAD_TITLE.search(title)
+                or not tokens_ok(title, model_name, brand_name) or info.get("width", 0) < 1000 or info.get("width", 0) < info.get("height", 1)):
+            continue
+        artist = re.sub(r"<[^>]+>", "", unescape(meta.get("Artist", {}).get("value", ""))).strip() or "Unknown author"
+        year_m = re.search(r"\b(20[0-2]\d)\b", title)
+        return {"thumb": info["thumburl"], "page": info["descriptionurl"], "credit": f"{artist[:80]} / {lic}", "title": title,
+                "year": int(year_m.group(1)) if year_m else None}
+    return None
+
+
+def main(limit: int | None, force: bool) -> int:
+    brands = {b["id"]: b["name"] for b in json.loads((ROOT / "data" / "brands.json").read_text(encoding="utf-8"))}
+    paths = sorted((ROOT / "data" / "models").glob("*/*.json"))
+    done = missing = 0
+    for path in paths:
+        if limit and done + missing >= limit:
+            break
+        model = json.loads(path.read_text(encoding="utf-8"))
+        if not force and any(y["images"] for y in model["model_years"]):
+            continue
+        try:
+            hit = find(model["name"], brands[model["brand_id"]])
+            if not hit:
+                missing += 1
+                print(f"- {model['id']}: no suitable free photo")
+                continue
+            data = urllib.request.urlopen(urllib.request.Request(hit["thumb"], headers=UA), timeout=60).read()
+        except Exception as exc:  # noqa: BLE001
+            missing += 1
+            print(f"- {model['id']}: {exc}")
+            time.sleep(2)
+            continue
+        year_entry = model["model_years"][0]
+        out = process_image(data, ROOT / "public", model["brand_id"], model["id"], year_entry["year"])
+        year_entry["images"] = [{
+            "url_local": out["url_local"], "url_original": hit["thumb"], "source_page": hit["page"], "credit": hit["credit"],
+            "width": out["width"], "height": out["height"], "type": "exterior", "color_name": None, "year": hit["year"],
+        }]
+        path.write_text(json.dumps(model, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        done += 1
+        print(f"ok {model['id']}: {hit['title']} ({hit['credit']})", flush=True)
+        time.sleep(1)
+    print(f"\nimages added: {done}; no image: {missing}")
+    return 0
+
+
+if __name__ == "__main__":
+    lim = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
+    sys.exit(main(lim, "--force" in sys.argv))

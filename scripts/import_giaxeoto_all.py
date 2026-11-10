@@ -209,7 +209,13 @@ def main(limit: int | None, dry: bool) -> int:
         length = None
         origin = None
         for vname, price in prices:
-            short = re.sub(rf"^{re.escape(name)}\s+", "", vname, flags=re.I).strip() or vname
+            model_rest = re.sub(rf"^{re.escape(brand_name)}\s+", "", name, flags=re.I)
+            short = vname
+            for prefix in (name, model_rest):  # "BMW X5 X5 xDrive40i" -> "xDrive40i"
+                trimmed = re.sub(rf"^{re.escape(prefix)}\s+", "", short, flags=re.I).strip()
+                if trimmed and trimmed != short:
+                    short = trimmed
+                    break
             col = column_for(vname, cols) if cols else None
             specs = spec_for(col or [], vname)
             sources = [{"field_group": "price", "url": url, "crawled_at": TODAY, "method": "html"}]

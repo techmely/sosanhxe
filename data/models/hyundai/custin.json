@@ -6,7 +6,7 @@
   "segment": "C",
   "segment_label": "MPV hạng C",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "ice"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-custin-custin-1-5t-gdi-tieu-chuan-2025",
-          "name": "Custin 1.5T - GDi tiêu chuẩn",
+          "name": "1.5T - GDi tiêu chuẩn",
           "year": 2025,
           "price_listed_vnd": 820000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": 58.0
             },
@@ -49,7 +49,7 @@
               "displacement_cc": 1497,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 170.0,
               "power_hp_original": 170.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/hyundai/custin",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-custin-custin-1-5t-gdi-ac-biet-2025",
-          "name": "Custin 1.5T - GDi Đặc biệt",
+          "name": "1.5T - GDi Đặc biệt",
           "year": 2025,
           "price_listed_vnd": 915000000,
           "price_updated_at": "2026-11-10",
@@ -151,7 +157,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": 58.0
             },
@@ -161,7 +167,7 @@
               "displacement_cc": 1497,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 170.0,
               "power_hp_original": 170.0,
               "power_unit_original": "hp",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/hyundai/custin",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "hyundai-custin-custin-2-0t-gdi-cao-cap-2025",
-          "name": "Custin 2.0T - GDi Cao cấp",
+          "name": "2.0T - GDi Cao cấp",
           "year": 2025,
           "price_listed_vnd": 974000000,
           "price_updated_at": "2026-11-10",
@@ -263,7 +275,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 7,
               "trunk_l": null,
               "fuel_tank_l": 58.0
             },
@@ -273,7 +285,7 @@
               "displacement_cc": 2000,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 236.0,
               "power_hp_original": 236.0,
               "power_unit_original": "hp",
@@ -353,11 +365,29 @@
               "url": "https://giaxeoto.vn/hyundai/custin",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/hyundai/hyundai-custin/2025/7072e2fecf06e35f-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hyundai_Custin_KU_1.5T-GDi_Premium_Leather.jpg/1280px-Hyundai_Custin_KU_1.5T-GDi_Premium_Leather.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Hyundai_Custin_KU_1.5T-GDi_Premium_Leather.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

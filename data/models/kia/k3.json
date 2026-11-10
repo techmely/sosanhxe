@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-k3-k3-1-6-deluxe-mt-2024",
-          "name": "K3 1.6 Deluxe (MT)",
+          "name": "1.6 Deluxe (MT)",
           "year": 2024,
           "price_listed_vnd": 549000000,
           "price_updated_at": "2026-11-10",
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 126.0,
               "power_hp_original": 126.0,
               "power_unit_original": "hp",
@@ -129,12 +129,18 @@
               "url": "https://giaxeoto.vn/kia/k3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-k3-k3-1-6-luxury-at-2024",
-          "name": "K3 1.6 Luxury (AT)",
+          "name": "1.6 Luxury (AT)",
           "year": 2024,
           "price_listed_vnd": 585000000,
           "price_updated_at": "2026-11-10",
@@ -161,7 +167,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 126.0,
               "power_hp_original": 126.0,
               "power_unit_original": "hp",
@@ -241,12 +247,18 @@
               "url": "https://giaxeoto.vn/kia/k3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-k3-k3-1-6-premium-at-2024",
-          "name": "K3 1.6 Premium (AT)",
+          "name": "1.6 Premium (AT)",
           "year": 2024,
           "price_listed_vnd": 619000000,
           "price_updated_at": "2026-11-10",
@@ -273,7 +285,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 126.0,
               "power_hp_original": 126.0,
               "power_unit_original": "hp",
@@ -353,12 +365,18 @@
               "url": "https://giaxeoto.vn/kia/k3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-k3-k3-2-0-premium-at-2024",
-          "name": "K3 2.0 Premium (AT)",
+          "name": "2.0 Premium (AT)",
           "year": 2024,
           "price_listed_vnd": 649000000,
           "price_updated_at": "2026-11-10",
@@ -385,7 +403,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 150.0,
               "power_hp_original": 150.0,
               "power_unit_original": "hp",
@@ -465,12 +483,18 @@
               "url": "https://giaxeoto.vn/kia/k3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "kia-k3-k3-1-6-turbo-gt-2024",
-          "name": "K3 1.6 Turbo GT",
+          "name": "1.6 Turbo GT",
           "year": 2024,
           "price_listed_vnd": 739000000,
           "price_updated_at": "2026-11-10",
@@ -497,7 +521,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "xang",
               "power_hp": 201.0,
               "power_hp_original": 201.0,
               "power_unit_original": "hp",
@@ -577,11 +601,29 @@
               "url": "https://giaxeoto.vn/kia/k3",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/kia/kia-k3/2024/8a359bf39b9bacf4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kia_K3_III_001.jpg/1280px-Kia_K3_III_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_K3_III_001.jpg",
+          "credit": "Zoerides / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 788,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

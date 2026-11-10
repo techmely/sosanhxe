@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "volkswagen-virtus-virtus-elegance-2025",
-          "name": "Virtus Elegance",
+          "name": "Elegance",
           "year": 2025,
           "price_listed_vnd": 699000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "volkswagen-virtus-virtus-luxury-2025",
-          "name": "Virtus Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volkswagen/volkswagen-virtus/2025/1b6ef76d130b3285-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Volkswagen_Virtus_Topline_front_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_front_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Virtus_Topline_front_20230520.jpg",
+          "credit": "Dairokkan9 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 675,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2023
+        }
+      ]
     }
   ]
 }

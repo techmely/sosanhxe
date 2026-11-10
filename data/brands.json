@@ -3,7 +3,7 @@
     "id": "toyota",
     "name": "Toyota",
     "country": "Nhật Bản",
-    "logo": "img/brands/toyota.svg",
+    "logo": "brands/toyota.svg",
     "official_site": "https://www.toyota.com.vn",
     "distributor_vn": "Toyota Việt Nam (TMV)"
   },
@@ -11,7 +11,7 @@
     "id": "hyundai",
     "name": "Hyundai",
     "country": "Hàn Quốc",
-    "logo": "img/brands/hyundai.svg",
+    "logo": "brands/hyundai.svg",
     "official_site": "https://www.hyundai.com/vn",
     "distributor_vn": "Hyundai Thành Công"
   },
@@ -19,7 +19,7 @@
     "id": "vinfast",
     "name": "VinFast",
     "country": "Việt Nam",
-    "logo": null,
+    "logo": "brands/vinfast.svg",
     "official_site": "https://vinfastauto.com/vn_vi",
     "distributor_vn": "VinFast Auto Việt Nam"
   },
@@ -27,7 +27,7 @@
     "id": "kia",
     "name": "Kia",
     "country": "Hàn Quốc",
-    "logo": null,
+    "logo": "brands/kia.svg",
     "official_site": "https://www.kia.com/vn",
     "distributor_vn": "THACO AUTO"
   },
@@ -35,7 +35,7 @@
     "id": "mazda",
     "name": "Mazda",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/mazda.svg",
     "official_site": "https://mazdamotors.vn",
     "distributor_vn": "THACO AUTO"
   },
@@ -43,7 +43,7 @@
     "id": "honda",
     "name": "Honda",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/honda.svg",
     "official_site": "https://www.honda.com.vn",
     "distributor_vn": "Honda Việt Nam"
   },
@@ -51,7 +51,7 @@
     "id": "ford",
     "name": "Ford",
     "country": "Hoa Kỳ",
-    "logo": null,
+    "logo": "brands/ford.svg",
     "official_site": "https://www.ford.com.vn",
     "distributor_vn": "Ford Việt Nam"
   },
@@ -59,7 +59,7 @@
     "id": "mitsubishi",
     "name": "Mitsubishi",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/mitsubishi.svg",
     "official_site": "https://www.mitsubishi-motors.com.vn",
     "distributor_vn": "Mitsubishi Motors Việt Nam"
   },
@@ -67,7 +67,7 @@
     "id": "nissan",
     "name": "Nissan",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/nissan.svg",
     "official_site": "https://www.nissan.com.vn",
     "distributor_vn": "Nissan Việt Nam"
   },
@@ -75,7 +75,7 @@
     "id": "suzuki",
     "name": "Suzuki",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/suzuki.svg",
     "official_site": "https://suzuki.com.vn",
     "distributor_vn": "Suzuki Việt Nam"
   },
@@ -83,7 +83,7 @@
     "id": "isuzu",
     "name": "Isuzu",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/isuzu.svg",
     "official_site": "https://isuzu-vietnam.com",
     "distributor_vn": "Isuzu Việt Nam"
   },
@@ -91,7 +91,7 @@
     "id": "peugeot",
     "name": "Peugeot",
     "country": "Pháp",
-    "logo": null,
+    "logo": "brands/peugeot.svg",
     "official_site": "https://peugeotvietnam.vn",
     "distributor_vn": "THACO AUTO"
   },
@@ -99,7 +99,7 @@
     "id": "volkswagen",
     "name": "Volkswagen",
     "country": "Đức",
-    "logo": null,
+    "logo": "brands/volkswagen.svg",
     "official_site": "https://www.vw.com.vn",
     "distributor_vn": "Volkswagen Việt Nam"
   },
@@ -107,7 +107,7 @@
     "id": "mg",
     "name": "MG",
     "country": "Anh Quốc",
-    "logo": null,
+    "logo": "brands/mg.svg",
     "official_site": "https://mgmotor.vn",
     "distributor_vn": "MG Việt Nam"
   },
@@ -115,7 +115,7 @@
     "id": "subaru",
     "name": "Subaru",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/subaru.svg",
     "official_site": "https://subaru.asia/vn",
     "distributor_vn": "Subaru Việt Nam"
   },
@@ -123,7 +123,7 @@
     "id": "byd",
     "name": "BYD",
     "country": "Trung Quốc",
-    "logo": null,
+    "logo": "brands/byd.svg",
     "official_site": "https://bydvn.com.vn",
     "distributor_vn": "BYD Việt Nam"
   },
@@ -131,7 +131,7 @@
     "id": "skoda",
     "name": "Skoda",
     "country": "Cộng hòa Séc",
-    "logo": null,
+    "logo": "brands/skoda.svg",
     "official_site": "https://www.skoda-vietnam.com",
     "distributor_vn": "Skoda Việt Nam"
   },
@@ -147,7 +147,7 @@
     "id": "lexus",
     "name": "Lexus",
     "country": "Nhật Bản",
-    "logo": null,
+    "logo": "brands/lexus.svg",
     "official_site": "https://www.lexus.com",
     "distributor_vn": null
   },
@@ -155,7 +155,7 @@
     "id": "audi",
     "name": "Audi",
     "country": "Đức",
-    "logo": null,
+    "logo": "brands/audi.svg",
     "official_site": "https://www.audi.com",
     "distributor_vn": null
   },
@@ -163,7 +163,7 @@
     "id": "bmw",
     "name": "BMW",
     "country": "Đức",
-    "logo": null,
+    "logo": "brands/bmw.svg",
     "official_site": "https://www.bmw.com",
     "distributor_vn": null
   },
@@ -171,7 +171,7 @@
     "id": "mercedes-benz",
     "name": "Mercedes-Benz",
     "country": "Đức",
-    "logo": null,
+    "logo": "brands/mercedes-benz.svg",
     "official_site": "https://www.mercedes-benz.com",
     "distributor_vn": null
   },
@@ -179,7 +179,7 @@
     "id": "volvo",
     "name": "Volvo",
     "country": "Thụy Điển",
-    "logo": null,
+    "logo": "brands/volvo.svg",
     "official_site": "https://www.volvocars.com",
     "distributor_vn": null
   },
@@ -187,7 +187,7 @@
     "id": "land-rover",
     "name": "Land Rover",
     "country": "Anh Quốc",
-    "logo": null,
+    "logo": "brands/land-rover.svg",
     "official_site": "https://www.landrover.com",
     "distributor_vn": null
   },
@@ -195,7 +195,7 @@
     "id": "porsche",
     "name": "Porsche",
     "country": "Đức",
-    "logo": null,
+    "logo": "brands/porsche.svg",
     "official_site": "https://www.porsche.com",
     "distributor_vn": null
   },
@@ -203,7 +203,7 @@
     "id": "mini",
     "name": "MINI",
     "country": "Anh Quốc",
-    "logo": null,
+    "logo": "brands/mini.svg",
     "official_site": "https://www.mini.com",
     "distributor_vn": null
   }

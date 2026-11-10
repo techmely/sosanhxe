@@ -1,0 +1,65 @@
+{
+  "id": "hyundai-elantra",
+  "brand_id": "hyundai",
+  "name": "Hyundai Elantra",
+  "body_type": "sedan",
+  "segment": "B",
+  "segment_label": "Sedan hạng B",
+  "segment_inferred": true,
+  "origin": "CKD",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [
+        {
+          "url_local": "img/hyundai/hyundai-elantra/2024/d887155a7b4bd23f-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2017_Hyundai_Elantra%2C_Windsor%2C_Ontario%2C_2025-07-01.jpg/1280px-2017_Hyundai_Elantra%2C_Windsor%2C_Ontario%2C_2025-07-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra,_Windsor,_Ontario,_2025-07-01.jpg",
+          "credit": "Crisco 1492 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2017
+        }
+      ],
+      "variants": [
+        {
+          "id": "hyundai-elantra-2024",
+          "name": "Elantra",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 5
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

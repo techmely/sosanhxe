@@ -1,0 +1,127 @@
+{
+  "toyota": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=toyota"
+  },
+  "hyundai": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=hyundai"
+  },
+  "kia": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=kia"
+  },
+  "mazda": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=mazda"
+  },
+  "honda": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=honda"
+  },
+  "ford": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=ford"
+  },
+  "mitsubishi": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=mitsubishi"
+  },
+  "nissan": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=nissan"
+  },
+  "suzuki": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=suzuki"
+  },
+  "peugeot": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=peugeot"
+  },
+  "volkswagen": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=volkswagen"
+  },
+  "mg": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=mg"
+  },
+  "subaru": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=subaru"
+  },
+  "skoda": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=skoda"
+  },
+  "audi": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=audi"
+  },
+  "bmw": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=bmw"
+  },
+  "volvo": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=volvo"
+  },
+  "porsche": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=porsche"
+  },
+  "mini": {
+    "source": "simple-icons",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org/?q=mini"
+  },
+  "vinfast": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:VinFast_logo_(simple_variant).svg"
+  },
+  "isuzu": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Isuzu.svg"
+  },
+  "byd": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:BYD_Auto_Logo.svg"
+  },
+  "lexus": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lexus_Logo.svg"
+  },
+  "mercedes-benz": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg"
+  },
+  "land-rover": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_2023.svg"
+  }
+}

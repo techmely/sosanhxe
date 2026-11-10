@@ -6,7 +6,7 @@
   "segment": "C",
   "segment_label": "SUV hạng C",
   "segment_inferred": true,
-  "origin": null,
+  "origin": "CKD",
   "origin_country": null,
   "powertrain_types": [
     "bev"
@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "vinfast-vf7-vf7-eco-2026",
-          "name": "VF7 Eco",
+          "name": "Eco",
           "year": 2026,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
@@ -39,7 +39,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -49,7 +49,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -123,12 +123,18 @@
               "url": "https://giaxeoto.vn/vinfast/vf7",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "vinfast-vf7-vf7-plus-tran-thep-2026",
-          "name": "VF7 Plus (trần thép)",
+          "name": "Plus (trần thép)",
           "year": 2026,
           "price_listed_vnd": 949000000,
           "price_updated_at": "2026-11-10",
@@ -145,7 +151,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -155,7 +161,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -229,12 +235,18 @@
               "url": "https://giaxeoto.vn/vinfast/vf7",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         },
         {
           "id": "vinfast-vf7-vf7-plus-tran-kinh-2026",
-          "name": "VF7 Plus (trần kính)",
+          "name": "Plus (trần kính)",
           "year": 2026,
           "price_listed_vnd": 969000000,
           "price_updated_at": "2026-11-10",
@@ -251,7 +263,7 @@
               "curb_weight_kg": null,
               "gross_weight_kg": null,
               "turning_radius_m": null,
-              "seats": null,
+              "seats": 5,
               "trunk_l": null,
               "fuel_tank_l": null
             },
@@ -261,7 +273,7 @@
               "displacement_cc": null,
               "cylinders": null,
               "aspiration": null,
-              "fuel": null,
+              "fuel": "dien",
               "power_hp": null,
               "power_hp_original": null,
               "power_unit_original": null,
@@ -335,11 +347,29 @@
               "url": "https://giaxeoto.vn/vinfast/vf7",
               "crawled_at": "2026-11-10",
               "method": "html"
+            },
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
             }
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/vinfast/vinfast-vf7/2026/53dabadbe3351939-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/VinFast_VF7.jpg/1280px-VinFast_VF7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:VinFast_VF7.jpg",
+          "credit": "ToyotaCamry7834 / CC BY 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

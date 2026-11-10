@@ -1,0 +1,65 @@
+{
+  "id": "mg-5",
+  "brand_id": "mg",
+  "name": "MG 5",
+  "body_type": "sedan",
+  "segment": "A",
+  "segment_label": "Sedan hạng A",
+  "segment_inferred": true,
+  "origin": "CBU",
+  "origin_country": null,
+  "powertrain_types": [
+    "ice"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "images": [
+        {
+          "url_local": "img/mg/mg-5/2024/459bbd0e81ea9b11-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2024_MG_5.jpg/1280px-2024_MG_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2024_MG_5.jpg",
+          "credit": "Calreyn88 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 797,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2024
+        }
+      ],
+      "variants": [
+        {
+          "id": "mg-5-2024",
+          "name": "5",
+          "year": 2024,
+          "price_listed_vnd": null,
+          "price_updated_at": null,
+          "price_source_url": null,
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "seats": 5
+            },
+            "engine": {
+              "fuel": "xang"
+            }
+          },
+          "sources": [
+            {
+              "field_group": "model_meta",
+              "url": "https://www.kaggle.com/datasets/qucvinhdng/automobile-dataset",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
