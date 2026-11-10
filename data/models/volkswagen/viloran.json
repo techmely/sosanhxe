@@ -245,7 +245,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volkswagen/volkswagen-viloran/2025/a41b8b532f6d4cf2-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2020_SAIC-Volkswagen_Viloran_330TSI_%28front%29.jpg/1280px-2020_SAIC-Volkswagen_Viloran_330TSI_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2020_SAIC-Volkswagen_Viloran_330TSI_(front).jpg",
+          "credit": "User3204 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 674,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2020
+        }
+      ]
     }
   ]
 }

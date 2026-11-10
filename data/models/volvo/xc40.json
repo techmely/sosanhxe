@@ -127,7 +127,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volvo/volvo-xc40/2025/957121f53f224483-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Volvo_XC40_Recharge_Facelift_IMG_8127.jpg/1280px-Volvo_XC40_Recharge_Facelift_IMG_8127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_Recharge_Facelift_IMG_8127.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 799,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

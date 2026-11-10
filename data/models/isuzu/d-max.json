@@ -355,7 +355,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/isuzu/isuzu-d-max/2026/46ca312305276cc3-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2024_Isuzu_D-Max_%28third_generation%29_GIMS_2024_1X7A2055.jpg/1280px-2024_Isuzu_D-Max_%28third_generation%29_GIMS_2024_1X7A2055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2024_Isuzu_D-Max_(third_generation)_GIMS_2024_1X7A2055.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 707,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2024
+        }
+      ]
     }
   ],
   "needs_review": true

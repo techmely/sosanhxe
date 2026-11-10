@@ -1,33 +1,36 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandLogo from '../components/BrandLogo.astro';
+import ModelCard from '../components/ModelCard.astro';
 import HomeSearch from '../components/HomeSearch';
-import { BRAND_LIST, MODEL_LIST, getSegments, getModelsBySegment, getAllVariants, LAST_UPDATED } from '../lib/data';
-import { formatVnd } from '../lib/format';
+import { BRAND_LIST, MODEL_LIST, getAllVariants, getModelsByBrand, LAST_UPDATED } from '../lib/data';
+import { BODY_LABELS, groupByBody, modelCard } from '../lib/cards';
+import { formatVndCompact } from '../lib/format';
 
 const base = import.meta.env.BASE_URL;
-const segments = getSegments().map((s) => ({ ...s, count: getModelsBySegment(s.id).length }));
-const recentPrices = getAllVariants()
+const cards = MODEL_LIST.map(modelCard);
+const priced = cards.filter((c) => c.priceMin !== null);
+const withImage = (list: typeof cards) => [...list].sort((a, b) => Number(!!b.image) - Number(!!a.image));
+const cheapest = [...priced].sort((a, b) => a.priceMin! - b.priceMin!).slice(0, 8);
+const electric = priced.filter((c) => c.powertrains.includes('bev')).sort((a, b) => a.priceMin! - b.priceMin!).slice(0, 8);
+const hybrid = priced.filter((c) => c.powertrains.some((p) => p === 'hev' || p === 'phev')).sort((a, b) => a.priceMin! - b.priceMin!).slice(0, 8);
+const popular = [...priced].sort((a, b) => b.variants - a.variants).slice(0, 5);
+const hot = popular.slice(0, 6);
+const groups = groupByBody(withImage(priced)).map((g) => ({ ...g, cards: g.cards.slice(0, 8) }));
+const brands = [...BRAND_LIST].sort((a, b) => a.name.localeCompare(b.name, 'vi')).map((b) => ({ ...b, count: getModelsByBrand(b.id).length }));
+const recent = getAllVariants()
   .filter((f) => f.variant.price_listed_vnd !== null && f.variant.price_updated_at)
   .sort((a, b) => (b.variant.price_updated_at ?? '').localeCompare(a.variant.price_updated_at ?? ''))
-  .slice(0, 4);
-const upcoming = MODEL_LIST.filter((m) => m.status === 'upcoming');
-const cutoff = new Date(); cutoff.setFullYear(cutoff.getFullYear() - 1);
-const newlyLaunched = MODEL_LIST.flatMap((m) => m.model_years.filter((y) => y.launch_date_vn && new Date(y.launch_date_vn) >= cutoff).map((y) => ({ m, y })));
-// Featured comparisons: only built from real priced variants of two different models in the same segment.
-const pricedBySegment = new Map<string, ReturnType<typeof getAllVariants>>();
-for (const f of getAllVariants().filter((x) => x.variant.price_listed_vnd !== null)) {
-  const key = `${f.model.body_type}-hang-${f.model.segment.toLowerCase()}`;
-  pricedBySegment.set(key, [...(pricedBySegment.get(key) ?? []), f]);
-}
-const featured = [...pricedBySegment.values()]
-  .map((list) => list.filter((f, i, a) => a.findIndex((x) => x.model.id === f.model.id) === i).slice(0, 3))
-  .filter((list) => list.length >= 2)
-  .slice(0, 2);
+  .slice(0, 6);
+const tiles = [
+  ['tim-xe/', '🔍', 'Tìm xe'], ['so-sanh/', '⚖️', 'So sánh'], ['tinh-gia-lan-banh/', '🧾', 'Lăn bánh'], ['bang-gia/', '💰', 'Bảng giá'],
+  ['goi-y/', '🎯', 'Gợi ý xe'], ['xe-dien/', '⚡', 'Xe điện'], ['xep-hang/', '🏆', 'Xếp hạng'], ['an-toan/', '🛡️', 'An toàn'],
+];
+const pricedModels = priced.length;
 ---
 
 <BaseLayout
-  title="XeScope | So sánh xe ô tô tại Việt Nam"
+  title="XeScope | Tra giá, so sánh xe ô tô tại Việt Nam"
   description="Tra cứu giá xe, phiên bản, thông số và chi phí lăn bánh của các hãng xe tại Việt Nam."
   structuredData={[{
     '@context': 'https://schema.org',
@@ -41,98 +44,78 @@ const featured = [...pricedBySegment.values()]
     },
   }]}
 >
-  <section class="space-y-10">
-    <div class="hero grid items-end gap-8 md:grid-cols-[1.2fr_0.8fr]">
-      <div>
-        <p class="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-amber-300">Dữ liệu xe Việt Nam</p>
-        <h1 class="max-w-2xl text-4xl font-extrabold tracking-[-0.06em] md:text-6xl">Chọn chiếc xe <span class="hero-accent">đúng với bạn.</span></h1>
-        <p class="mt-5 max-w-xl text-base leading-7 text-slate-300">Tra cứu giá, phiên bản và thông số từ nhiều hãng trong một giao diện rõ ràng, dễ so sánh.</p>
-        <div class="mt-6 rounded-2xl bg-white p-3 text-[#10233f]"><HomeSearch client:load base={base} /></div>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a class="btn-cta" href={`${base}tim-xe/`}>Tìm xe theo ngân sách</a>
-          <a class="btn-ghost" href={`${base}so-sanh/`}>So sánh xe</a>
-          <a class="btn-ghost" href={`${base}tinh-gia-lan-banh/`}>Tính lăn bánh</a>
-        </div>
+  <div class="hero-grid">
+    <section class="hero">
+      <p class="text-sm font-bold uppercase tracking-widest">{BRAND_LIST.length} hãng · {MODEL_LIST.length} dòng xe · {pricedModels} dòng có giá</p>
+      <h1 class="mt-2">Tra giá – So sánh – Tính lăn bánh<br /><span class="hero-accent">mọi dòng xe tại Việt Nam</span></h1>
+      <div class="search-box"><HomeSearch client:load base={base} /></div>
+      <div class="hot-words"><b>Tìm nhiều:</b>{hot.map((c) => <a href={`${base}${c.id}/`}>{c.name}</a>)}</div>
+      <div class="hero-ctas">
+        <a class="btn-cta" href={`${base}tim-xe/`}>Tìm xe theo ngân sách</a>
+        <a class="btn-ghost" href={`${base}so-sanh/`}>So sánh ngay</a>
       </div>
-      <div class="grid grid-cols-2 gap-3">
-        <div class="stat-tile"><p class="text-3xl font-extrabold">{BRAND_LIST.length}</p><p class="mt-1 text-sm text-slate-300">hãng xe</p></div>
-        <div class="stat-tile"><p class="text-3xl font-extrabold">{MODEL_LIST.length}</p><p class="mt-1 text-sm text-slate-300">mẫu xe</p></div>
-        <div class="stat-tile col-span-2"><p class="text-sm font-bold text-blue-200">Minh bạch trước tiên</p><p class="mt-1 text-sm text-slate-300">Giá chưa xác minh sẽ luôn được đánh dấu rõ ràng.</p></div>
+    </section>
+    <aside class="board" aria-label="Xe giá thấp nhất">
+      <h2>Giá khởi điểm thấp nhất</h2>
+      <div class="rank-list">
+        {cheapest.slice(0, 7).map((c) => (
+          <a class="rank-row" href={`${base}${c.id}/`}><span class="rank-no">{cheapest.indexOf(c) + 1}</span><span class="rank-name">{c.name}</span><span class="rank-price">{formatVndCompact(c.priceMin)}</span></a>
+        ))}
       </div>
+    </aside>
+  </div>
+
+  <nav class="tiles section" aria-label="Công cụ">
+    {tiles.map(([href, ico, label]) => <a class="tile" href={`${base}${href}`}><span class="tile-ico" aria-hidden="true">{ico}</span>{label}</a>)}
+  </nav>
+
+  <section class="section">
+    <div class="section-head"><h2 class="block-title">Thương hiệu</h2><a href={`${base}tim-xe/`}>Tất cả xe →</a></div>
+    <div class="brand-wall">
+      {brands.map((b) => (
+        <a class="brand-cell" href={`${base}${b.id}/`}><BrandLogo brand={b} size="sm" /><b>{b.name}</b><small>{b.count} dòng xe</small></a>
+      ))}
     </div>
-
-    <section>
-      <div class="mb-4 flex items-end justify-between"><div><p class="eyebrow">Khám phá</p><h2 class="mt-1 text-2xl font-extrabold">Hãng xe</h2></div><span class="text-sm text-slate-500">{BRAND_LIST.length} thương hiệu</span></div>
-      <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 md:grid-cols-6">
-        {BRAND_LIST.map((brand) => (
-          <a class="card brand-card" href={`${import.meta.env.BASE_URL}${brand.id}`}>
-            <BrandLogo brand={brand} size="sm" />
-            <p class="mt-1 text-center text-xs text-slate-500">{brand.country}</p>
-          </a>
-        ))}
-      </div>
-    </section>
-
-    <section>
-      <div class="mb-4 flex items-end justify-between"><div><p class="eyebrow">Đang được quan tâm</p><h2 class="mt-1 text-2xl font-extrabold">Mẫu xe nổi bật</h2></div><a class="text-sm font-bold text-blue-600" href={`${import.meta.env.BASE_URL}bang-gia`}>Xem tất cả →</a></div>
-      <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-        {MODEL_LIST.slice(0, 9).map((model) => (
-          <a class="card model-card" href={`${import.meta.env.BASE_URL}${model.id}`}>
-            <p class="text-lg font-extrabold">{model.name}</p>
-            <p class="mt-1 text-sm text-slate-500">{model.segment_label}</p>
-            <span class="cta-pill">Xem phiên bản →</span>
-          </a>
-        ))}
-      </div>
-    </section>
-    <section>
-      <div class="mb-4"><p class="eyebrow">Duyệt theo</p><h2 class="mt-1 text-2xl font-extrabold">Phân khúc</h2></div>
-      <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
-        {segments.map((seg) => (
-          <a class="card seg-card" href={`${base}phan-khuc/${seg.id}/`}>
-            <p class="font-extrabold">{seg.label}</p><p class="mt-1 text-xs text-slate-500">{seg.count} dòng xe</p>
-          </a>
-        ))}
-      </div>
-    </section>
-
-    <section>
-      <div class="mb-4"><p class="eyebrow">Biến động</p><h2 class="mt-1 text-2xl font-extrabold">Mới cập nhật</h2></div>
-      {recentPrices.length ? (
-        <div class="grid gap-3 sm:grid-cols-2">
-          {recentPrices.map((f) => (
-            <a class="variant-card" href={`${base}${f.model.id}/`}>
-              <div><p class="font-semibold">{f.model.name} {f.variant.name}</p><p class="mt-1 text-sm text-slate-500">Giá cập nhật {f.variant.price_updated_at}</p></div>
-              <strong>{formatVnd(f.variant.price_listed_vnd)}</strong>
-            </a>
-          ))}
-        </div>
-      ) : <p class="panel text-slate-600">Chưa có dữ liệu giá đã cập nhật.</p>}
-      <a class="mt-3 inline-block text-sm font-bold text-blue-600" href={`${base}bang-gia/lich-su/`}>Xem lịch sử biến động giá →</a>
-    </section>
-
-    {(newlyLaunched.length > 0 || upcoming.length > 0) && (
-      <section>
-        <div class="mb-4"><p class="eyebrow">Xe mới</p><h2 class="mt-1 text-2xl font-extrabold">Mới ra mắt & sắp ra mắt</h2></div>
-        <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-          {newlyLaunched.map(({ m, y }) => <a class="variant-card" href={`${base}${m.id}/`}><div><p class="font-semibold">{m.name}</p><p class="text-sm text-slate-500">Ra mắt {y.launch_date_vn}</p></div></a>)}
-          {upcoming.map((m) => <a class="variant-card" href={`${base}${m.id}/`}><div><p class="font-semibold">{m.name}</p><p class="text-sm text-slate-500">Sắp ra mắt</p></div></a>)}
-        </div>
-      </section>
-    )}
-
-    {featured.length > 0 && (
-      <section>
-        <div class="mb-4"><p class="eyebrow">Gợi ý</p><h2 class="mt-1 text-2xl font-extrabold">So sánh nổi bật</h2></div>
-        <div class="grid gap-3 sm:grid-cols-2">
-          {featured.map((list) => (
-            <a class="variant-card" href={`${base}so-sanh/?v=${list.map((f) => f.variant.id).join(',')}`}>
-              <div><p class="font-semibold">{list.map((f) => f.model.name.replace(f.brand.name, '').trim()).join(' vs ')}</p><p class="text-sm text-slate-500">{list[0].model.segment_label}</p></div><span>→</span>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
-    <p class="data-note">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}.` : 'Chưa có dữ liệu giá đã xác minh.'} Thông tin tham khảo, giá thực tế liên hệ đại lý.</p>
   </section>
+
+  <section class="section" id="theo-phan-khuc">
+    <div class="section-head"><h2 class="block-title">Xe theo kiểu dáng</h2><a href={`${base}bang-gia/`}>Bảng giá đầy đủ →</a></div>
+    <div class="chips-row" role="tablist" aria-label="Kiểu dáng">
+      {groups.map((g, i) => <button type="button" role="tab" class="tab" aria-selected={i === 0 ? 'true' : 'false'} data-tab={g.body}>{g.label} <small>{g.cards.length}</small></button>)}
+    </div>
+    {groups.map((g, i) => (
+      <div class="car-grid mt-3" role="tabpanel" data-panel={g.body} hidden={i !== 0}>
+        {g.cards.map((c) => <ModelCard card={c} />)}
+      </div>
+    ))}
+  </section>
+
+  <div class="mt-6 grid gap-4 md:grid-cols-3">
+    <section class="board"><h2>Xe điện giá tốt</h2>
+      <div class="rank-list">{electric.length ? electric.slice(0, 6).map((c, i) => <a class="rank-row" href={`${base}${c.id}/`}><span class="rank-no">{i + 1}</span><span class="rank-name">{c.name}</span><span class="rank-price">{formatVndCompact(c.priceMin)}</span></a>) : <p class="data-note">Chưa có dữ liệu.</p>}</div>
+    </section>
+    <section class="board"><h2>Xe hybrid</h2>
+      <div class="rank-list">{hybrid.length ? hybrid.slice(0, 6).map((c, i) => <a class="rank-row" href={`${base}${c.id}/`}><span class="rank-no">{i + 1}</span><span class="rank-name">{c.name}</span><span class="rank-price">{formatVndCompact(c.priceMin)}</span></a>) : <p class="data-note">Chưa có dữ liệu.</p>}</div>
+    </section>
+    <section class="board"><h2>Mới cập nhật giá</h2>
+      <div class="rank-list">{recent.length ? recent.map((f, i) => <a class="rank-row" href={`${base}${f.model.id}/`}><span class="rank-no">{i + 1}</span><span class="rank-name">{f.model.name} {f.variant.name}</span><span class="rank-price">{formatVndCompact(f.variant.price_listed_vnd)}</span></a>) : <p class="data-note">Chưa có dữ liệu.</p>}</div>
+    </section>
+  </div>
+
+  <section class="section">
+    <div class="section-head"><h2 class="block-title">Xe giá mềm</h2><a href={`${base}bang-gia/`}>Xem thêm →</a></div>
+    <div class="car-grid">{cheapest.slice(0, 8).map((c, i) => <ModelCard card={c} rank={i < 3 ? i + 1 : undefined} />)}</div>
+  </section>
+
+  <p class="data-note mt-6">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}.` : 'Chưa có dữ liệu giá đã xác minh.'} Giá tham khảo, có thể khác giá đại lý. Ảnh: Wikimedia Commons (ghi nguồn từng ảnh).</p>
+
+  <script is:inline>
+    document.querySelectorAll('[data-tab]').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var id = tab.getAttribute('data-tab');
+        document.querySelectorAll('[data-tab]').forEach(function (t) { t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+        document.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== id; });
+      });
+    });
+  </script>
 </BaseLayout>

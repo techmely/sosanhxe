@@ -127,7 +127,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volvo/volvo-v90-cross-country/2024/c1325f6c4fa0e4bd-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/VOLVO_V90_CROSS_COUNTRY_China.jpg/1280px-VOLVO_V90_CROSS_COUNTRY_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:VOLVO_V90_CROSS_COUNTRY_China.jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 582,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

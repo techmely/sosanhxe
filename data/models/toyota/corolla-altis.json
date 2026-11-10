@@ -19,7 +19,19 @@
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
-      "images": [],
+      "images": [
+        {
+          "url_local": "img/toyota/toyota-corolla-altis/2024/f8eb5f43614160c4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2010_Toyota_Corolla_Altis_2.0_V_ZRE143R_%2820190623%29.jpg/1280px-2010_Toyota_Corolla_Altis_2.0_V_ZRE143R_%2820190623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2010_Toyota_Corolla_Altis_2.0_V_ZRE143R_(20190623).jpg",
+          "credit": "オーバードライブ83 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 564,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2010
+        }
+      ],
       "variants": [
         {
           "id": "toyota-corolla-altis-2024",

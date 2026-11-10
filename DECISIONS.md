@@ -31,3 +31,8 @@
 - New models: only non-luxury brands, >= 15 listings, with new-car ads from the newest model years; added as price-less stubs (`needs_review`, `segment_inferred` from new-car ad prices). Luxury brands are skipped because a price band cannot separate e.g. a C-Class from an S-Class. `status: on_sale` reflects the dataset snapshot, not today.
 - Used-car prices/market data are not modelled (P3, out of scope).
 
+
+## Logo, ảnh xe và giao diện (2026-11-10)
+- Logos: `scripts/fetch_brand_logos.py` copies simple-icons SVGs (CC0 files; the marks stay trademarks of their owners and only identify the brand) and Wikimedia Commons SVGs for brands simple-icons dropped (licence + page in `public/brands/CREDITS.json`). GAC has no logo yet and keeps the initials emblem.
+- Photos: `scripts/fetch_model_images.py` takes ONE exterior photo per model from Wikimedia Commons, only CC0 / public domain / CC BY / CC BY-SA, file title must contain the full model name; author + licence + Commons page are stored on the image (`credit`, `source_page`) and shown on the page. A photo can be a different generation/market than the one sold in Vietnam (e.g. an older-generation Vios); replace per model via the image record when a better one is found. Models with no suitable free photo keep the placeholder.
+- Brand pages group models by body type; the site UI was redesigned as a dense red/orange "portal" layout (utility bar, search, nav strip, ranking boards, photo cards, mobile tab bar).

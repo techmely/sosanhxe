@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandLogo from '../components/BrandLogo.astro';
 import ModelDetail from '../components/ModelDetail';
 import Gallery from '../components/Gallery';
+import ModelCard from '../components/ModelCard.astro';
+import { groupByBody, modelCard } from '../lib/cards';
 import { BRAND_LIST, MODEL_LIST, RECALLS, getBrand, getModelsByBrand, getModelsBySegment, getPriceHistory, segmentIdOf } from '../lib/data';
 import { formatVnd } from '../lib/format';
 import { reportUrl } from '../lib/report';
@@ -26,11 +28,13 @@ if (!brandData && !model) {
 const brand = model ? getBrand(model.brand_id) : undefined;
 const today = new Date().toISOString().slice(0, 10);
 const brandModels = brandData ? getModelsByBrand(brandData.id) : [];
+const brandGroups = groupByBody(brandModels.map(modelCard).sort((a, b) => (a.priceMin ?? Infinity) - (b.priceMin ?? Infinity)));
 const variantIds = model ? model.model_years.flatMap((y) => y.variants.map((v) => v.id)) : [];
 const history = model ? getPriceHistory(variantIds) : [];
 const rivals = model ? getModelsBySegment(segmentIdOf(model)).filter((m) => m.id !== model.id).slice(0, 4) : [];
 const prices = model ? model.model_years.flatMap((y) => y.variants.map((v) => v.price_listed_vnd).filter((p): p is number => p !== null)) : [];
 const firstVariant = model?.model_years.at(-1)?.variants.find((v) => v.price_listed_vnd !== null);
+const heroImage = model?.model_years.flatMap((y) => y.images).find((i) => i.url_local);
 const yearLabel = model?.model_years.at(-1)?.year ?? '';
 const recalls = model ? RECALLS.filter((r) => r.model_id === model.id) : [];
 const timeline = model ? [...model.model_years].sort((a, b) => a.year - b.year) : [];
@@ -55,25 +59,25 @@ const crumbs = (items: Array<[string, string]>) => ({
       sameAs: brandData.official_site,
     }, crumbs([['Trang chủ', ''], [brandData.name, `${brandData.id}/`]])]}
   >
-    <div class="page-heading">
-      <a class="eyebrow-link" href={base}>← Tất cả hãng xe</a>
+    <div class="brand-hero">
       <BrandLogo brand={brandData} size="lg" />
-      <h1>{brandData.name}</h1>
-      <p>{brandData.distributor_vn} · {brandData.country}</p>
+      <div>
+        <a class="eyebrow-link" href={base}>← Tất cả hãng xe</a>
+        <h1>{brandData.name}</h1>
+        <p class="text-sm text-slate-600">{brandData.distributor_vn ? `${brandData.distributor_vn} · ` : ''}{brandData.country} · {brandModels.length} dòng xe · <a class="font-semibold text-blue-700 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a></p>
+      </div>
     </div>
-    <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-600">
-      <span class="status-pill">{brandModels.length} mẫu xe tham khảo</span>
-      <a class="font-semibold text-blue-700 underline-offset-4 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a>
-    </div>
-    <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-      {brandModels.map((brandModel) => (
-        <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${base}${brandModel.id}/`}>
-          <p class="text-lg font-extrabold">{brandModel.name}</p>
-          <p class="mt-1 text-sm text-slate-500">{brandModel.segment_label}</p>
-          <span class="mt-5 inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Xem chi tiết →</span>
-        </a>
-      ))}
-    </div>
+    <nav class="body-nav" aria-label="Kiểu dáng">
+      <div class="chips-row">
+        {brandGroups.map((g) => <a class="tab" href={`#${g.body}`}>{g.label} <small>{g.cards.length}</small></a>)}
+      </div>
+    </nav>
+    {brandGroups.map((g) => (
+      <section class="body-group" id={g.body}>
+        <h2 class="block-title">{g.label} <small class="text-slate-500">({g.cards.length})</small></h2>
+        <div class="car-grid mt-3">{g.cards.map((c) => <ModelCard card={c} />)}</div>
+      </section>
+    ))}
   </BaseLayout>
 ) : (
   <BaseLayout
@@ -93,10 +97,25 @@ const crumbs = (items: Array<[string, string]>) => ({
       ...(offerLd ? { offers: offerLd } : {}),
     }, crumbs([['Trang chủ', ''], [brand?.name ?? '', `${brand?.id}/`], [model!.name, `${model!.id}/`]])]}
   >
-    <div class="page-heading">
-      <a class="eyebrow-link" href={`${base}${brand ? brand.id : ''}/`}>← {brand?.name ?? 'Hãng xe'}</a>
-      <h1>{model!.name}</h1>
-      <p>{model!.segment_label}{model!.origin_country ? ` · ${model!.origin_country}` : ''}{model!.origin ? ` · ${model!.origin}` : ''}{model!.needs_review ? ' · dữ liệu đang chờ xác minh' : ''}</p>
+    <div class="model-hero">
+      <div class="model-hero-photo">
+        {heroImage
+          ? <img src={`${base}${heroImage.url_local}`} alt={`${model!.name} - ${heroImage.credit ?? 'ảnh minh hoạ'}`} width={heroImage.width ?? 1200} height={heroImage.height ?? 800} fetchpriority="high" />
+          : <span aria-hidden="true">🚘</span>}
+      </div>
+      <div class="model-hero-info">
+        <a class="eyebrow-link" href={`${base}${brand ? brand.id : ''}/`}>← {brand?.name ?? 'Hãng xe'}</a>
+        <h1>{model!.name}</h1>
+        <p class="text-sm text-slate-600">{model!.segment_label}{model!.origin_country ? ` · ${model!.origin_country}` : ''}{model!.origin ? ` · ${model!.origin}` : ''}</p>
+        <p class="model-hero-price">{prices.length ? <><b>{formatVnd(Math.min(...prices))}</b>{prices.length > 1 && Math.max(...prices) !== Math.min(...prices) ? <small> – {formatVnd(Math.max(...prices))}</small> : null}</> : <span class="text-slate-500 text-base">Chưa có dữ liệu giá</span>}</p>
+        <p class="data-note">{model!.model_years.flatMap((y) => y.variants).length} phiên bản{model!.needs_review ? ' · dữ liệu đang chờ xác minh' : ''}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={`${base}so-sanh/`}>So sánh</a>
+          <a class="btn" href={`${base}tinh-gia-lan-banh/`}>Tính lăn bánh</a>
+          <a class="btn" href={`${base}chi-phi-so-huu/`}>Chi phí sở hữu</a>
+        </div>
+        {heroImage?.source_page && <p class="data-note mt-2">Ảnh: {heroImage.credit} · <a class="report-link" href={heroImage.source_page} rel="noopener noreferrer">nguồn</a></p>}
+      </div>
     </div>
 
     <div class="mt-6 space-y-8">

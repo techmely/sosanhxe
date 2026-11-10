@@ -357,7 +357,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/lexus/lexus-rx350/2025/69657791013c4823-1200.webp",
+          "url_original": "https://upload.wikimedia.org/wikipedia/commons/1/14/2022_Lexus_RX350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2022_Lexus_RX350.jpg",
+          "credit": "Throwawayacc222 / CC0",
+          "width": 1145,
+          "height": 615,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2022
+        }
+      ]
     }
   ]
 }

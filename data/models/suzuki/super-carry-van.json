@@ -19,7 +19,19 @@
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
-      "images": [],
+      "images": [
+        {
+          "url_local": "img/suzuki/suzuki-super-carry-van/2023/c347b9172067c89c-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/1991_Suzuki_Super_Carry_Van_High_Roof_1.0_front.jpg/1280px-1991_Suzuki_Super_Carry_Van_High_Roof_1.0_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:1991_Suzuki_Super_Carry_Van_High_Roof_1.0_front.jpg",
+          "credit": "Rutger van der Maar / CC BY 2.0",
+          "width": 1200,
+          "height": 859,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ],
       "variants": [
         {
           "id": "suzuki-super-carry-van-2023",

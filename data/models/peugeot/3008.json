@@ -369,7 +369,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/peugeot/peugeot-3008/2024/1deffdc132097eb0-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1537.jpg/1280px-Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1537.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1537.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 736,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2024
+        }
+      ]
     }
   ]
 }

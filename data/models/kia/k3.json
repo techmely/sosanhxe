@@ -611,7 +611,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/kia/kia-k3/2024/8a359bf39b9bacf4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kia_K3_III_001.jpg/1280px-Kia_K3_III_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_K3_III_001.jpg",
+          "credit": "Zoerides / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 788,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

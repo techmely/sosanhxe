@@ -233,7 +233,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mini/mini-countryman/2024/1093744369a20b03-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mini_Countryman_%28U25%29_IMG_9537.jpg/1280px-Mini_Countryman_%28U25%29_IMG_9537.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_IMG_9537.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 799,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

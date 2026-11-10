@@ -357,7 +357,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/subaru/subaru-forester/2025/cccdee60fa5b143e-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Subaru_Forester_%28SL%29_e-BOXER_DSC_8811.jpg/1280px-Subaru_Forester_%28SL%29_e-BOXER_DSC_8811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8811.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 690,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

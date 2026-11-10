@@ -245,7 +245,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/volvo/volvo-xc90/2025/04d76bad521fb3c2-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2025_Volvo_XC90_II_DSC_7420.jpg/1280px-2025_Volvo_XC90_II_DSC_7420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7420.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 720,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
     }
   ]
 }

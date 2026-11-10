@@ -245,7 +245,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/mg/mg-hs/2025/25ef22e3d50d1f60-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/MG_HS_%28second_generation%29_DSC_7229.jpg/1280px-MG_HS_%28second_generation%29_DSC_7229.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:MG_HS_(second_generation)_DSC_7229.jpg",
+          "credit": "Alexander Migl / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 802,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

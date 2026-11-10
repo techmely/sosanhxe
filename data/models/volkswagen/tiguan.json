@@ -19,7 +19,19 @@
       "generation": null,
       "facelift": false,
       "launch_date_vn": null,
-      "images": [],
+      "images": [
+        {
+          "url_local": "img/volkswagen/volkswagen-tiguan/2024/26bfb483144ed13c-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Volkswagen_Tiguan_III_IMG_8388.jpg/1280px-Volkswagen_Tiguan_III_IMG_8388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8388.jpg",
+          "credit": "Alexander-93 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 698,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ],
       "variants": [
         {
           "id": "volkswagen-tiguan-2024",

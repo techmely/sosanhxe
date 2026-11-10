@@ -1,0 +1,26 @@
+---
+import { formatVndCompact } from '../lib/format';
+import type { ModelCardData } from '../lib/cards';
+
+const { card, rank } = Astro.props as { card: ModelCardData; rank?: number };
+const base = import.meta.env.BASE_URL;
+const tag = card.powertrains.includes('bev') ? 'Điện' : card.powertrains.includes('hev') || card.powertrains.includes('phev') ? 'Hybrid' : null;
+---
+
+<a class="car-card" href={`${base}${card.id}/`}>
+  <span class="car-card-photo">
+    {card.image
+      ? <img src={`${base}${card.image}`} alt={card.alt} loading="lazy" decoding="async" width="400" height="260" />
+      : <span class="car-card-empty" aria-hidden="true">🚘</span>}
+    {rank && <span class={`rank-badge rank-${rank <= 3 ? rank : 'n'}`}>{rank}</span>}
+    {tag && <span class="car-tag">{tag}</span>}
+  </span>
+  <span class="car-card-body">
+    <span class="car-card-name">{card.name}</span>
+    <span class="car-card-seg">{card.segmentLabel}</span>
+    {card.priceMin !== null
+      ? <span class="car-card-price"><b>{formatVndCompact(card.priceMin)}</b>{card.priceMax !== card.priceMin && <small> – {formatVndCompact(card.priceMax)}</small>}</span>
+      : <span class="car-card-price car-card-price--na">Chưa có dữ liệu giá</span>}
+    <span class="car-card-meta">{card.variants} phiên bản{card.unverified ? ' · chờ xác minh' : ''}</span>
+  </span>
+</a>

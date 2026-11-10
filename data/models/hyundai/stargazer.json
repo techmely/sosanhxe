@@ -357,7 +357,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/hyundai/hyundai-stargazer/2025/3e00e98e6cbe246c-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2022_Hyundai_Stargazer_Prime_%28Indonesia%29_front_view_01.jpg/1280px-2022_Hyundai_Stargazer_Prime_%28Indonesia%29_front_view_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Stargazer_Prime_(Indonesia)_front_view_01.jpg",
+          "credit": "Andra Febrian / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 720,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2022
+        }
+      ]
     }
   ]
 }

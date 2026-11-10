@@ -375,7 +375,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/honda/honda-city/2025/80b2e8cb6de587f4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Honda_City_2020.jpg/1280px-Honda_City_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Honda_City_2020.jpg",
+          "credit": "Thitichai R / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 674,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2020
+        }
+      ]
     }
   ]
 }

@@ -445,7 +445,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/lexus/lexus-is-300/2025/e4148214c4f7fd01-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lexus_IS300_%28XE30%29_Washington_DC_Metro_Area%2C_USA_%282%29.jpg/1280px-Lexus_IS300_%28XE30%29_Washington_DC_Metro_Area%2C_USA_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lexus_IS300_(XE30)_Washington_DC_Metro_Area,_USA_(2).jpg",
+          "credit": "OWS Photography / CC BY 4.0",
+          "width": 1200,
+          "height": 960,
+          "type": "exterior",
+          "color_name": null,
+          "year": null
+        }
+      ]
     }
   ]
 }

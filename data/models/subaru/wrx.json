@@ -445,7 +445,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [
+        {
+          "url_local": "img/subaru/subaru-wrx/2024/306ec1dc6bbee32a-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Subaru_WRX_STI_%28VA%29_at_the_2025_Shannons_Adelaide_Rally_%28028A4566%29.jpg/1280px-Subaru_WRX_STI_%28VA%29_at_the_2025_Shannons_Adelaide_Rally_%28028A4566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Subaru_WRX_STI_(VA)_at_the_2025_Shannons_Adelaide_Rally_(028A4566).jpg",
+          "credit": "Yu Chu Chin / CC BY 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
     }
   ]
 }

@@ -3,8 +3,8 @@ import { expect, test } from '@playwright/test';
 test('home page shows brands, quick actions and data disclaimer', async ({ page }) => {
   await page.goto('./');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-  await expect(page.getByRole('link', { name: 'So sánh xe' }).first()).toBeVisible();
-  await expect(page.getByText('Thông tin tham khảo, giá thực tế liên hệ đại lý')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'So sánh ngay' }).first()).toBeVisible();
+  await expect(page.getByText('Giá tham khảo, có thể khác giá đại lý')).toBeVisible();
 });
 
 test('compare: pick 4 variants, best value highlighted, share URL restores state', async ({ page }) => {
@@ -58,7 +58,10 @@ test('legacy routes redirect to canonical pages', async ({ page }) => {
 test('model page: variants, specs accordion, empty-state gallery and report link', async ({ page }) => {
   await page.goto('toyota-corolla-cross/');
   await expect(page.getByRole('heading', { level: 1, name: 'Toyota Corolla Cross' })).toBeVisible();
+  await expect(page.locator('.model-hero img')).toBeVisible();
+  await page.goto('toyota-camry-hybrid/');
   await expect(page.getByText('Chưa có ảnh cho dòng xe này')).toBeVisible();
+  await page.goto('toyota-corolla-cross/');
   await expect(page.getByRole('cell', { name: /860\.000\.000/ })).toBeVisible();
   await expect(page.getByText('Chưa có lịch sử giá').first()).toBeVisible();
   const report = page.getByRole('link', { name: 'Báo sai dữ liệu' }).first();
