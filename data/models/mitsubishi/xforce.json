@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mitsubishi-xforce-xforce-glx-2026",
-          "name": "Xforce GLX",
+          "name": "GLX",
           "year": 2026,
           "price_listed_vnd": 599000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "mitsubishi-xforce-xforce-exceed-2026",
-          "name": "Xforce Exceed",
+          "name": "Exceed",
           "year": 2026,
           "price_listed_vnd": 640000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "mitsubishi-xforce-xforce-premium-2026",
-          "name": "Xforce Premium",
+          "name": "Premium",
           "year": 2026,
           "price_listed_vnd": 680000000,
           "price_updated_at": "2026-11-10",
@@ -376,7 +376,7 @@
         },
         {
           "id": "mitsubishi-xforce-xforce-ultimate-2026",
-          "name": "Xforce Ultimate",
+          "name": "Ultimate",
           "year": 2026,
           "price_listed_vnd": 705000000,
           "price_updated_at": "2026-11-10",

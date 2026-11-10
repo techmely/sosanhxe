@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "lexus-is-300-is300-standard-2025",
-          "name": "IS300 Standard",
+          "name": "Standard",
           "year": 2025,
           "price_listed_vnd": 2416000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "lexus-is-300-is300-luxury-2025",
-          "name": "IS300 Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 2819000000,
           "price_updated_at": "2026-11-10",
@@ -340,7 +340,7 @@
         },
         {
           "id": "lexus-is-300-is300-f-sport-2025",
-          "name": "IS300 F-Sport",
+          "name": "F-Sport",
           "year": 2025,
           "price_listed_vnd": 2897000000,
           "price_updated_at": "2026-11-10",

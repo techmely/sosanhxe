@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "bmw-x5-x5-xdrive40i-xline-2025",
-          "name": "X5 xDrive40i xLine",
+          "name": "xDrive40i xLine",
           "year": 2025,
           "price_listed_vnd": 3909000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "bmw-x5-x5-xdrive40i-msport-2025",
-          "name": "X5 xDrive40i MSport",
+          "name": "xDrive40i MSport",
           "year": 2025,
           "price_listed_vnd": 4159000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "bmw-x5-x5-pre-lci-x-line-2022-2025",
-          "name": "X5 Pre LCI X-Line 2022",
+          "name": "Pre LCI X-Line 2022",
           "year": 2025,
           "price_listed_vnd": 3299000000,
           "price_updated_at": "2026-11-10",
@@ -370,7 +370,7 @@
         },
         {
           "id": "bmw-x5-x5-pre-lci-m-sport-2022-2025",
-          "name": "X5 Pre LCI M-Sport 2022",
+          "name": "Pre LCI M-Sport 2022",
           "year": 2025,
           "price_listed_vnd": 3129000000,
           "price_updated_at": "2026-11-10",

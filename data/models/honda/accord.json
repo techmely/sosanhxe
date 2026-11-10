@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-accord-accord-en-bac-2025",
-          "name": "Accord (đen, bạc)",
+          "name": "(đen, bạc)",
           "year": 2025,
           "price_listed_vnd": 1319000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "honda-accord-accord-trang-2025",
-          "name": "Accord (trắng)",
+          "name": "(trắng)",
           "year": 2025,
           "price_listed_vnd": 1329000000,
           "price_updated_at": "2026-11-10",

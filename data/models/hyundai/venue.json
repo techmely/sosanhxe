@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-venue-venue-1-0t-gdi-2025",
-          "name": "Venue 1.0T-GDi",
+          "name": "1.0T-GDi",
           "year": 2025,
           "price_listed_vnd": 499000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "hyundai-venue-venue-1-0t-gdi-ac-biet-2025",
-          "name": "Venue 1.0T-GDi đặc biệt",
+          "name": "1.0T-GDi đặc biệt",
           "year": 2025,
           "price_listed_vnd": 539000000,
           "price_updated_at": "2026-11-10",

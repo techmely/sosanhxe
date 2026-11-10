@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-hr-v-hrv-g-2025",
-          "name": "HRV G",
+          "name": "G",
           "year": 2025,
           "price_listed_vnd": 699000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "honda-hr-v-hrv-l-2025",
-          "name": "HRV L",
+          "name": "L",
           "year": 2025,
           "price_listed_vnd": 750000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "honda-hr-v-hrv-rs-2025",
-          "name": "HRV RS",
+          "name": "RS",
           "year": 2025,
           "price_listed_vnd": 869000000,
           "price_updated_at": "2026-11-10",

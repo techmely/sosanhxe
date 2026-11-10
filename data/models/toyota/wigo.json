@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-wigo-wigo-1-2mt-2025",
-          "name": "Wigo 1.2MT",
+          "name": "1.2MT",
           "year": 2025,
           "price_listed_vnd": 360000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "toyota-wigo-wigo-1-2at-2025",
-          "name": "Wigo 1.2AT",
+          "name": "1.2AT",
           "year": 2025,
           "price_listed_vnd": 405000000,
           "price_updated_at": "2026-11-10",

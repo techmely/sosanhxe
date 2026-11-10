@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-altis-altis-1-8g-2025",
-          "name": "Altis 1.8G",
+          "name": "1.8G",
           "year": 2025,
           "price_listed_vnd": 725000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "toyota-altis-altis-1-8v-2025",
-          "name": "Altis 1.8V",
+          "name": "1.8V",
           "year": 2025,
           "price_listed_vnd": 780000000,
           "price_updated_at": "2026-11-10",

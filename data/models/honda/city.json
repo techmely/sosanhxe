@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-city-city-1-5g-2025",
-          "name": "City 1.5G",
+          "name": "1.5G",
           "year": 2025,
           "price_listed_vnd": 499000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "honda-city-city-1-5l-2025",
-          "name": "City 1.5L",
+          "name": "1.5L",
           "year": 2025,
           "price_listed_vnd": 539000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "honda-city-city-1-5rs-2025",
-          "name": "City 1.5RS",
+          "name": "1.5RS",
           "year": 2025,
           "price_listed_vnd": 569000000,
           "price_updated_at": "2026-11-10",

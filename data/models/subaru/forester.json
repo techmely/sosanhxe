@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "subaru-forester-forester-2-0-i-l-2025",
-          "name": "Forester 2.0 i-L",
+          "name": "2.0 i-L",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "subaru-forester-forester-2-0-i-l-eyesight-2025",
-          "name": "Forester 2.0 i-L Eyesight",
+          "name": "2.0 i-L Eyesight",
           "year": 2025,
           "price_listed_vnd": 869000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "subaru-forester-forester-2-0-i-s-eyesight-2025",
-          "name": "Forester 2.0 i-S Eyesight",
+          "name": "2.0 i-S Eyesight",
           "year": 2025,
           "price_listed_vnd": 929000000,
           "price_updated_at": "2026-11-10",

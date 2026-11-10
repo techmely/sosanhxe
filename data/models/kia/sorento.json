@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-sorento-sorento-2-5g-premium-2wd-2025",
-          "name": "Sorento 2.5G Premium 2WD",
+          "name": "2.5G Premium 2WD",
           "year": 2025,
           "price_listed_vnd": 1034000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-5g-signature-awd-7-ghe-nau-2025",
-          "name": "Sorento 2.5G Signature AWD (7 ghế, nâu)",
+          "name": "2.5G Signature AWD (7 ghế, nâu)",
           "year": 2025,
           "price_listed_vnd": 1134000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-5g-signature-awd-6-ghe-nau-2025",
-          "name": "Sorento 2.5G Signature AWD (6 ghế, nâu)",
+          "name": "2.5G Signature AWD (6 ghế, nâu)",
           "year": 2025,
           "price_listed_vnd": 1134000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-2d-luxury-2wd-2025",
-          "name": "Sorento 2.2D Luxury 2WD",
+          "name": "2.2D Luxury 2WD",
           "year": 2025,
           "price_listed_vnd": 964000000,
           "price_updated_at": "2026-11-10",
@@ -470,7 +470,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-2d-premium-awd-2025",
-          "name": "Sorento 2.2D Premium AWD",
+          "name": "2.2D Premium AWD",
           "year": 2025,
           "price_listed_vnd": 1134000000,
           "price_updated_at": "2026-11-10",
@@ -582,7 +582,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-2d-signature-awd-7-cho-en-2025",
-          "name": "Sorento 2.2D Signature AWD (7 chỗ, đen)",
+          "name": "2.2D Signature AWD (7 chỗ, đen)",
           "year": 2025,
           "price_listed_vnd": 1154000000,
           "price_updated_at": "2026-11-10",
@@ -694,7 +694,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-2d-signature-awd-7-cho-nau-2025",
-          "name": "Sorento 2.2D Signature AWD (7 chỗ, nâu)",
+          "name": "2.2D Signature AWD (7 chỗ, nâu)",
           "year": 2025,
           "price_listed_vnd": 1184000000,
           "price_updated_at": "2026-11-10",
@@ -806,7 +806,7 @@
         },
         {
           "id": "kia-sorento-sorento-2-2d-signature-awd-6-cho-nau-2025",
-          "name": "Sorento 2.2D Signature AWD (6 chỗ, nâu)",
+          "name": "2.2D Signature AWD (6 chỗ, nâu)",
           "year": 2025,
           "price_listed_vnd": 1184000000,
           "price_updated_at": "2026-11-10",

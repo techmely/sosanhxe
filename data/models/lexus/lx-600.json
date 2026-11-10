@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "lexus-lx-600-lx600-urban-7-cho-2025",
-          "name": "LX600 Urban (7 chỗ)",
+          "name": "Urban (7 chỗ)",
           "year": 2025,
           "price_listed_vnd": 8500000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "lexus-lx-600-lx600-f-sport-5-cho-2025",
-          "name": "LX600 F-Sport (5 chỗ)",
+          "name": "F-Sport (5 chỗ)",
           "year": 2025,
           "price_listed_vnd": 8750000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "lexus-lx-600-lx600-vip-4-cho-2025",
-          "name": "LX600 VIP (4 chỗ)",
+          "name": "VIP (4 chỗ)",
           "year": 2025,
           "price_listed_vnd": 9210000000,
           "price_updated_at": "2026-11-10",

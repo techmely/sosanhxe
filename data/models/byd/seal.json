@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "byd-seal-seal-advance-2025",
-          "name": "Seal Advance",
+          "name": "Advance",
           "year": 2025,
           "price_listed_vnd": 1119000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "byd-seal-seal-performance-2025",
-          "name": "Seal Performance",
+          "name": "Performance",
           "year": 2025,
           "price_listed_vnd": 1359000000,
           "price_updated_at": "2026-11-10",

@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "land-rover-defender-defender-110-hse-2-0l-2025",
-          "name": "Defender 110 HSE 2.0L",
+          "name": "110 HSE 2.0L",
           "year": 2025,
           "price_listed_vnd": 5048000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "land-rover-defender-defender-110-se-2-0l-2025",
-          "name": "Defender 110 SE 2.0L",
+          "name": "110 SE 2.0L",
           "year": 2025,
           "price_listed_vnd": 4689000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "land-rover-defender-defender-90-se-2-0l-2025",
-          "name": "Defender 90 SE 2.0L",
+          "name": "90 SE 2.0L",
           "year": 2025,
           "price_listed_vnd": 4165000000,
           "price_updated_at": "2026-11-10",

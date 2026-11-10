@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "byd-atto-3-atto-3-dynamic-2025",
-          "name": "Atto 3 Dynamic",
+          "name": "Dynamic",
           "year": 2025,
           "price_listed_vnd": 766000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "byd-atto-3-atto-3-premium-2025",
-          "name": "Atto 3 Premium",
+          "name": "Premium",
           "year": 2025,
           "price_listed_vnd": 886000000,
           "price_updated_at": "2026-11-10",

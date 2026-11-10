@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "subaru-wrx-wrx-mt-2024",
-          "name": "WRX MT",
+          "name": "MT",
           "year": 2024,
           "price_listed_vnd": 1999000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "subaru-wrx-wrx-cvt-eyesight-2022-2024",
-          "name": "WRX CVT EyeSight (2022)",
+          "name": "CVT EyeSight (2022)",
           "year": 2024,
           "price_listed_vnd": 1742000000,
           "price_updated_at": "2026-11-10",
@@ -234,7 +234,7 @@
         },
         {
           "id": "subaru-wrx-wrx-ts-eyesight-2024",
-          "name": "WRX TS EyeSight",
+          "name": "TS EyeSight",
           "year": 2024,
           "price_listed_vnd": 2069000000,
           "price_updated_at": "2026-11-10",
@@ -340,7 +340,7 @@
         },
         {
           "id": "subaru-wrx-wrx-wagon-2024",
-          "name": "WRX Wagon",
+          "name": "Wagon",
           "year": 2024,
           "price_listed_vnd": 2079000000,
           "price_updated_at": "2026-11-10",

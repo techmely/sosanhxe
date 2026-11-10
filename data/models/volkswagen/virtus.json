@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "volkswagen-virtus-virtus-elegance-2025",
-          "name": "Virtus Elegance",
+          "name": "Elegance",
           "year": 2025,
           "price_listed_vnd": 699000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "volkswagen-virtus-virtus-luxury-2025",
-          "name": "Virtus Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",

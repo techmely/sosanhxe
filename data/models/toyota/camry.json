@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-camry-camry-2-0q-2025",
-          "name": "Camry 2.0Q",
+          "name": "2.0Q",
           "year": 2025,
           "price_listed_vnd": 1220000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "toyota-camry-camry-2-5hev-mid-2025",
-          "name": "Camry 2.5HEV MID",
+          "name": "2.5HEV MID",
           "year": 2025,
           "price_listed_vnd": 1460000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "toyota-camry-camry-2-5hev-top-2025",
-          "name": "Camry 2.5HEV TOP",
+          "name": "2.5HEV TOP",
           "year": 2025,
           "price_listed_vnd": 1530000000,
           "price_updated_at": "2026-11-10",

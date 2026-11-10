@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mazda-cx30-2024-cx30-luxury-2024-2024",
-          "name": "CX30 Luxury 2024",
+          "name": "Luxury 2024",
           "year": 2024,
           "price_listed_vnd": 664000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "mazda-cx30-2024-cx30-premium-2024-2024",
-          "name": "CX30 Premium 2024",
+          "name": "Premium 2024",
           "year": 2024,
           "price_listed_vnd": 704000000,
           "price_updated_at": "2026-11-10",

@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mazda-cx-3-cx3-at-2025",
-          "name": "CX3 AT",
+          "name": "AT",
           "year": 2025,
           "price_listed_vnd": 524000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "mazda-cx-3-cx3-deluxe-2025",
-          "name": "CX3 Deluxe",
+          "name": "Deluxe",
           "year": 2025,
           "price_listed_vnd": 559000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "mazda-cx-3-cx3-luxury-2025",
-          "name": "CX3 Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 589000000,
           "price_updated_at": "2026-11-10",
@@ -376,7 +376,7 @@
         },
         {
           "id": "mazda-cx-3-cx3-premium-2025",
-          "name": "CX3 Premium",
+          "name": "Premium",
           "year": 2025,
           "price_listed_vnd": 644000000,
           "price_updated_at": "2026-11-10",

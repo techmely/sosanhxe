@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "skoda-kodiaq-kodiaq-premium-2025",
-          "name": "Kodiaq Premium",
+          "name": "Premium",
           "year": 2025,
           "price_listed_vnd": 1450000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "skoda-kodiaq-kodiaq-sportline-2025",
-          "name": "Kodiaq Sportline",
+          "name": "Sportline",
           "year": 2025,
           "price_listed_vnd": 1480000000,
           "price_updated_at": "2026-11-10",

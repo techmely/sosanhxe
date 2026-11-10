@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-custin-custin-1-5t-gdi-tieu-chuan-2025",
-          "name": "Custin 1.5T - GDi tiêu chuẩn",
+          "name": "1.5T - GDi tiêu chuẩn",
           "year": 2025,
           "price_listed_vnd": 820000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "hyundai-custin-custin-1-5t-gdi-ac-biet-2025",
-          "name": "Custin 1.5T - GDi Đặc biệt",
+          "name": "1.5T - GDi Đặc biệt",
           "year": 2025,
           "price_listed_vnd": 915000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "hyundai-custin-custin-2-0t-gdi-cao-cap-2025",
-          "name": "Custin 2.0T - GDi Cao cấp",
+          "name": "2.0T - GDi Cao cấp",
           "year": 2025,
           "price_listed_vnd": 974000000,
           "price_updated_at": "2026-11-10",

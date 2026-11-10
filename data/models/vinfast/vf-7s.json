@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "vinfast-vf-7s-vf-7s-thue-pin-kem-sac-2026",
-          "name": "VF 7S (thuê Pin, kèm sạc)",
+          "name": "(thuê Pin, kèm sạc)",
           "year": 2026,
           "price_listed_vnd": 861000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "vinfast-vf-7s-vf-7s-thue-pin-khong-kem-sac-2026",
-          "name": "VF 7S (thuê Pin, không kèm sạc)",
+          "name": "(thuê Pin, không kèm sạc)",
           "year": 2026,
           "price_listed_vnd": 850000000,
           "price_updated_at": "2026-11-10",

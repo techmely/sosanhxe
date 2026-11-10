@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-palisade-palisade-exclusive-7-cho-2025",
-          "name": "Palisade Exclusive 7 chỗ",
+          "name": "Exclusive 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1469000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "hyundai-palisade-palisade-exclusive-6-cho-2025",
-          "name": "Palisade Exclusive 6 chỗ",
+          "name": "Exclusive 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1479000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "hyundai-palisade-palisade-prestige-7-cho-2025",
-          "name": "Palisade Prestige 7 chỗ",
+          "name": "Prestige 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1559000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "hyundai-palisade-palisade-prestige-6-cho-2025",
-          "name": "Palisade Prestige 6 chỗ",
+          "name": "Prestige 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1589000000,
           "price_updated_at": "2026-11-10",

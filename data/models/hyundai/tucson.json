@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-tucson-tucson-2-0l-xang-tieu-chuan-2025",
-          "name": "Tucson 2.0L (xăng, tiêu chuẩn)",
+          "name": "2.0L (xăng, tiêu chuẩn)",
           "year": 2025,
           "price_listed_vnd": 769000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "hyundai-tucson-tucson-2-0l-xang-ac-biet-2025",
-          "name": "Tucson 2.0L (xăng, đặc biệt)",
+          "name": "2.0L (xăng, đặc biệt)",
           "year": 2025,
           "price_listed_vnd": 859000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "hyundai-tucson-tucson-1-6l-tgdi-xang-2025",
-          "name": "Tucson 1.6L TGDI (xăng)",
+          "name": "1.6L TGDI (xăng)",
           "year": 2025,
           "price_listed_vnd": 979000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "hyundai-tucson-tucson-2-0l-dau-ac-biet-2025",
-          "name": "Tucson 2.0L (dầu, đặc biệt)",
+          "name": "2.0L (dầu, đặc biệt)",
           "year": 2025,
           "price_listed_vnd": 989000000,
           "price_updated_at": "2026-11-10",

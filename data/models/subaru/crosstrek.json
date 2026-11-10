@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "subaru-crosstrek-crosstrek-2-0i-s-eyesight-2025",
-          "name": "Crosstrek 2.0i-S EyeSight",
+          "name": "2.0i-S EyeSight",
           "year": 2025,
           "price_listed_vnd": 999000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "subaru-crosstrek-crosstrek-e-boxer-hybrid-2025",
-          "name": "Crosstrek e-BOXER Hybrid",
+          "name": "e-BOXER Hybrid",
           "year": 2025,
           "price_listed_vnd": 1169000000,
           "price_updated_at": "2026-11-10",

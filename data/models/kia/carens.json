@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-carens-carens-1-5g-mt-deluxe-2025",
-          "name": "Carens 1.5G MT Deluxe",
+          "name": "1.5G MT Deluxe",
           "year": 2025,
           "price_listed_vnd": 589000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "kia-carens-carens-1-5g-ivt-2025",
-          "name": "Carens 1.5G IVT",
+          "name": "1.5G IVT",
           "year": 2025,
           "price_listed_vnd": 629000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "kia-carens-carens-1-5-luxury-2025",
-          "name": "Carens 1.5 Luxury",
+          "name": "1.5 Luxury",
           "year": 2025,
           "price_listed_vnd": 659000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "kia-carens-carens-1-4t-premium-2025",
-          "name": "Carens 1.4T Premium",
+          "name": "1.4T Premium",
           "year": 2025,
           "price_listed_vnd": 725000000,
           "price_updated_at": "2026-11-10",
@@ -476,7 +476,7 @@
         },
         {
           "id": "kia-carens-carens-1-4t-signature-2025",
-          "name": "Carens 1.4T Signature",
+          "name": "1.4T Signature",
           "year": 2025,
           "price_listed_vnd": 769000000,
           "price_updated_at": "2026-11-10",
@@ -588,7 +588,7 @@
         },
         {
           "id": "kia-carens-carens-1-4t-signature-2025-2",
-          "name": "Carens 1.4T Signature",
+          "name": "1.4T Signature",
           "year": 2025,
           "price_listed_vnd": 764000000,
           "price_updated_at": "2026-11-10",

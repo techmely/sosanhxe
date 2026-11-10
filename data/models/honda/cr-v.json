@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "honda-cr-v-crv-g-2025",
-          "name": "CRV G",
+          "name": "G",
           "year": 2025,
           "price_listed_vnd": 1029000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "honda-cr-v-crv-l-fwd-2025",
-          "name": "CRV L FWD",
+          "name": "L FWD",
           "year": 2025,
           "price_listed_vnd": 1099000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "honda-cr-v-crv-l-awd-2025",
-          "name": "CRV L AWD",
+          "name": "L AWD",
           "year": 2025,
           "price_listed_vnd": 1250000000,
           "price_updated_at": "2026-11-10",
@@ -376,7 +376,7 @@
         },
         {
           "id": "honda-cr-v-crv-e-hev-rs-2025",
-          "name": "CRV e:HEV RS",
+          "name": "e:HEV RS",
           "year": 2025,
           "price_listed_vnd": 1259000000,
           "price_updated_at": "2026-11-10",

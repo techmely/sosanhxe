@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mitsubishi-xpander-xpander-mt-2025",
-          "name": "Xpander MT",
+          "name": "MT",
           "year": 2025,
           "price_listed_vnd": 560000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "mitsubishi-xpander-xpander-at-2025",
-          "name": "Xpander AT",
+          "name": "AT",
           "year": 2025,
           "price_listed_vnd": 598000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "mitsubishi-xpander-xpander-at-premium-2025",
-          "name": "Xpander AT Premium",
+          "name": "AT Premium",
           "year": 2025,
           "price_listed_vnd": 658000000,
           "price_updated_at": "2026-11-10",
@@ -376,7 +376,7 @@
         },
         {
           "id": "mitsubishi-xpander-xpander-cross-2025",
-          "name": "Xpander Cross",
+          "name": "Cross",
           "year": 2025,
           "price_listed_vnd": 698000000,
           "price_updated_at": "2026-11-10",
@@ -494,7 +494,7 @@
         },
         {
           "id": "mitsubishi-xpander-xpander-cross-cam-en-2025",
-          "name": "Xpander Cross (Cam-Đen)",
+          "name": "Cross (Cam-Đen)",
           "year": 2025,
           "price_listed_vnd": 703000000,
           "price_updated_at": "2026-11-10",

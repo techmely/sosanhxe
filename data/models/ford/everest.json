@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "ford-everest-everest-ambiente-2025",
-          "name": "Everest Ambiente",
+          "name": "Ambiente",
           "year": 2025,
           "price_listed_vnd": 1099000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "ford-everest-everest-sport-2025",
-          "name": "Everest Sport",
+          "name": "Sport",
           "year": 2025,
           "price_listed_vnd": 1166000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "ford-everest-everest-titanium-2025",
-          "name": "Everest Titanium",
+          "name": "Titanium",
           "year": 2025,
           "price_listed_vnd": 1245000000,
           "price_updated_at": "2026-11-10",
@@ -370,7 +370,7 @@
         },
         {
           "id": "ford-everest-everest-titanium-2025-2",
-          "name": "Everest Titanium+",
+          "name": "Titanium+",
           "year": 2025,
           "price_listed_vnd": 1452000000,
           "price_updated_at": "2026-11-10",
@@ -482,7 +482,7 @@
         },
         {
           "id": "ford-everest-everest-wildtrak-2025",
-          "name": "Everest Wildtrak",
+          "name": "Wildtrak",
           "year": 2025,
           "price_listed_vnd": 1499000000,
           "price_updated_at": "2026-11-10",

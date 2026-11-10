@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "volkswagen-teramont-x-teramont-x-luxury-2025",
-          "name": "Teramont X Luxury",
+          "name": "Luxury",
           "year": 2025,
           "price_listed_vnd": 1998000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "volkswagen-teramont-x-teramont-x-platinum-2025",
-          "name": "Teramont X Platinum",
+          "name": "Platinum",
           "year": 2025,
           "price_listed_vnd": 2168000000,
           "price_updated_at": "2026-11-10",

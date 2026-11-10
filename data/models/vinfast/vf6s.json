@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "vinfast-vf6s-vf6s-thue-pin-2024",
-          "name": "VF6s (thuê Pin)",
+          "name": "(thuê Pin)",
           "year": 2024,
           "price_listed_vnd": 579000000,
           "price_updated_at": "2026-11-10",
@@ -128,7 +128,7 @@
         },
         {
           "id": "vinfast-vf6s-vf6s-mua-pin-2024",
-          "name": "VF6s (mua Pin)",
+          "name": "(mua Pin)",
           "year": 2024,
           "price_listed_vnd": 664000000,
           "price_updated_at": "2026-11-10",

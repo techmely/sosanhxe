@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-prado-prado-ngoc-trai-2025",
-          "name": "Prado (ngọc trai)",
+          "name": "(ngọc trai)",
           "year": 2025,
           "price_listed_vnd": 3491000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "toyota-prado-prado-mau-khac-2025",
-          "name": "Prado (màu khác)",
+          "name": "(màu khác)",
           "year": 2025,
           "price_listed_vnd": 3480000000,
           "price_updated_at": "2026-11-10",

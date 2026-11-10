@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "volvo-xc90-xc90-awd-ultimate-2025",
-          "name": "XC90 AWD Ultimate",
+          "name": "AWD Ultimate",
           "year": 2025,
           "price_listed_vnd": 4050000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "volvo-xc90-xc90-recharge-ultimate-2025",
-          "name": "XC90 Recharge Ultimate",
+          "name": "Recharge Ultimate",
           "year": 2025,
           "price_listed_vnd": 4650000000,
           "price_updated_at": "2026-11-10",

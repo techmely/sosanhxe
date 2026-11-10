@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mazda-cx-5-cx5-2-0-deluxe-2025",
-          "name": "CX5 2.0 Deluxe",
+          "name": "2.0 Deluxe",
           "year": 2025,
           "price_listed_vnd": 694000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-0-luxury-2025",
-          "name": "CX5 2.0 Luxury",
+          "name": "2.0 Luxury",
           "year": 2025,
           "price_listed_vnd": 729000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-0-premium-2025",
-          "name": "CX5 2.0 Premium",
+          "name": "2.0 Premium",
           "year": 2025,
           "price_listed_vnd": 769000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-0-premium-sport-2025",
-          "name": "CX5 2.0 Premium Sport",
+          "name": "2.0 Premium Sport",
           "year": 2025,
           "price_listed_vnd": 794000000,
           "price_updated_at": "2026-11-10",
@@ -470,7 +470,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-0-premium-exclusive-2025",
-          "name": "CX5 2.0 Premium Exclusive",
+          "name": "2.0 Premium Exclusive",
           "year": 2025,
           "price_listed_vnd": 814000000,
           "price_updated_at": "2026-11-10",
@@ -582,7 +582,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-5signature-sport-2025",
-          "name": "CX5 2.5Signature Sport",
+          "name": "2.5Signature Sport",
           "year": 2025,
           "price_listed_vnd": 959000000,
           "price_updated_at": "2026-11-10",
@@ -694,7 +694,7 @@
         },
         {
           "id": "mazda-cx-5-cx5-2-5signature-exclusive-2025",
-          "name": "CX5 2.5Signature Exclusive",
+          "name": "2.5Signature Exclusive",
           "year": 2025,
           "price_listed_vnd": 979000000,
           "price_updated_at": "2026-11-10",

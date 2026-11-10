@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "hyundai-santafe-santafe-exclusive-2025",
-          "name": "Santafe Exclusive",
+          "name": "Exclusive",
           "year": 2025,
           "price_listed_vnd": 1069000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-prestige-2025",
-          "name": "Santafe Prestige",
+          "name": "Prestige",
           "year": 2025,
           "price_listed_vnd": 1265000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-6-cho-2025",
-          "name": "Santafe Caligraphy 6 chỗ",
+          "name": "Caligraphy 6 chỗ",
           "year": 2025,
           "price_listed_vnd": 1315000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-7-cho-2025",
-          "name": "Santafe Caligraphy 7 chỗ",
+          "name": "Caligraphy 7 chỗ",
           "year": 2025,
           "price_listed_vnd": 1315000000,
           "price_updated_at": "2026-11-10",
@@ -470,7 +470,7 @@
         },
         {
           "id": "hyundai-santafe-santafe-caligraphy-2-5turbo-2025",
-          "name": "Santafe Caligraphy 2.5Turbo",
+          "name": "Caligraphy 2.5Turbo",
           "year": 2025,
           "price_listed_vnd": 1365000000,
           "price_updated_at": "2026-11-10",

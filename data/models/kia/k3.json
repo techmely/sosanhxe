@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-k3-k3-1-6-deluxe-mt-2024",
-          "name": "K3 1.6 Deluxe (MT)",
+          "name": "1.6 Deluxe (MT)",
           "year": 2024,
           "price_listed_vnd": 549000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "kia-k3-k3-1-6-luxury-at-2024",
-          "name": "K3 1.6 Luxury (AT)",
+          "name": "1.6 Luxury (AT)",
           "year": 2024,
           "price_listed_vnd": 585000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "kia-k3-k3-1-6-premium-at-2024",
-          "name": "K3 1.6 Premium (AT)",
+          "name": "1.6 Premium (AT)",
           "year": 2024,
           "price_listed_vnd": 619000000,
           "price_updated_at": "2026-11-10",
@@ -376,7 +376,7 @@
         },
         {
           "id": "kia-k3-k3-2-0-premium-at-2024",
-          "name": "K3 2.0 Premium (AT)",
+          "name": "2.0 Premium (AT)",
           "year": 2024,
           "price_listed_vnd": 649000000,
           "price_updated_at": "2026-11-10",
@@ -494,7 +494,7 @@
         },
         {
           "id": "kia-k3-k3-1-6-turbo-gt-2024",
-          "name": "K3 1.6 Turbo GT",
+          "name": "1.6 Turbo GT",
           "year": 2024,
           "price_listed_vnd": 739000000,
           "price_updated_at": "2026-11-10",

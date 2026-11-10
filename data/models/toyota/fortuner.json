@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "toyota-fortuner-fortuner-legender-2-8at-4x4-diesel-ckd-2025",
-          "name": "Fortuner Legender 2.8AT 4x4 (diesel, CKD)",
+          "name": "Legender 2.8AT 4x4 (diesel, CKD)",
           "year": 2025,
           "price_listed_vnd": 1350000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "toyota-fortuner-fortuner-legender-2-4at-diesel-ckd-2025",
-          "name": "Fortuner Legender 2.4AT (diesel, CKD)",
+          "name": "Legender 2.4AT (diesel, CKD)",
           "year": 2025,
           "price_listed_vnd": 1185000000,
           "price_updated_at": "2026-11-10",
@@ -246,7 +246,7 @@
         },
         {
           "id": "toyota-fortuner-fortuner-2-4at-4x2-diesel-ckd-2025",
-          "name": "Fortuner 2.4AT 4x2 (diesel, CKD)",
+          "name": "2.4AT 4x2 (diesel, CKD)",
           "year": 2025,
           "price_listed_vnd": 1055000000,
           "price_updated_at": "2026-11-10",
@@ -358,7 +358,7 @@
         },
         {
           "id": "toyota-fortuner-fortuner-2-7at-4x4-gas-cbu-2025",
-          "name": "Fortuner 2.7AT 4x4 (Gas, CBU)",
+          "name": "2.7AT 4x4 (Gas, CBU)",
           "year": 2025,
           "price_listed_vnd": 1250000000,
           "price_updated_at": "2026-11-10",
@@ -470,7 +470,7 @@
         },
         {
           "id": "toyota-fortuner-fortuner-2-7at-4x2-gas-cbu-2025",
-          "name": "Fortuner 2.7AT 4x2 (Gas, CBU)",
+          "name": "2.7AT 4x2 (Gas, CBU)",
           "year": 2025,
           "price_listed_vnd": 1165000000,
           "price_updated_at": "2026-11-10",

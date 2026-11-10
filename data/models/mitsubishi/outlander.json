@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "mitsubishi-outlander-outlander-2-0-cvt-2024",
-          "name": "Outlander 2.0 CVT",
+          "name": "2.0 CVT",
           "year": 2024,
           "price_listed_vnd": 825000000,
           "price_updated_at": "2026-11-10",
@@ -134,7 +134,7 @@
         },
         {
           "id": "mitsubishi-outlander-outlander-2-0-cvt-pre-2024",
-          "name": "Outlander 2.0 CVT Pre",
+          "name": "2.0 CVT Pre",
           "year": 2024,
           "price_listed_vnd": 950000000,
           "price_updated_at": "2026-11-10",

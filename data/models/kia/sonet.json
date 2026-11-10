@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-sonet-sonet-deluxe-1-5-2025",
-          "name": "Sonet Deluxe 1.5",
+          "name": "Deluxe 1.5",
           "year": 2025,
           "price_listed_vnd": 534000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "kia-sonet-sonet-luxury-1-5-2025",
-          "name": "Sonet Luxury 1.5",
+          "name": "Luxury 1.5",
           "year": 2025,
           "price_listed_vnd": 574000000,
           "price_updated_at": "2026-11-10",
@@ -258,7 +258,7 @@
         },
         {
           "id": "kia-sonet-sonet-premium-1-5at-2025",
-          "name": "Sonet Premium 1.5AT",
+          "name": "Premium 1.5AT",
           "year": 2025,
           "price_listed_vnd": 624000000,
           "price_updated_at": "2026-11-10",

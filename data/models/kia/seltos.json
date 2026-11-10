@@ -22,7 +22,7 @@
       "variants": [
         {
           "id": "kia-seltos-seltos-1-5l-at-2025",
-          "name": "Seltos 1.5L AT",
+          "name": "1.5L AT",
           "year": 2025,
           "price_listed_vnd": 599000000,
           "price_updated_at": "2026-11-10",
@@ -140,7 +140,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5l-deluxe-2025",
-          "name": "Seltos 1.5L Deluxe",
+          "name": "1.5L Deluxe",
           "year": 2025,
           "price_listed_vnd": 639000000,
           "price_updated_at": "2026-11-10",
@@ -252,7 +252,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5l-luxury-2025",
-          "name": "Seltos 1.5L Luxury",
+          "name": "1.5L Luxury",
           "year": 2025,
           "price_listed_vnd": 679000000,
           "price_updated_at": "2026-11-10",
@@ -364,7 +364,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5l-premium-2025",
-          "name": "Seltos 1.5L Premium",
+          "name": "1.5L Premium",
           "year": 2025,
           "price_listed_vnd": 739000000,
           "price_updated_at": "2026-11-10",
@@ -476,7 +476,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5t-luxury-2025",
-          "name": "Seltos 1.5T Luxury",
+          "name": "1.5T Luxury",
           "year": 2025,
           "price_listed_vnd": 749000000,
           "price_updated_at": "2026-11-10",
@@ -594,7 +594,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5l-turbo-luxury-2025",
-          "name": "Seltos 1.5L Turbo Luxury",
+          "name": "1.5L Turbo Luxury",
           "year": 2025,
           "price_listed_vnd": 749000000,
           "price_updated_at": "2026-11-10",
@@ -706,7 +706,7 @@
         },
         {
           "id": "kia-seltos-seltos-1-5t-gt-line-2025",
-          "name": "Seltos 1.5T GT-Line",
+          "name": "1.5T GT-Line",
           "year": 2025,
           "price_listed_vnd": 799000000,
           "price_updated_at": "2026-11-10",
