@@ -1,0 +1,251 @@
+{
+  "id": "vinfast-vf-7s",
+  "brand_id": "vinfast",
+  "name": "Vinfast VF 7S",
+  "body_type": "suv",
+  "segment": "C",
+  "segment_label": "SUV hạng C",
+  "segment_inferred": true,
+  "origin": null,
+  "origin_country": null,
+  "powertrain_types": [
+    "bev"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2026,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "vinfast-vf-7s-vf-7s-thue-pin-kem-sac-2026",
+          "name": "VF 7S (thuê Pin, kèm sạc)",
+          "year": 2026,
+          "price_listed_vnd": 861000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/vinfast/vf-7s",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": 2840,
+              "ground_clearance_mm": 190,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Một mô tơ điện",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 174.0,
+              "power_hp_original": 174.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": 250.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": 59.6,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": "FWD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 6,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 12.9,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/vinfast/vf-7s",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/vinfast/vf-7s",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        },
+        {
+          "id": "vinfast-vf-7s-vf-7s-thue-pin-khong-kem-sac-2026",
+          "name": "VF 7S (thuê Pin, không kèm sạc)",
+          "year": 2026,
+          "price_listed_vnd": 850000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/vinfast/vf-7s",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": 2840,
+              "ground_clearance_mm": 190,
+              "curb_weight_kg": null,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Một mô tơ điện",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 174.0,
+              "power_hp_original": 174.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": 250.0,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": 59.6,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": null,
+              "ac_kw": null,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": "FWD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": 6,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 12.9,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/vinfast/vf-7s",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/vinfast/vf-7s",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": []
+    }
+  ]
+}

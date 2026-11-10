@@ -12,3 +12,14 @@ rules:
   - { id: hatchback-hang-a, body_type: hatchback, min_length_mm: 3000, max_length_mm: 3699, segment: A, segment_label: Hatchback hạng A }
   - { id: hatchback-hang-b, body_type: hatchback, min_length_mm: 3700, max_length_mm: 4199, segment: B, segment_label: Hatchback hạng B }
   - { id: hatchback-hang-c, body_type: hatchback, min_length_mm: 4200, max_length_mm: 4699, segment: C, segment_label: Hatchback hạng C }
+  - { id: cuv-hang-a, body_type: cuv, min_length_mm: 3000, max_length_mm: 3999, segment: A, segment_label: CUV hạng A }
+  - { id: cuv-hang-b, body_type: cuv, min_length_mm: 4000, max_length_mm: 4399, segment: B, segment_label: CUV hạng B }
+  - { id: cuv-hang-c, body_type: cuv, min_length_mm: 4400, max_length_mm: 4649, segment: C, segment_label: CUV hạng C }
+  - { id: cuv-hang-d, body_type: cuv, min_length_mm: 4650, max_length_mm: 5099, segment: D, segment_label: CUV hạng D }
+  - { id: mpv-hang-b, body_type: mpv, min_length_mm: 3500, max_length_mm: 4699, segment: B, segment_label: MPV hạng B }
+  - { id: mpv-hang-c, body_type: mpv, min_length_mm: 4700, max_length_mm: 4999, segment: C, segment_label: MPV hạng C }
+  - { id: mpv-hang-d, body_type: mpv, min_length_mm: 5000, max_length_mm: 5600, segment: D, segment_label: MPV hạng D }
+  - { id: pickup-hang-d, body_type: pickup, min_length_mm: 4800, max_length_mm: 5800, segment: D, segment_label: Bán tải hạng D }
+  - { id: suv-hang-e, body_type: suv, min_length_mm: 5100, max_length_mm: 5800, segment: E, segment_label: SUV hạng E }
+  - { id: sedan-hang-e, body_type: sedan, min_length_mm: 5100, max_length_mm: 5800, segment: E, segment_label: Sedan hạng E }
+  - { id: hatchback-hang-d, body_type: hatchback, min_length_mm: 4700, max_length_mm: 5099, segment: D, segment_label: Hatchback hạng D }
