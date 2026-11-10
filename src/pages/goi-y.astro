@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Quiz from '../components/Quiz';
+import { getCatalogRows } from '../lib/catalog';
 ---
 
-<BaseLayout title="Gợi ý xe | XeScope">
-  <h1 class="text-2xl font-bold">Quiz gợi ý xe</h1>
-  <p class="mt-2 text-slate-600">Tính năng P1 sẽ chấm điểm và trả top 5 xe theo nhu cầu người dùng.</p>
+<BaseLayout title="Gợi ý xe phù hợp với ngân sách và nhu cầu | XeScope" description="Trả lời 6 câu hỏi để nhận top 5 xe phù hợp ngân sách, số người, thói quen đi lại và ưu tiên của bạn.">
+  <div class="page-heading"><h1>Gợi ý xe cho bạn</h1><p>6 câu hỏi nhanh, kết quả kèm lý do.</p></div>
+  <div class="mt-6"><Quiz client:load rows={getCatalogRows()} base={import.meta.env.BASE_URL} /></div>
 </BaseLayout>

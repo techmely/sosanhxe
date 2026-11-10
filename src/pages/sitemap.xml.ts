@@ -10,6 +10,7 @@ const paths = [
   'tinh-gia-lan-banh',
   'phuong-phap',
   'nguon-anh',
+  'chi-phi-so-huu',
   'xe-dien',
   'an-toan',
   'ban-chay',

@@ -34,6 +34,7 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
   const [km, setKm] = useState(String(DEFAULT_ASSUMPTIONS.km_per_month));
   const [recent, setRecent] = useState<string[][]>([]);
   const [copied, setCopied] = useState(false);
+  const [ready, setReady] = useState(false); // URL is only rewritten after the initial ?v= has been read
   const tableRef = useRef<HTMLDivElement>(null);
   const radarRef = useRef<HTMLCanvasElement>(null);
 
@@ -41,15 +42,17 @@ export default function CompareApp({ rows, today, base }: { rows: CatalogRow[]; 
     setIds(parseShareParam(new URLSearchParams(location.search).get('v'), new Set(rows.map((r) => r.id))));
     setProv(getProvince());
     setRecent(loadRecent());
+    setReady(true);
     return onProvinceChange(setProv);
   }, [rows]);
 
   // keep the URL shareable and remember the comparison
   useEffect(() => {
+    if (!ready) return;
     const url = `${location.pathname}${buildShareQuery(ids)}`;
     history.replaceState(null, '', url);
     saveRecent(ids);
-  }, [ids]);
+  }, [ids, ready]);
 
   const picked = ids.map((id) => byId.get(id)).filter((r): r is CatalogRow => !!r);
   const kmNum = Number(km) || DEFAULT_ASSUMPTIONS.km_per_month;

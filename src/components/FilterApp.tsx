@@ -17,12 +17,14 @@ export default function FilterApp({ base, brands, segments }: Props) {
   const [rows, setRows] = useState<IndexRow[] | null>(null);
   const [error, setError] = useState(false);
   const [f, setF] = useState<Filters>(EMPTY_FILTERS);
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     setF(filtersFromQuery(location.search));
+    setReady(true);
     fetch(`${base}search-index.json`).then((r) => r.json()).then(setRows).catch(() => setError(true));
   }, [base]);
-  useEffect(() => { history.replaceState(null, '', `${location.pathname}${filtersToQuery(f)}`); }, [f]);
+  useEffect(() => { if (ready) history.replaceState(null, '', `${location.pathname}${filtersToQuery(f)}`); }, [f, ready]);
 
   const result = useMemo(() => (rows ? applyFilters(rows, f).sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity)) : []), [rows, f]);
   const toggle = (k: ListKey, id: string) => setF({ ...f, [k]: f[k].includes(id) ? f[k].filter((x) => x !== id) : [...f[k], id] });

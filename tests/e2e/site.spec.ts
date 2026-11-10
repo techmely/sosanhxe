@@ -20,7 +20,7 @@ test('compare: pick 4 variants, best value highlighted, share URL restores state
   // reload keeps the same 4 columns
   await page.reload();
   await expect(page.getByTestId('compare-table').locator('thead th')).toHaveCount(5);
-  expect(page.url()).toContain('v=');
+  await expect(page).toHaveURL(/v=creta-dac-biet-2025,vios-g-2025,corolla-cross-1-8v-2025,corolla-cross-1-8hev-2025/);
 });
 
 test('compare: only-differences toggle hides identical rows', async ({ page }) => {
@@ -76,4 +76,19 @@ test('price table and RSS exist, segment ranking sorts', async ({ page, request 
   await page.goto('phan-khuc/suv-hang-c/');
   await page.getByRole('button', { name: /Giá niêm yết/ }).click();
   await expect(page.getByRole('button', { name: /Giá niêm yết/ })).toHaveAttribute('aria-sort', 'descending');
+});
+
+test('quiz returns ranked suggestions within budget', async ({ page }) => {
+  await page.goto('goi-y/');
+  await page.getByText('Dưới 600 triệu').click();
+  await page.getByRole('button', { name: 'Gợi ý xe cho tôi' }).click();
+  await expect(page.getByText(/% phù hợp/).first()).toBeVisible();
+  await expect(page.getByText('Corolla Cross')).toHaveCount(0); // 860tr+ is over budget
+});
+
+test('ownership page shows assumption warning and graceful missing-data states', async ({ page }) => {
+  await page.goto('chi-phi-so-huu/');
+  await expect(page.getByText(/giả định mẫu/).first()).toBeVisible();
+  await expect(page.getByText('Chi phí sở hữu (5 năm)')).toBeVisible();
+  await expect(page.getByText(/Chưa đủ dữ liệu tiêu hao/)).toBeVisible();
 });
