@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "verified": false,
+    "message": "Giá nhiên liệu, bảo dưỡng, bảo hiểm và khấu hao là giả định mẫu để minh họa. Hãy chỉnh theo thực tế của bạn.",
+    "updated_at": "2026-11-10"
+  },
+  "petrol_vnd_per_l": 24000,
+  "electricity_vnd_per_kwh": 3500,
+  "km_per_month": 1500,
+  "maintenance_vnd_per_year": { "ice": 6000000, "hev": 6000000, "phev": 6000000, "bev": 3000000 },
+  "body_insurance_rate": 0.015,
+  "depreciation_per_year_default": 0.1,
+  "depreciation_per_year_by_brand": {},
+  "loan": { "down_payment_pct": 0.2, "annual_rate": 0.09, "years": 5 }
+}

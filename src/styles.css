@@ -254,3 +254,43 @@ a {
     flex-direction: column;
   }
 }
+
+/* ---- interactive components ---- */
+.field {
+  display: block; width: 100%; margin-top: 0.25rem; padding: 0.55rem 0.75rem; border: 1px solid var(--line);
+  border-radius: 0.75rem; background: var(--surface); color: var(--ink); font: inherit; font-weight: 400;
+}
+.field:focus-visible, .btn:focus-visible, .chip:focus-within, .pick:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--blue); outline-offset: 2px;
+}
+.btn {
+  padding: 0.55rem 0.9rem; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--surface);
+  font-weight: 700; font-size: 0.875rem; cursor: pointer;
+}
+.btn:hover:not(:disabled) { border-color: var(--blue); color: var(--blue-dark); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.chip {
+  display: inline-flex; align-items: center; padding: 0.3rem 0.7rem; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+}
+.chip-on { background: var(--blue); border-color: var(--blue); color: #fff; }
+.pick {
+  display: flex; width: 100%; flex-direction: column; align-items: flex-start; gap: 0.1rem; padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line); border-radius: 0.75rem; background: var(--surface); text-align: left; cursor: pointer;
+}
+.pick:hover { border-color: var(--blue); }
+.warn {
+  margin-bottom: 1rem; padding: 0.75rem 1rem; border: 1px solid #f59e0b; border-radius: 0.75rem; background: #fffbeb; color: #78350f; font-size: 0.875rem;
+}
+.best-cell { background: #ecfdf5; font-weight: 700; color: #065f46; }
+.province-select select {
+  max-width: 11rem; padding: 0.35rem 0.5rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--surface); color: var(--ink); font: inherit; font-size: 0.8rem;
+}
+.filter-group { border: 0; padding: 0; margin: 0; }
+.filter-group legend { margin-bottom: 0.4rem; font-size: 0.875rem; font-weight: 700; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 100; padding: 0.5rem 1rem; background: var(--blue); color: #fff; }
+.skip-link:focus { left: 0; }
+.data-note { font-size: 0.75rem; color: var(--muted); }
+.report-link { font-size: 0.75rem; color: var(--blue-dark); text-decoration: underline; }
+.home-search { --pagefind-ui-scale: 0.95; --pagefind-ui-primary: var(--blue); --pagefind-ui-text: var(--ink); --pagefind-ui-background: #fff; --pagefind-ui-border: var(--line); }
+@media (max-width: 640px) { .nav-links { display: none; } .site-nav { gap: 0.5rem; } }

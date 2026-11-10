@@ -1,6 +1,8 @@
 ---
 import '../styles.css';
 import AppLogo from '../components/AppLogo.astro';
+import ProvinceSelect from '../components/ProvinceSelect';
+import { LAST_UPDATED } from '../lib/data';
 
 const {
   title = 'XeScope | So sánh xe ô tô tại Việt Nam',
@@ -59,23 +61,30 @@ const defaultStructuredData = [
     {defaultStructuredData.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
   </head>
   <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
     <header class="site-header">
       <nav class="site-nav">
         <a class="brand-mark" href={`${import.meta.env.BASE_URL}`}><AppLogo /></a>
         <div class="nav-links">
-          <a href={`${import.meta.env.BASE_URL}bang-gia`}>Bảng giá</a>
-          <a href={`${import.meta.env.BASE_URL}so-sanh`}>So sánh</a>
-          <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh`}>Lăn bánh</a>
+          <a href={`${import.meta.env.BASE_URL}tim-xe/`}>Tìm xe</a>
+          <a href={`${import.meta.env.BASE_URL}so-sanh/`}>So sánh</a>
+          <a href={`${import.meta.env.BASE_URL}bang-gia/`}>Bảng giá</a>
+          <a href={`${import.meta.env.BASE_URL}tinh-gia-lan-banh/`}>Lăn bánh</a>
+          <a href={`${import.meta.env.BASE_URL}goi-y/`}>Gợi ý</a>
         </div>
+        <ProvinceSelect client:load />
       </nav>
     </header>
-    <main class="site-main">
+    <main class="site-main" id="main" data-pagefind-body>
       <slot />
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">
         <div><AppLogo compact /><p class="mt-2">Dữ liệu minh bạch, dễ so sánh xe tại Việt Nam.</p></div>
-        <a href={`${import.meta.env.BASE_URL}phuong-phap`}>Phương pháp & nguồn</a>
+        <div class="space-y-1 text-right">
+          <p class="data-note">{LAST_UPDATED ? `Dữ liệu giá cập nhật lần cuối: ${LAST_UPDATED}` : 'Chưa có dữ liệu giá đã xác minh'}</p>
+          <p><a href={`${import.meta.env.BASE_URL}phuong-phap/`}>Phương pháp & nguồn</a> · <a href={`${import.meta.env.BASE_URL}nguon-anh/`}>Nguồn ảnh</a> · <a href={`${import.meta.env.BASE_URL}bang-gia/lich-su/`}>Lịch sử giá</a></p>
+        </div>
       </div>
     </footer>
   </body>

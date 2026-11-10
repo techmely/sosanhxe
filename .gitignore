@@ -8,3 +8,5 @@ __pycache__/
 coverage/
 public/search-index.json
 crawl-report*.md
+test-results/
+playwright-report/

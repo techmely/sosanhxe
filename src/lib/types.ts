@@ -7,7 +7,14 @@ export interface FeeRule {
   effective_date: string;
 }
 
+export interface Province {
+  id: string;
+  name: string;
+  type: 'city' | 'province';
+}
+
 export interface FeeData {
+  provinces: Province[];
   metadata: {
     verified: boolean;
     message: string;

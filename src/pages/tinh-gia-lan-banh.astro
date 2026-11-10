@@ -1,66 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { calculateRollingPrice, getFeeWarningMessage, listSupportedProvinces } from '../lib/fees';
-import { formatVnd } from '../lib/format';
+import RollingPriceCalculator from '../components/RollingPriceCalculator';
+import LoanCalculator from '../components/LoanCalculator';
+import { getCatalogRows } from '../lib/catalog';
 
-const provinces = listSupportedProvinces();
-const province = Astro.url.searchParams.get('province') ?? 'ha-noi';
-const listedPrice = Number(Astro.url.searchParams.get('price') ?? 700_000_000);
-const seats = Number(Astro.url.searchParams.get('seats') ?? 5);
-const powertrain = (Astro.url.searchParams.get('powertrain') ?? 'ice') as 'ice' | 'hev' | 'phev' | 'bev';
-
-const breakdown = calculateRollingPrice({
-  listedPriceVnd: listedPrice,
-  province,
-  seats,
-  powertrain,
-  calculationDate: new Date().toISOString().slice(0, 10),
-});
-
-const warning = getFeeWarningMessage();
+const rows = getCatalogRows();
+const today = new Date().toISOString().slice(0, 10);
 ---
 
-<BaseLayout title="Tính giá lăn bánh | XeScope">
-  <h1 class="text-2xl font-bold">Công cụ tính giá lăn bánh</h1>
-  {warning && <p class="mt-3 rounded-md border border-amber-400 bg-amber-50 p-3 text-amber-900">⚠ {warning}</p>}
-
-  <form class="mt-4 grid gap-3 rounded-lg border bg-white p-4" method="get">
-    <label class="grid gap-1">
-      <span>Tỉnh/thành</span>
-      <select name="province" class="rounded border p-2">
-        {provinces.map((item) => <option value={item} selected={province === item}>{item}</option>)}
-      </select>
-    </label>
-    <label class="grid gap-1">
-      <span>Giá niêm yết (VND)</span>
-      <input class="rounded border p-2" type="number" name="price" value={listedPrice} />
-    </label>
-    <label class="grid gap-1">
-      <span>Số chỗ</span>
-      <input class="rounded border p-2" type="number" name="seats" value={seats} />
-    </label>
-    <label class="grid gap-1">
-      <span>Hệ truyền động</span>
-      <select name="powertrain" class="rounded border p-2">
-        <option value="ice" selected={powertrain === 'ice'}>Xăng/dầu</option>
-        <option value="hev" selected={powertrain === 'hev'}>Hybrid</option>
-        <option value="phev" selected={powertrain === 'phev'}>PHEV</option>
-        <option value="bev" selected={powertrain === 'bev'}>Điện</option>
-      </select>
-    </label>
-    <button class="rounded bg-slate-900 p-2 text-white" type="submit">Tính toán</button>
-  </form>
-
-  <section class="mt-4 rounded-lg border bg-white p-4">
-    <h2 class="text-lg font-semibold">Chi tiết</h2>
-    <ul class="mt-3 space-y-1 text-sm">
-      <li>Giá niêm yết: {formatVnd(breakdown.listedPriceVnd)}</li>
-      <li>Lệ phí trước bạ: {formatVnd(breakdown.registrationTaxVnd)}</li>
-      <li>Phí biển số: {formatVnd(breakdown.plateFeeVnd)}</li>
-      <li>Phí đăng kiểm: {formatVnd(breakdown.inspectionFeeVnd)}</li>
-      <li>Phí đường bộ 12 tháng: {formatVnd(breakdown.roadMaintenanceVnd)}</li>
-      <li>Bảo hiểm TNDS: {formatVnd(breakdown.compulsoryInsuranceVnd)}</li>
-    </ul>
-    <p class="mt-3 text-lg font-bold">Tổng: {formatVnd(breakdown.totalVnd)}</p>
-  </section>
+<BaseLayout title="Tính giá lăn bánh ô tô theo tỉnh/thành | XeScope" description="Tính giá lăn bánh ước tính: lệ phí trước bạ, biển số, đăng kiểm, bảo trì đường bộ, bảo hiểm TNDS và trả góp.">
+  <div class="page-heading">
+    <h1>Tính giá lăn bánh</h1>
+    <p>Chọn xe và tỉnh/thành; mọi bảng giá trên site dùng tỉnh bạn đã chọn.</p>
+  </div>
+  <div class="mt-6"><RollingPriceCalculator client:load rows={rows} today={today} /></div>
+  <h2 class="mt-10 text-2xl font-extrabold">Máy tính trả góp</h2>
+  <div class="mt-4"><LoanCalculator client:load rows={rows} today={today} /></div>
 </BaseLayout>
