@@ -54,3 +54,26 @@ test('legacy routes redirect to canonical pages', async ({ page }) => {
   await page.goto('xe/toyota-vios/');
   await page.waitForURL('**/sosanhxe/toyota-vios/');
 });
+
+test('model page: variants, specs accordion, empty-state gallery and report link', async ({ page }) => {
+  await page.goto('toyota-corolla-cross/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Toyota Corolla Cross' })).toBeVisible();
+  await expect(page.getByText('Chưa có ảnh cho dòng xe này')).toBeVisible();
+  await expect(page.getByRole('cell', { name: /860\.000\.000/ })).toBeVisible();
+  await expect(page.getByText('Chưa có lịch sử giá').first()).toBeVisible();
+  const report = page.getByRole('link', { name: 'Báo sai dữ liệu' }).first();
+  await expect(report).toHaveAttribute('href', /template=bao-sai-du-lieu\.yml.*model=toyota-corolla-cross/);
+  // canonical + og image are per model
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /og\/toyota-corolla-cross\.png$/);
+});
+
+test('price table and RSS exist, segment ranking sorts', async ({ page, request }) => {
+  await page.goto('bang-gia/');
+  await expect(page.getByText('Chưa có dữ liệu so sánh').first()).toBeVisible();
+  const rss = await request.get('rss/gia-xe.xml');
+  expect(rss.ok()).toBeTruthy();
+  expect(await rss.text()).toContain('<rss');
+  await page.goto('phan-khuc/suv-hang-c/');
+  await page.getByRole('button', { name: /Giá niêm yết/ }).click();
+  await expect(page.getByRole('button', { name: /Giá niêm yết/ })).toHaveAttribute('aria-sort', 'descending');
+});

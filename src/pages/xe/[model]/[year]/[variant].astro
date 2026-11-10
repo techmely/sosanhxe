@@ -1,71 +1,90 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
-import { MODEL_LIST, getBrand } from '../../../../lib/data';
+import { MODEL_LIST, getBrand, getPriceHistory } from '../../../../lib/data';
 import { formatVnd } from '../../../../lib/format';
+import { fieldValue, SPEC_GROUPS } from '../../../../lib/specs';
+import { reportUrl } from '../../../../lib/report';
+import { toSeries } from '../../../../lib/history';
+import RollingInline from '../../../../components/RollingInline';
 
 export function getStaticPaths() {
   return MODEL_LIST.flatMap((model) =>
     model.model_years.flatMap((yearData) =>
       yearData.variants.map((variant) => ({
-        params: {
-          model: model.id,
-          year: String(yearData.year),
-          variant: variant.id,
-        },
+        params: { model: model.id, year: String(yearData.year), variant: variant.id },
       })),
     ),
   );
 }
 
+const base = import.meta.env.BASE_URL;
 const model = MODEL_LIST.find((item) => item.id === Astro.params.model);
 const yearData = model?.model_years.find((year) => String(year.year) === Astro.params.year);
 const variant = yearData?.variants.find((item) => item.id === Astro.params.variant);
 const brand = model ? getBrand(model.brand_id) : undefined;
+if (!model || !yearData || !variant) throw new Error('Variant not found');
 
-if (!model || !yearData || !variant) {
-  throw new Error('Variant not found');
-}
+const today = new Date().toISOString().slice(0, 10);
+const series = toSeries(getPriceHistory([variant.id]), variant.price_listed_vnd, variant.price_updated_at);
+const url = new URL(`${base}xe/${model.id}/${yearData.year}/${variant.id}/`, Astro.site);
 ---
 
 <BaseLayout
-  title={`${variant.name} ${model.name}: giá và thông tin | XeScope`}
-  description={`Giá niêm yết, thời điểm cập nhật và nguồn tham khảo của phiên bản ${variant.name} ${model.name}.`}
+  title={`Giá xe ${model.name} ${variant.name} ${yearData.year} – thông số, lăn bánh | XeScope`}
+  description={`Giá niêm yết, giá lăn bánh ước tính, thông số và nguồn tham khảo của ${model.name} ${variant.name} ${yearData.year}.`}
   ogType="article"
+  ogImage={`${base}og/${model.id}.png`}
   structuredData={[{
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': ['Car', 'Product'],
     name: `${model.name} ${variant.name}`,
     brand: { '@type': 'Brand', name: brand?.name },
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'VND',
-      price: variant.price_listed_vnd,
-      availability: 'https://schema.org/InStock',
-      url: new URL(`${import.meta.env.BASE_URL}xe/${model.id}/${yearData.year}/${variant.id}`, Astro.site),
-    },
+    modelDate: String(yearData.year),
+    url,
+    ...(variant.price_listed_vnd !== null ? {
+      offers: { '@type': 'Offer', priceCurrency: 'VND', price: variant.price_listed_vnd, availability: 'https://schema.org/InStock', url, priceValidUntil: undefined },
+    } : {}),
   }]}
 >
   <div class="page-heading">
-    <a class="eyebrow-link" href={`${import.meta.env.BASE_URL}xe/${model.id}`}>← {model.name}</a>
+    <a class="eyebrow-link" href={`${base}${model.id}/`}>← {model.name}</a>
     <h1>{model.name} {variant.name}</h1>
+    <p>Năm {yearData.year}</p>
   </div>
-  <p class="text-slate-600">Năm {yearData.year}</p>
 
   <div class="mt-6 grid gap-4 md:grid-cols-2">
-    <section class="rounded-lg border bg-white p-4">
-      <h2 class="font-semibold">Giá</h2>
-      <p class="mt-2">Giá niêm yết: {formatVnd(variant.price_listed_vnd)}</p>
-      <p class="text-sm text-slate-500">Cập nhật: {variant.price_updated_at ?? 'Chưa có dữ liệu'}</p>
+    <section class="panel">
+      <h2 class="font-bold">Giá</h2>
+      <p class="mt-2 text-2xl font-extrabold">{formatVnd(variant.price_listed_vnd)}</p>
+      <p class="data-note">{variant.price_listed_vnd === null ? 'Hãng chưa công bố hoặc chưa crawl được.' : `Giá niêm yết tham khảo, cập nhật ${variant.price_updated_at ?? 'chưa rõ'}.`}</p>
+      {variant.price_listed_vnd !== null && <RollingInline client:load price={variant.price_listed_vnd} powertrain={model.powertrain_types} seats={variant.specs.dimensions?.seats ?? 5} today={today} />}
+      {series.length > 1 && <p class="data-note mt-2">{series.length} mốc giá trong lịch sử.</p>}
     </section>
-    <section class="rounded-lg border bg-white p-4">
-      <h2 class="font-semibold">Nguồn</h2>
-      <ul class="mt-2 list-disc pl-5 text-sm">
-        {variant.sources.map((source) => (
-          <li>
-            {source.field_group}: <a class="underline" href={source.url}>{source.url}</a> ({source.crawled_at})
-          </li>
-        ))}
-      </ul>
+    <section class="panel">
+      <h2 class="font-bold">Nguồn</h2>
+      {variant.sources.length ? (
+        <ul class="mt-2 list-disc pl-5 text-sm">
+          {variant.sources.map((source) => (
+            <li>{source.field_group}: <a class="underline" href={source.url} rel="noopener noreferrer">{source.url}</a> ({source.crawled_at}, {source.method})</li>
+          ))}
+        </ul>
+      ) : <p class="data-note mt-2">Chưa có nguồn.</p>}
     </section>
   </div>
+
+  <section class="panel mt-4">
+    <h2 class="font-bold">Thông số</h2>
+    {SPEC_GROUPS.map((g) => {
+      const rows = g.fields.map((fd) => ({ fd, v: fieldValue(fd, variant.specs) })).filter((r) => r.v !== null);
+      return (
+        <details class="mt-2" open={rows.length > 0 && g.id === 'dimensions'}>
+          <summary class="cursor-pointer font-semibold">{g.title}</summary>
+          {rows.length ? (
+            <dl class="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-sm">{rows.map((r) => <><dt class="text-slate-600">{r.fd.label}</dt><dd>{r.v}</dd></>)}</dl>
+          ) : <p class="data-note mt-1">Chưa có dữ liệu.</p>}
+        </details>
+      );
+    })}
+  </section>
+  <p class="data-note mt-4">Thông tin tham khảo, giá thực tế liên hệ đại lý. <a class="report-link" href={reportUrl(model.id, 'price_listed_vnd', `Phiên bản ${variant.id}`)} rel="noopener noreferrer">Báo sai dữ liệu</a></p>
 </BaseLayout>

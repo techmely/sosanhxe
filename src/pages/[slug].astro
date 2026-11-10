@@ -1,8 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandLogo from '../components/BrandLogo.astro';
-import { BRAND_LIST, MODEL_LIST, getBrand } from '../lib/data';
+import ModelDetail from '../components/ModelDetail';
+import Gallery from '../components/Gallery';
+import { BRAND_LIST, MODEL_LIST, getBrand, getModelsByBrand, getModelsBySegment, getPriceHistory, segmentIdOf } from '../lib/data';
 import { formatVnd } from '../lib/format';
+import { reportUrl } from '../lib/report';
 
 export function getStaticPaths() {
   return [
@@ -11,6 +14,7 @@ export function getStaticPaths() {
   ];
 }
 
+const base = import.meta.env.BASE_URL;
 const slug = Astro.params.slug;
 const brandData = BRAND_LIST.find((item) => item.id === slug);
 const model = MODEL_LIST.find((item) => item.id === slug);
@@ -20,33 +24,48 @@ if (!brandData && !model) {
 }
 
 const brand = model ? getBrand(model.brand_id) : undefined;
+const today = new Date().toISOString().slice(0, 10);
+const brandModels = brandData ? getModelsByBrand(brandData.id) : [];
+const variantIds = model ? model.model_years.flatMap((y) => y.variants.map((v) => v.id)) : [];
+const history = model ? getPriceHistory(variantIds) : [];
+const rivals = model ? getModelsBySegment(segmentIdOf(model)).filter((m) => m.id !== model.id).slice(0, 4) : [];
+const prices = model ? model.model_years.flatMap((y) => y.variants.map((v) => v.price_listed_vnd).filter((p): p is number => p !== null)) : [];
+const firstVariant = model?.model_years.at(-1)?.variants.find((v) => v.price_listed_vnd !== null);
+const yearLabel = model?.model_years.at(-1)?.year ?? '';
+const offerLd = model && prices.length ? {
+  '@type': 'AggregateOffer', priceCurrency: 'VND', lowPrice: Math.min(...prices), highPrice: Math.max(...prices), offerCount: prices.length,
+} : undefined;
+const crumbs = (items: Array<[string, string]>) => ({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(`${base}${path}`, Astro.site).href })),
+});
 ---
 
 {brandData ? (
   <BaseLayout
-    title={`${brandData.name}: giá xe và các mẫu xe | XeScope`}
+    title={`Giá xe ${brandData.name} – các mẫu xe và phiên bản | XeScope`}
     description={`Tra cứu giá xe ${brandData.name}, phiên bản đang bán, phân khúc và thông tin tham khảo tại Việt Nam.`}
     structuredData={[{
       '@context': 'https://schema.org',
       '@type': 'Brand',
       name: brandData.name,
-      url: new URL(`${import.meta.env.BASE_URL}${brandData.id}`, Astro.site),
+      url: new URL(`${base}${brandData.id}/`, Astro.site),
       sameAs: brandData.official_site,
-    }]}
+    }, crumbs([['Trang chủ', ''], [brandData.name, `${brandData.id}/`]])]}
   >
     <div class="page-heading">
-      <a class="eyebrow-link" href={import.meta.env.BASE_URL}>← Tất cả hãng xe</a>
+      <a class="eyebrow-link" href={base}>← Tất cả hãng xe</a>
       <BrandLogo brand={brandData} size="lg" />
       <h1>{brandData.name}</h1>
       <p>{brandData.distributor_vn} · {brandData.country}</p>
     </div>
     <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-600">
-      <span class="status-pill">{MODEL_LIST.filter((item) => item.brand_id === brandData.id).length} mẫu xe tham khảo</span>
+      <span class="status-pill">{brandModels.length} mẫu xe tham khảo</span>
       <a class="font-semibold text-blue-700 underline-offset-4 hover:underline" href={brandData.official_site} rel="noopener noreferrer">Website chính thức ↗</a>
     </div>
     <div class="mt-7 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-      {MODEL_LIST.filter((item) => item.brand_id === brandData.id).map((brandModel) => (
-        <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${import.meta.env.BASE_URL}${brandModel.id}`}>
+      {brandModels.map((brandModel) => (
+        <a class="rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-900/5" href={`${base}${brandModel.id}/`}>
           <p class="text-lg font-extrabold">{brandModel.name}</p>
           <p class="mt-1 text-sm text-slate-500">{brandModel.segment_label}</p>
           <span class="mt-5 inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">Xem chi tiết →</span>
@@ -56,49 +75,50 @@ const brand = model ? getBrand(model.brand_id) : undefined;
   </BaseLayout>
 ) : (
   <BaseLayout
-    title={`${model!.name}: giá, phiên bản và thông số | XeScope`}
-    description={`Tra cứu giá ${model!.name}, các phiên bản, năm sản xuất và thông số tham khảo tại Việt Nam.`}
+    title={`Giá xe ${model!.name} ${yearLabel} – thông số, lăn bánh | XeScope`}
+    description={`Giá ${model!.name}${firstVariant ? ` từ ${formatVnd(Math.min(...prices))}` : ''}, các phiên bản, thông số và giá lăn bánh tham khảo tại Việt Nam.`}
     ogType="article"
+    ogImage={`${base}og/${model!.id}.png`}
     structuredData={[{
       '@context': 'https://schema.org',
-      '@type': 'Vehicle',
+      '@type': ['Car', 'Product'],
       name: model!.name,
       brand: { '@type': 'Brand', name: brand?.name },
       vehicleConfiguration: model!.segment_label,
       fuelType: model!.powertrain_types.join(', '),
-      url: new URL(`${import.meta.env.BASE_URL}${model!.id}`, Astro.site),
-    }]}
+      bodyType: model!.body_type,
+      url: new URL(`${base}${model!.id}/`, Astro.site),
+      ...(offerLd ? { offers: offerLd } : {}),
+    }, crumbs([['Trang chủ', ''], [brand?.name ?? '', `${brand?.id}/`], [model!.name, `${model!.id}/`]])]}
   >
     <div class="page-heading">
-      <a class="eyebrow-link" href={`${import.meta.env.BASE_URL}${brand ? brand.id : ''}`}>← {brand?.name ?? 'Hãng xe'}</a>
+      <a class="eyebrow-link" href={`${base}${brand ? brand.id : ''}/`}>← {brand?.name ?? 'Hãng xe'}</a>
       <h1>{model!.name}</h1>
-      <p>{model!.segment_label} · {model!.origin_country}</p>
+      <p>{model!.segment_label}{model!.origin_country ? ` · ${model!.origin_country}` : ''}{model!.origin ? ` · ${model!.origin}` : ''}{model!.needs_review ? ' · dữ liệu đang chờ xác minh' : ''}</p>
     </div>
 
-    <section class="panel mt-6">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">Bảng giá tham khảo</p>
-          <h2>Phiên bản theo năm</h2>
-        </div>
-        <span class="status-pill">Cập nhật theo nguồn</span>
-      </div>
-      {model!.model_years.map((yearData) => (
-        <div class="mt-5">
-          <h3 class="text-lg font-semibold">Năm {yearData.year}</h3>
-          <div class="mt-3 grid gap-3 md:grid-cols-2">
-            {yearData.variants.map((variant) => (
-              <a class="variant-card" href={`${import.meta.env.BASE_URL}xe/${model!.id}/${yearData.year}/${variant.id}`}>
-                <div>
-                  <p class="font-semibold">{variant.name}</p>
-                  <p class="mt-1 text-sm text-slate-500">{variant.specs.transmission.type ?? 'Thông số đang cập nhật'}</p>
+    <div class="mt-6 space-y-8">
+      <Gallery client:visible modelName={model!.name} years={model!.model_years.map((y) => ({ year: y.year, images: y.images }))} base={base} />
+      <ModelDetail client:load modelId={model!.id} powertrain={model!.powertrain_types} years={model!.model_years} history={history} today={today} base={base} />
+
+      {rivals.length > 0 && (
+        <section class="panel">
+          <h2 class="text-xl font-extrabold">Đối thủ cùng phân khúc</h2>
+          <div class="mt-3 grid gap-2 sm:grid-cols-2">
+            {rivals.map((r) => {
+              const a = model!.model_years.at(-1)?.variants[0]?.id;
+              const b = r.model_years.at(-1)?.variants[0]?.id;
+              return (
+                <div class="flex items-center justify-between rounded-xl border border-slate-200 p-3">
+                  <a class="font-semibold" href={`${base}${r.id}/`}>{r.name}</a>
+                  {a && b && <a class="btn" href={`${base}so-sanh/?v=${a},${b}`}>So sánh nhanh</a>}
                 </div>
-                <strong>{formatVnd(variant.price_listed_vnd)}</strong>
-              </a>
-            ))}
+              );
+            })}
           </div>
-        </div>
-      ))}
-    </section>
+        </section>
+      )}
+      <p class="data-note">Thông tin tham khảo, giá thực tế liên hệ đại lý. <a class="report-link" href={reportUrl(model!.id)} rel="noopener noreferrer">Báo sai dữ liệu</a></p>
+    </div>
   </BaseLayout>
 )}

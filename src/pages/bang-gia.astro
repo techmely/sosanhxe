@@ -1,21 +1,36 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { MODEL_LIST } from '../lib/data';
-import { formatVnd } from '../lib/format';
+import { getAllVariants, getPriceHistory, LAST_UPDATED } from '../lib/data';
+import { formatVnd, formatVndCompact } from '../lib/format';
+import { monthOverMonth } from '../lib/history';
+
+const base = import.meta.env.BASE_URL;
+const rows = getAllVariants()
+  .map((f) => ({ f, mom: monthOverMonth(f.variant.price_listed_vnd, f.variant.price_updated_at, getPriceHistory([f.variant.id])) }))
+  .sort((a, b) => a.f.brand.name.localeCompare(b.f.brand.name) || a.f.model.name.localeCompare(b.f.model.name, 'vi'));
+const priced = rows.filter((r) => r.f.variant.price_listed_vnd !== null).length;
 ---
 
-<BaseLayout title="Bảng giá xe | XeScope">
-  <h1 class="text-2xl font-bold">Bảng giá tháng hiện tại</h1>
-  <div class="mt-4 space-y-3">
-    {MODEL_LIST.map((model) => (
-      <article class="rounded-lg border bg-white p-4">
-        <h2 class="font-semibold">{model.name}</h2>
-        <ul class="mt-2 text-sm">
-          {model.model_years[0]?.variants.map((variant) => (
-            <li>{variant.name}: {formatVnd(variant.price_listed_vnd)}</li>
-          ))}
-        </ul>
-      </article>
-    ))}
+<BaseLayout title="Bảng giá xe ô tô tại Việt Nam | XeScope" description="Bảng giá niêm yết tham khảo các dòng xe tại Việt Nam, kèm biến động so với tháng trước.">
+  <div class="page-heading">
+    <h1>Bảng giá xe</h1>
+    <p>{priced}/{rows.length} phiên bản có giá · {LAST_UPDATED ? `cập nhật gần nhất ${LAST_UPDATED}` : 'chưa có dữ liệu giá đã xác minh'}</p>
   </div>
+  <p class="mt-3 flex gap-4 text-sm"><a class="underline" href={`${base}bang-gia/lich-su/`}>Biểu đồ lịch sử giá</a><a class="underline" href={`${base}rss/gia-xe.xml`}>RSS biến động giá</a></p>
+  <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+    <table class="w-full min-w-[640px] text-sm">
+      <thead class="bg-slate-50 text-left text-xs uppercase text-slate-500"><tr><th class="p-3">Xe</th><th class="p-3">Giá niêm yết</th><th class="p-3">So với tháng trước</th><th class="p-3">Cập nhật</th></tr></thead>
+      <tbody>
+        {rows.map(({ f, mom }) => (
+          <tr class="border-t border-slate-100">
+            <td class="p-3"><a class="font-semibold text-blue-700" href={`${base}${f.model.id}/`}>{f.model.name}</a><div class="data-note">{f.variant.name} · {f.year}</div></td>
+            <td class="p-3 font-semibold">{f.variant.price_listed_vnd === null ? <span class="font-normal text-slate-400">Chưa có dữ liệu</span> : formatVnd(f.variant.price_listed_vnd)}</td>
+            <td class="p-3">{mom ? <span class={mom.delta > 0 ? 'text-red-600' : mom.delta < 0 ? 'text-emerald-600' : ''}>{mom.delta > 0 ? '▲ +' : mom.delta < 0 ? '▼ −' : '= '}{formatVndCompact(Math.abs(mom.delta))} ({(mom.pct * 100).toFixed(1).replace('.', ',')}%)</span> : <span class="text-slate-400">Chưa có dữ liệu so sánh</span>}</td>
+            <td class="p-3 data-note">{f.variant.price_updated_at ?? '—'}{f.variant.price_source_url ? <> · <a class="underline" href={f.variant.price_source_url} rel="noopener noreferrer">nguồn</a></> : null}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="data-note mt-3">Giá niêm yết tham khảo, giá thực tế liên hệ đại lý.</p>
 </BaseLayout>
