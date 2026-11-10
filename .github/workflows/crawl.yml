@@ -12,17 +12,49 @@ on:
         required: false
         default: current
   schedule:
-    - cron: '0 19 * * 0'
+    - cron: '0 19 * * 0' # 02:00 Monday Vietnam time
+
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r crawler/requirements.txt
-      - run: python -m crawler.run --brand "${{ github.event.inputs.brand || 'all' }}" --mode "${{ github.event.inputs.mode || 'current' }}"
-      - run: npm ci
-      - run: npm run validate:data
+          cache: pip
+          cache-dependency-path: crawler/requirements.txt
+      - run: pip install -r crawler/requirements.txt && playwright install --with-deps chromium
+      - name: Run crawler
+        id: crawl
+        run: python -m crawler.run --brand "${{ github.event.inputs.brand || 'all' }}" --mode "${{ github.event.inputs.mode || 'current' }}"
+      - name: Validate data
+        run: python -m scripts.validate
+      - run: python -m scripts.image_budget
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crawl-report
+          path: crawl-report.md
+      - name: Commit directly (small diff)
+        if: steps.crawl.outputs.needs_pr != 'true'
+        run: |
+          git config user.name "xescope-bot"
+          git config user.email "xescope-bot@users.noreply.github.com"
+          git add data public/img
+          git diff --cached --quiet || (git commit -m "chore(data): weekly crawl" && git push)
+      - name: Open PR for review (large diff)
+        if: steps.crawl.outputs.needs_pr == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/crawl-review
+          title: "data: crawl cần duyệt (thay đổi lớn)"
+          body-path: crawl-report.md
+          add-paths: |
+            data
+            public/img
+          commit-message: "chore(data): crawl needing review"

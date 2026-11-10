@@ -1,17 +1,28 @@
+"""Report image size by brand and fail if public/img exceeds the budget (default 400 MB)."""
 from __future__ import annotations
 
+import os
+import sys
 from pathlib import Path
 
-MAX_IMAGE_BUDGET_BYTES = 400 * 1024 * 1024
+BUDGET_MB = float(os.environ.get("IMAGE_BUDGET_MB", "400"))
+ROOT = Path(__file__).resolve().parents[1] / "public" / "img"
 
 
-def calculate_size(path: Path) -> int:
-    return sum(file.stat().st_size for file in path.rglob("*") if file.is_file())
+def size_mb(path: Path) -> float:
+    return sum(f.stat().st_size for f in path.rglob("*") if f.is_file()) / 1024 / 1024 if path.exists() else 0.0
+
+
+def main() -> int:
+    total = size_mb(ROOT)
+    for brand_dir in sorted(p for p in ROOT.glob("*") if p.is_dir()):
+        print(f"  {brand_dir.name:<14} {size_mb(brand_dir):8.2f} MB")
+    print(f"Image size: {total:.2f} MB (budget {BUDGET_MB:.0f} MB)")
+    if total > BUDGET_MB:
+        print("Image budget exceeded: switch to IMAGE_MODE=hotlink or prune images", file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    image_root = Path(__file__).resolve().parents[1] / "public" / "img"
-    total_size = calculate_size(image_root)
-    print(f"Image budget used: {total_size} bytes")
-    if total_size > MAX_IMAGE_BUDGET_BYTES:
-        raise SystemExit(1)
+    sys.exit(main())

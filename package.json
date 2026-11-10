@@ -8,8 +8,12 @@
     "build": "astro build && npx pagefind --site dist",
     "preview": "astro preview",
     "test": "vitest run",
-    "validate:data": "python -m scripts.validate",
-    "crawl": "python -m crawler.run --brand all --mode current"
+    "validate:data": "python3 -m scripts.validate",
+    "crawl": "python3 -m crawler.run --brand all --mode current",
+    "prebuild": "python3 -m scripts.build_search_index",
+    "test:py": "python3 -m pytest -q",
+    "test:e2e": "playwright test",
+    "check:images": "python3 -m scripts.image_budget"
   },
   "dependencies": {
     "@astrojs/preact": "^4.0.0",

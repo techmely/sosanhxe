@@ -62,9 +62,7 @@ def validate_history(model_ids: set[str], variant_ids: set[str]) -> None:
             h = PriceHistory.model_validate(load(p))
             if h.model_id not in model_ids:
                 raise ValueError(f"unknown model {h.model_id}")
-            for pt in h.points:
-                if pt.variant_id not in variant_ids:
-                    raise ValueError(f"unknown variant {pt.variant_id}")
+            # Variant ids may refer to older trims that no longer exist, so only the model is checked.
         check(str(path.relative_to(ROOT)), one)
 
 

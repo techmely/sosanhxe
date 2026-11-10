@@ -1,0 +1,11 @@
+# Selector mặc định cho adapter HTML. CHƯA kiểm chứng với website thật: khi crawl thật,
+# sửa selector theo từng hãng ở mục `brands:` (không cần sửa code). Xem README.
+default:
+  # URL mẫu xe: lấy slug ở nhóm `slug`.
+  model_link_pattern: '/(?:o-to|xe|san-pham|models?|cars?|showroom)/(?P<slug>[a-z0-9][a-z0-9-]+)/?(?:\.html)?(?:[?#].*)?$'
+  variant_item: '.variant, .version, [data-variant]'
+  variant_name: '.variant-name, .version-name, h3'
+  variant_price: '.variant-price, .version-price, .price'
+  spec_table: 'table'
+  gallery_image: '.gallery img, .slider img, picture img'
+brands: {}
