@@ -256,6 +256,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/skoda/skoda-kodiaq/2025/23fa0c0fdf17a7b0-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2020_SKODA_KODIAQ_AMBITION_1.4_TSI_interior_in_Brunei.jpg/1280px-2020_SKODA_KODIAQ_AMBITION_1.4_TSI_interior_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2020_SKODA_KODIAQ_AMBITION_1.4_TSI_interior_in_Brunei.jpg",
+          "credit": "AIMHO'S REBELLION 8490s / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2020
         }
       ]
     }

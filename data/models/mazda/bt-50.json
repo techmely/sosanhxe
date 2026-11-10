@@ -479,6 +479,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/mazda/mazda-bt-50/2026/86bc06482767f505-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP_%28Cockpit%29.jpg/1280px-2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP_%28Cockpit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP_(Cockpit).jpg",
+          "credit": "Chanokchon / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 675,
+          "type": "interior",
+          "color_name": null,
+          "year": 2021
         }
       ]
     }

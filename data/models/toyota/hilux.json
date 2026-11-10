@@ -143,6 +143,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/toyota/toyota-hilux/2026/baa0401e085ec4a4-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Toyota_Hilux_GUN226_2.8_Conquest_4x4_GR_Parts_interior.jpg/1280px-Toyota_Hilux_GUN226_2.8_Conquest_4x4_GR_Parts_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_GUN226_2.8_Conquest_4x4_GR_Parts_interior.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2026
         }
       ]
     }

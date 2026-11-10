@@ -816,6 +816,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2024
+        },
+        {
+          "url_local": "img/mazda/mazda-cx-5/2025/a35df2e118b012c1-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mazda_CX5_LHD_interior.jpg/1280px-Mazda_CX5_LHD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mazda_CX5_LHD_interior.jpg",
+          "credit": "Michał Derela / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 904,
+          "type": "interior",
+          "color_name": null,
+          "year": 2023
         }
       ]
     }

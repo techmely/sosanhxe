@@ -97,6 +97,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/toyota/toyota-corolla-cross/2025/6f220cd6071bfacc-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg/1280px-Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg",
+          "credit": "Suzuki-Ham / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2026
         }
       ]
     }

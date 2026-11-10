@@ -144,6 +144,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/bmw/bmw-x6/2024/24cfc4f66ae9b477-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2019_BMW_X6_M50d_Interior.jpg/1280px-2019_BMW_X6_M50d_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2019_BMW_X6_M50d_Interior.jpg",
+          "credit": "Vauxford / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2020
         }
       ]
     }

@@ -138,6 +138,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/volvo/volvo-v90-cross-country/2024/2669e215983f8334-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2023_Volvo_V90_Cross_Country_interior.jpg/1280px-2023_Volvo_V90_Cross_Country_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023_Volvo_V90_Cross_Country_interior.jpg",
+          "credit": "deathpallie325 / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 675,
+          "type": "interior",
+          "color_name": null,
+          "year": 2022
         }
       ]
     }

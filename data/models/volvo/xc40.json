@@ -138,6 +138,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/volvo/volvo-xc40/2025/f2cf1e665a2bdc68-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Volvo_XC40_Recharge_Ultimate_Single_Motor_%28ZAA-XE400RXCE%29_interior.jpg/1280px-Volvo_XC40_Recharge_Ultimate_Single_Motor_%28ZAA-XE400RXCE%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_Recharge_Ultimate_Single_Motor_(ZAA-XE400RXCE)_interior.jpg",
+          "credit": "Tokumeigakarinoaoshima / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2024
         }
       ]
     }

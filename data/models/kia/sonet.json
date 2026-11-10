@@ -386,6 +386,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/kia/kia-sonet/2025/53e6dfff7c04fbe0-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cabin_and_trunk_of_Kia_New_Sonet_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260913_184022.jpg/1280px-Cabin_and_trunk_of_Kia_New_Sonet_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260913_184022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Cabin_and_trunk_of_Kia_New_Sonet_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260913_184022.jpg",
+          "credit": "M Raisfath / CC BY 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2026
         }
       ]
     }

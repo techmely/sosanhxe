@@ -138,6 +138,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/byd/byd-m6/2025/cf986d111fa265c1-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2024_BYD_M6_Superior_%28Indonesia%29_interior.jpg/1280px-2024_BYD_M6_Superior_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2024_BYD_M6_Superior_(Indonesia)_interior.jpg",
+          "credit": "Andra Febrian / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2024
         }
       ]
     }

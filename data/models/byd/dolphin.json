@@ -138,6 +138,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/byd/byd-dolphin/2025/2cb9c41d9a747ea3-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2026_BYD_Dolphin_G_DM-i_Comfort_interior.png/1280px-2026_BYD_Dolphin_G_DM-i_Comfort_interior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2026_BYD_Dolphin_G_DM-i_Comfort_interior.png",
+          "credit": "AutoMotoVlog / CC BY 3.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2026
         }
       ]
     }

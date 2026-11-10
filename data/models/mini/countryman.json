@@ -244,6 +244,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/mini/mini-countryman/2024/74ec47ed41a308fb-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/BMW_MINI_COUNTRYMAN_S_ALL4_%283BA-22GA20%29_interior.jpg/1280px-BMW_MINI_COUNTRYMAN_S_ALL4_%283BA-22GA20%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_S_ALL4_(3BA-22GA20)_interior.jpg",
+          "credit": "Tokumeigakarinoaoshima / CC0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2025
         }
       ]
     }

@@ -622,6 +622,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/kia/kia-k3/2024/87be6e54bed3c44f-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Kia_K3_BD_FL_Black_Interior_%281%29.jpg/1280px-Kia_K3_BD_FL_Black_Interior_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kia_K3_BD_FL_Black_Interior_(1).jpg",
+          "credit": "Damian B Oh / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2022
         }
       ]
     }

@@ -144,6 +144,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/toyota/toyota-land-cruiser/2025/c5ad9d35211f265e-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Toyota_Land_Cruiser_FJ_TRJ240_2.7_VX_interior.jpg/1280px-Toyota_Land_Cruiser_FJ_TRJ240_2.7_VX_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_FJ_TRJ240_2.7_VX_interior.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2026
         }
       ]
     }

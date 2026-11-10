@@ -704,6 +704,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2025
+        },
+        {
+          "url_local": "img/hyundai/hyundai-i10/2025/215e036683168981-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2020_Hyundai_Grand_i10_%28BA%29_interior_%28Vietnam%3B_facelift%29.png/1280px-2020_Hyundai_Grand_i10_%28BA%29_interior_%28Vietnam%3B_facelift%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Grand_i10_(BA)_interior_(Vietnam;_facelift).png",
+          "credit": "Autovietnam / CC BY 3.0",
+          "width": 1200,
+          "height": 675,
+          "type": "interior",
+          "color_name": null,
+          "year": 2021
         }
       ]
     }

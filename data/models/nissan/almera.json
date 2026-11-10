@@ -368,6 +368,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2014
+        },
+        {
+          "url_local": "img/nissan/nissan-almera/2025/07d26ba70d4311a3-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2023_Nissan_Almera_1.0L_Turbo_VL_Ultimate_Package_%28Cockpit%29.jpg/1280px-2023_Nissan_Almera_1.0L_Turbo_VL_Ultimate_Package_%28Cockpit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Almera_1.0L_Turbo_VL_Ultimate_Package_(Cockpit).jpg",
+          "credit": "Chanokchon / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2023
         }
       ]
     }

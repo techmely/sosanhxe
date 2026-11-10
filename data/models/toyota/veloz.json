@@ -268,6 +268,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/toyota/toyota-veloz/2025/fd2633c6ab28c516-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Toyota_Veloz_W101LE_1.5_G_-_interior_view.jpg/1280px-Toyota_Veloz_W101LE_1.5_G_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Toyota_Veloz_W101LE_1.5_G_-_interior_view.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2025
         }
       ]
     }

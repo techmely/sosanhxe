@@ -244,6 +244,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/byd/byd-atto-3/2025/87acebf4d77e1fe6-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/BYD_Atto_3_Premium_interior.jpg/1280px-BYD_Atto_3_Premium_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_Premium_interior.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2025
         }
       ]
     }

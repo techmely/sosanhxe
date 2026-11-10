@@ -367,6 +367,17 @@
           "type": "exterior",
           "color_name": null,
           "year": 2026
+        },
+        {
+          "url_local": "img/mitsubishi/mitsubishi-triton/2026/be3baa845e8ef992-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mitsubishi_Triton_2.4_GLX_4x2_2024_%28interior%29.jpg/1280px-Mitsubishi_Triton_2.4_GLX_4x2_2024_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Triton_2.4_GLX_4x2_2024_(interior).jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 900,
+          "type": "interior",
+          "color_name": null,
+          "year": 2024
         }
       ]
     }

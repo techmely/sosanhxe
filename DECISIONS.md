@@ -39,3 +39,6 @@
 
 ## Photo refresh (Wikimedia Commons)
 `python -m scripts.fetch_model_images --upgrade` searches Commons (several queries, 30 hits each) and replaces a model's photo only when a free-licence exterior photo taken in 2022 or later, newer than the current one, exists. The shot date comes from Commons EXIF metadata, falling back to a year in the file name. Otherwise the old photo is kept. Unreferenced WebP files were deleted. Photos still match by model name, not by Vietnamese trim/generation.
+
+## Interior photos
+`python -m scripts.fetch_model_images --interior` appends one free-licence interior photo (type `interior`, shot 2020 or later, file name must say interior/dashboard/cabin and contain the model name) after the exterior photo, so cards and hero keep showing the exterior. Models with no suitable file stay without one (the gallery shows only what exists). Some matches are another market's trim (e.g. US Camry, Philippine Vios); check before relying on them.
