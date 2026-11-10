@@ -12,7 +12,7 @@ BRANDS = yaml.safe_load((ROOT / "config" / "brands.yaml").read_text(encoding="ut
 
 
 def test_every_enabled_brand_has_adapter():
-    for b in BRANDS:
+    for b in (x for x in BRANDS if x.get("enabled")):
         cls = get_adapter_class(b["adapter"])
         assert cls.brand_id == b["id"]
 

@@ -177,3 +177,59 @@
   logo: assets/brands/gac.svg
   adapter: gac
   enabled: true
+
+- id: lexus
+  name: Lexus
+  country: Nhật Bản
+  official_site: https://www.lexus.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: audi
+  name: Audi
+  country: Đức
+  official_site: https://www.audi.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: bmw
+  name: BMW
+  country: Đức
+  official_site: https://www.bmw.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: mercedes-benz
+  name: Mercedes-Benz
+  country: Đức
+  official_site: https://www.mercedes-benz.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: volvo
+  name: Volvo
+  country: Thụy Điển
+  official_site: https://www.volvocars.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: land-rover
+  name: Land Rover
+  country: Anh Quốc
+  official_site: https://www.landrover.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: porsche
+  name: Porsche
+  country: Đức
+  official_site: https://www.porsche.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false
+
+- id: mini
+  name: MINI
+  country: Anh Quốc
+  official_site: https://www.mini.com
+  adapter: none  # no adapter yet: models come from the giaxeoto.vn importer
+  enabled: false

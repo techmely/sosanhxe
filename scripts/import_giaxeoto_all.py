@@ -27,6 +27,12 @@ from scripts.import_giaxeoto import spec_for
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://giaxeoto.vn"
 TODAY = date.today().isoformat()
+# Trim-level pages that repeat a base model already imported (same price list): not separate models.
+SKIP_PAGES = {
+    "ford/ranger-xl", "ford/ranger-xls", "ford/ranger-raptor", "ford/ranger-wildtrak", "ford/everest-wildtrak",
+    "ford/territory-sport", "mitsubishi/xforce-ultimate", "mitsubishi/triton-glx", "mitsubishi/xpander-cross",
+    "hyundai/stargazer-x", "hyundai/i10-sedan",
+}
 BODY_WORDS = [
     ("bán tải", "pickup"), ("pickup", "pickup"), ("crossover", "cuv"), ("cuv", "cuv"), ("hatchback", "hatchback"),
     ("sedan", "sedan"), ("minivan", "mpv"), ("mpv", "mpv"), ("đa dụng", "mpv"), ("suv", "suv"), ("coupe", "coupe"),
@@ -58,7 +64,7 @@ def segment_by_price(body: str, min_price: int) -> dict | None:
     if body in {"pickup", "van", "coupe"}:
         letter = "D"
     else:
-        letter = next(l for l, cap in (("A", 450e6), ("B", 700e6), ("C", 1_000e6), ("D", 1_800e6), ("E", 1e18)) if min_price < cap)
+        letter = next(letter_ for letter_, cap in (("A", 450e6), ("B", 700e6), ("C", 1_000e6), ("D", 1_800e6), ("E", 1e18)) if min_price < cap)
     return {"id": f"{body}-hang-{letter.lower()}", "segment": letter, "segment_label": f"{BODY_LABEL[body]} hạng {letter}"}
 
 
@@ -177,6 +183,8 @@ def main(limit: int | None, dry: bool) -> int:
     skipped: list[str] = []
     replaced: set[str] = set()
     for url, brand, slug in todo:
+        if f"{brand}/{slug}" in SKIP_PAGES:
+            continue
         model_id = slug if slug.startswith(brand) else f"{brand}-{slug}"
         if model_id in file_ids:
             skipped.append(f"{model_id}: already has a hand-maintained file")

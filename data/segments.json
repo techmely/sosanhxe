@@ -1,9 +1,33 @@
 [
   {
+    "id": "coupe-hang-d",
+    "label": "Coupe hạng D",
+    "segment": "D",
+    "body_type": "coupe"
+  },
+  {
     "id": "cuv-hang-c",
     "label": "CUV hạng C",
     "segment": "C",
     "body_type": "cuv"
+  },
+  {
+    "id": "cuv-hang-d",
+    "label": "CUV hạng D",
+    "segment": "D",
+    "body_type": "cuv"
+  },
+  {
+    "id": "hatchback-hang-a",
+    "label": "Hatchback hạng A",
+    "segment": "A",
+    "body_type": "hatchback"
+  },
+  {
+    "id": "hatchback-hang-b",
+    "label": "Hatchback hạng B",
+    "segment": "B",
+    "body_type": "hatchback"
   },
   {
     "id": "hatchback-hang-c",
@@ -12,9 +36,33 @@
     "body_type": "hatchback"
   },
   {
+    "id": "mpv-hang-a",
+    "label": "MPV hạng A",
+    "segment": "A",
+    "body_type": "mpv"
+  },
+  {
     "id": "mpv-hang-b",
     "label": "MPV hạng B",
     "segment": "B",
+    "body_type": "mpv"
+  },
+  {
+    "id": "mpv-hang-c",
+    "label": "MPV hạng C",
+    "segment": "C",
+    "body_type": "mpv"
+  },
+  {
+    "id": "mpv-hang-d",
+    "label": "MPV hạng D",
+    "segment": "D",
+    "body_type": "mpv"
+  },
+  {
+    "id": "mpv-hang-e",
+    "label": "MPV hạng E",
+    "segment": "E",
     "body_type": "mpv"
   },
   {
@@ -24,9 +72,33 @@
     "body_type": "pickup"
   },
   {
+    "id": "sedan-hang-a",
+    "label": "Sedan hạng A",
+    "segment": "A",
+    "body_type": "sedan"
+  },
+  {
     "id": "sedan-hang-b",
     "label": "Sedan hạng B",
     "segment": "B",
+    "body_type": "sedan"
+  },
+  {
+    "id": "sedan-hang-c",
+    "label": "Sedan hạng C",
+    "segment": "C",
+    "body_type": "sedan"
+  },
+  {
+    "id": "sedan-hang-d",
+    "label": "Sedan hạng D",
+    "segment": "D",
+    "body_type": "sedan"
+  },
+  {
+    "id": "sedan-hang-e",
+    "label": "Sedan hạng E",
+    "segment": "E",
     "body_type": "sedan"
   },
   {
@@ -45,6 +117,18 @@
     "id": "suv-hang-c",
     "label": "SUV hạng C",
     "segment": "C",
+    "body_type": "suv"
+  },
+  {
+    "id": "suv-hang-d",
+    "label": "SUV hạng D",
+    "segment": "D",
+    "body_type": "suv"
+  },
+  {
+    "id": "suv-hang-e",
+    "label": "SUV hạng E",
+    "segment": "E",
     "body_type": "suv"
   }
 ]
