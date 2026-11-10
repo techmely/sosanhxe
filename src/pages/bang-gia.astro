@@ -11,7 +11,7 @@ const rows = getAllVariants()
 const priced = rows.filter((r) => r.f.variant.price_listed_vnd !== null).length;
 ---
 
-<BaseLayout title="Bảng giá xe ô tô tại Việt Nam | XeScope" description="Bảng giá niêm yết tham khảo các dòng xe tại Việt Nam, kèm biến động so với tháng trước.">
+<BaseLayout title="Bảng giá xe ô tô tại Việt Nam | SoSanhXe" description="Bảng giá niêm yết tham khảo các dòng xe tại Việt Nam, kèm biến động so với tháng trước.">
   <div class="page-heading">
     <h1>Bảng giá xe</h1>
     <p>{priced}/{rows.length} phiên bản có giá · {LAST_UPDATED ? `cập nhật gần nhất ${LAST_UPDATED}` : 'chưa có dữ liệu giá đã xác minh'}</p>

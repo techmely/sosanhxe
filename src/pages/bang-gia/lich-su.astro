@@ -12,7 +12,7 @@ const entries = MODEL_LIST.map((m) => {
 }).filter((e) => e.series.some((s) => s.points.length >= 2));
 ---
 
-<BaseLayout title="Lịch sử giá xe ô tô | XeScope" description="Biểu đồ lịch sử giá niêm yết của các dòng xe, tổng hợp từ nguồn chính hãng và Wayback Machine.">
+<BaseLayout title="Lịch sử giá xe ô tô | SoSanhXe" description="Biểu đồ lịch sử giá niêm yết của các dòng xe, tổng hợp từ nguồn chính hãng và Wayback Machine.">
   <div class="page-heading"><h1>Lịch sử giá</h1><p>Chỉ hiển thị xe có từ 2 mốc giá có nguồn trở lên.</p></div>
   <div class="mt-6 space-y-6">
     {entries.length === 0 && <p class="panel text-slate-600">Chưa có lịch sử giá. Dữ liệu được tạo bởi workflow “Crawl History” (Wayback Machine, 3 năm) và sẽ xuất hiện ở đây sau khi được duyệt.</p>}

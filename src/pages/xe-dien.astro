@@ -8,7 +8,7 @@ const evs = getAllVariants().filter((f) => f.model.powertrain_types.includes('be
 const cell = (v: number | string | boolean | null | undefined, unit = '') => v === null || v === undefined ? null : typeof v === 'boolean' ? (v ? 'Có' : 'Không') : `${v}${unit}`;
 ---
 
-<BaseLayout title="Xe điện tại Việt Nam: quãng đường, sạc, thuê pin | XeScope" description="Tổng hợp xe điện: dung lượng pin, quãng đường công bố, công suất sạc và chính sách thuê/mua pin.">
+<BaseLayout title="Xe điện tại Việt Nam: quãng đường, sạc, thuê pin | SoSanhXe" description="Tổng hợp xe điện: dung lượng pin, quãng đường công bố, công suất sạc và chính sách thuê/mua pin.">
   <div class="page-heading"><h1>Xe điện</h1><p>Quãng đường là số công bố theo chuẩn ghi bên cạnh; thực tế phụ thuộc điều kiện sử dụng.</p></div>
   <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
     <table class="w-full min-w-[820px] text-sm">

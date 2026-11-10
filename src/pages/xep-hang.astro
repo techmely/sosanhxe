@@ -7,7 +7,7 @@ const base = import.meta.env.BASE_URL;
 const rankings = buildRankings(getCatalogRows());
 ---
 
-<BaseLayout title="Bảng xếp hạng xe: rẻ nhất mỗi mã lực, gầm cao, nhiều ADAS | XeScope" description="Các bảng xếp hạng phái sinh từ dữ liệu giá và thông số: giá mỗi mã lực, gầm cao nhất dưới 800 triệu, nhiều ADAS nhất dưới 1 tỷ.">
+<BaseLayout title="Bảng xếp hạng xe: rẻ nhất mỗi mã lực, gầm cao, nhiều ADAS | SoSanhXe" description="Các bảng xếp hạng phái sinh từ dữ liệu giá và thông số: giá mỗi mã lực, gầm cao nhất dưới 800 triệu, nhiều ADAS nhất dưới 1 tỷ.">
   <div class="page-heading"><h1>Bảng xếp hạng</h1><p>Chỉ gồm xe có đủ dữ liệu cho tiêu chí; thiếu dữ liệu thì không được xếp hạng.</p></div>
   <div class="mt-6 space-y-6">
     {rankings.map((r) => (

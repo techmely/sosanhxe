@@ -46,7 +46,7 @@ def run_brand(brand: dict, mode: str, http: HttpClient, root: Path = ROOT) -> Br
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="XeScope crawler entrypoint")
+    parser = argparse.ArgumentParser(description="SoSanhXe crawler entrypoint")
     parser.add_argument("--brand", default="all")
     parser.add_argument("--mode", default="current", choices=["current", "history", "images"])
     parser.add_argument("--report", default=str(ROOT / "crawl-report.md"))

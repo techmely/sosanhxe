@@ -11,7 +11,7 @@ import httpx
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-USER_AGENT = "XeScopeBot/0.1 (+https://github.com/techmely/sosanhxe; data aggregation for public specs)"
+USER_AGENT = "SoSanhXeBot/0.1 (+https://github.com/techmely/sosanhxe; data aggregation for public specs)"
 
 
 def load_allowed_domains(path: Path | None = None) -> dict[str, bool]:

@@ -20,7 +20,7 @@ from crawler.core.images import process_image
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "XeScope/1.0 (https://github.com/techmely/sosanhxe; image attribution kept per file)"}
+UA = {"User-Agent": "SoSanhXe/1.0 (https://github.com/techmely/sosanhxe; image attribution kept per file)"}
 OK_LICENSE = re.compile(r"^(cc0|public domain|pd|cc[- ]by(?:[- ]sa)?[- ]?\d?(?:\.\d)?)", re.I)
 BAD_TITLE = re.compile(r"\b(?:concept|prototype|render|miniature|model car|toy|autonomous|interior|dashboard|engine|logo|badge|emblem|wheel|steering|seat|cockpit|tail ?light|headlight|diagram|brochure|poster|screenshot|key|sales|chassis|nội thất)\b", re.I)
 

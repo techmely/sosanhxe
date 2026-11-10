@@ -118,6 +118,6 @@ test('dark mode toggle persists and PWA manifest is served', async ({ page, requ
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme', theme!);
   const manifest = await request.get('manifest.webmanifest');
-  expect((await manifest.json()).short_name).toBe('XeScope');
+  expect((await manifest.json()).short_name).toBe('SoSanhXe');
   expect((await request.get('icons/icon-192.png')).ok()).toBeTruthy();
 });

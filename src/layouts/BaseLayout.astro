@@ -5,7 +5,7 @@ import ProvinceSelect from '../components/ProvinceSelect';
 import { LAST_UPDATED } from '../lib/data';
 
 const {
-  title = 'XeScope | So sánh xe ô tô tại Việt Nam',
+  title = 'SoSanhXe | So sánh xe ô tô tại Việt Nam',
   description = 'Tra cứu giá xe, phiên bản, thông số và chi phí lăn bánh tại Việt Nam với dữ liệu minh bạch.',
   ogType = 'website',
   ogImage = undefined,
@@ -18,7 +18,7 @@ const defaultStructuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'XeScope',
+    name: 'SoSanhXe',
     url: siteUrl,
     logo: new URL('favicon.svg', siteUrl).href,
     description: 'Nền tảng tra cứu và so sánh xe ô tô tại Việt Nam.',
@@ -26,7 +26,7 @@ const defaultStructuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'XeScope',
+    name: 'SoSanhXe',
     url: siteUrl,
     inLanguage: 'vi-VN',
   },
@@ -43,12 +43,12 @@ const defaultStructuredData = [
     <meta name="theme-color" content="#e5322d" />
     <meta property="og:type" content={ogType} />
     <meta property="og:locale" content="vi_VN" />
-    <meta property="og:site_name" content="XeScope" />
+    <meta property="og:site_name" content="SoSanhXe" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={socialImage} />
-    <meta property="og:image:alt" content="XeScope - Tra cứu và so sánh xe ô tô" />
+    <meta property="og:image:alt" content="SoSanhXe - Tra cứu và so sánh xe ô tô" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />

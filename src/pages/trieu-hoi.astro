@@ -5,7 +5,7 @@ import { RECALLS, getModel } from '../lib/data';
 const base = import.meta.env.BASE_URL;
 ---
 
-<BaseLayout title="Tra cứu triệu hồi xe ô tô | XeScope" description="Các đợt triệu hồi theo dòng xe, lấy từ thông cáo chính hãng/Cục Đăng kiểm kèm đường dẫn nguồn.">
+<BaseLayout title="Tra cứu triệu hồi xe ô tô | SoSanhXe" description="Các đợt triệu hồi theo dòng xe, lấy từ thông cáo chính hãng/Cục Đăng kiểm kèm đường dẫn nguồn.">
   <div class="page-heading"><h1>Triệu hồi xe</h1><p>Chỉ liệt kê đợt triệu hồi có nguồn chính thức.</p></div>
   <div class="mt-6 space-y-3">
     {RECALLS.length === 0 && <p class="panel text-slate-600">Chưa có dữ liệu triệu hồi. Thêm file JSON vào <code>data/recalls/</code> (bắt buộc có <code>source_url</code>).</p>}

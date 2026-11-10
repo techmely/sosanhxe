@@ -49,7 +49,7 @@ const crumbs = (items: Array<[string, string]>) => ({
 
 {brandData ? (
   <BaseLayout
-    title={`Giá xe ${brandData.name} – các mẫu xe và phiên bản | XeScope`}
+    title={`Giá xe ${brandData.name} – các mẫu xe và phiên bản | SoSanhXe`}
     description={`Tra cứu giá xe ${brandData.name}, phiên bản đang bán, phân khúc và thông tin tham khảo tại Việt Nam.`}
     structuredData={[{
       '@context': 'https://schema.org',
@@ -81,7 +81,7 @@ const crumbs = (items: Array<[string, string]>) => ({
   </BaseLayout>
 ) : (
   <BaseLayout
-    title={`Giá xe ${model!.name} ${yearLabel} – thông số, lăn bánh | XeScope`}
+    title={`Giá xe ${model!.name} ${yearLabel} – thông số, lăn bánh | SoSanhXe`}
     description={`Giá ${model!.name}${firstVariant ? ` từ ${formatVnd(Math.min(...prices))}` : ''}, các phiên bản, thông số và giá lăn bánh tham khảo tại Việt Nam.`}
     ogType="article"
     ogImage={`${base}og/${model!.id}.png`}

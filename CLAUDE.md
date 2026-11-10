@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-XeScope (`sosanhxe`): a Vietnamese-language, mobile-first static site for analysing and comparing cars in Vietnam. Astro 5 + Preact islands + Tailwind 4, deployed to GitHub Pages under `/sosanhxe/`. UI copy, route names (`so-sanh`, `bang-gia`, `tim-xe`, `goi-y`, ...) and docs are Vietnamese; code/comments are English. See README.md for the full command and workflow guide.
+SoSanhXe (`sosanhxe`): a Vietnamese-language, mobile-first static site for analysing and comparing cars in Vietnam. Astro 5 + Preact islands + Tailwind 4, deployed to GitHub Pages under `/sosanhxe/`. UI copy, route names (`so-sanh`, `bang-gia`, `tim-xe`, `goi-y`, ...) and docs are Vietnamese; code/comments are English. See README.md for the full command and workflow guide.
 
 **Hard rule: never invent data.** Unknown value = `null` → UI shows "Chưa có dữ liệu". Fee table and assumptions are samples with `verified: false` and the UI must keep warning about it (see `DECISIONS.md`).
 

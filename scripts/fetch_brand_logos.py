@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ICONS = ROOT / "node_modules" / "simple-icons"
 OUT = ROOT / "public" / "brands"
-UA = {"User-Agent": "XeScope/1.0 (https://github.com/techmely/sosanhxe)"}
+UA = {"User-Agent": "SoSanhXe/1.0 (https://github.com/techmely/sosanhxe)"}
 SIMPLE = {"toyota": "toyota", "hyundai": "hyundai", "kia": "kia", "mazda": "mazda", "honda": "honda", "ford": "ford",
           "mitsubishi": "mitsubishi", "nissan": "nissan", "suzuki": "suzuki", "peugeot": "peugeot", "volkswagen": "volkswagen",
           "mg": "mg", "subaru": "subaru", "skoda": "skoda", "audi": "audi", "bmw": "bmw", "volvo": "volvo", "porsche": "porsche", "mini": "mini"}

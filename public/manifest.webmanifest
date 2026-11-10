@@ -1,6 +1,6 @@
 {
-  "name": "XeScope – So sánh xe ô tô tại Việt Nam",
-  "short_name": "XeScope",
+  "name": "SoSanhXe – So sánh xe ô tô tại Việt Nam",
+  "short_name": "SoSanhXe",
   "description": "Tra cứu giá, thông số và so sánh xe ô tô tại Việt Nam.",
   "lang": "vi",
   "start_url": "/sosanhxe/",

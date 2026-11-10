@@ -26,6 +26,6 @@ export const GET: APIRoute = ({ site }) => {
     }
   }
   items.sort((a, b) => b.date.localeCompare(a.date));
-  const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>XeScope – biến động giá xe</title><link>${base.href}</link><description>Thay đổi giá niêm yết tham khảo của các dòng xe tại Việt Nam</description><language>vi-VN</language>${items.map((i) => `<item><title>${esc(i.title)}</title><link>${i.link}</link><guid isPermaLink="false">${esc(i.link)}#${i.date}-${esc(i.title)}</guid><pubDate>${new Date(i.date).toUTCString()}</pubDate><description>${esc(i.desc)}</description></item>`).join('')}</channel></rss>`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>SoSanhXe – biến động giá xe</title><link>${base.href}</link><description>Thay đổi giá niêm yết tham khảo của các dòng xe tại Việt Nam</description><language>vi-VN</language>${items.map((i) => `<item><title>${esc(i.title)}</title><link>${i.link}</link><guid isPermaLink="false">${esc(i.link)}#${i.date}-${esc(i.title)}</guid><pubDate>${new Date(i.date).toUTCString()}</pubDate><description>${esc(i.desc)}</description></item>`).join('')}</channel></rss>`;
   return new Response(xml, { headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' } });
 };

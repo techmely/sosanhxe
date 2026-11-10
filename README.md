@@ -1,10 +1,10 @@
-# XeScope (sosanhxe)
+# SoSanhXe (sosanhxe)
 
-Website phân tích và so sánh xe ô tô tại Việt Nam, ưu tiên mobile-first, chạy tĩnh trên GitHub Pages (Astro 5 + Preact + Tailwind 4). Mọi xử lý động (lọc, so sánh, lăn bánh, trả góp, TCO, quiz) chạy ở trình duyệt.
+A mobile-first website for analysing and comparing cars in Vietnam. It is fully static and runs on GitHub Pages (Astro 5 + Preact + Tailwind 4). All dynamic features (filtering, comparison, on-road price, loan, TCO, quiz) run in the browser. The UI copy is Vietnamese.
 
-> **Quy tắc dữ liệu:** không bịa số liệu. Trường không lấy được = `null` và hiển thị “Chưa có dữ liệu”. Biểu phí lăn bánh và các giả định (giá xăng, lãi suất…) đều là **mẫu chưa xác minh** (`verified: false`) và luôn có cảnh báo trên giao diện.
+> **Data rule:** never invent data. A value that cannot be obtained is `null` and the UI shows "Chưa có dữ liệu" (no data). The registration fee table and the assumptions (fuel price, interest rate, ...) are **unverified samples** (`verified: false`) and the UI always shows a warning.
 
-## Chạy local
+## Run locally
 
 ```bash
 npm ci
@@ -13,63 +13,63 @@ npm run build      # astro build + pagefind (+ prebuild: public/search-index.jso
 npm run preview
 ```
 
-GitHub Pages project site phục vụ tại `https://techmely.github.io/sosanhxe/`. Muốn dùng domain riêng, thêm file `public/CNAME` và đổi `site`/`base` trong `astro.config.mjs`; chỉ đổi `base` là chưa đủ nếu muốn đổi tên đường dẫn project.
+The GitHub Pages project site is served at `https://techmely.github.io/sosanhxe/`. To use a custom domain, add `public/CNAME` and change `site`/`base` in `astro.config.mjs`. Changing only `base` is not enough if you rename the project path.
 
-URL ngắn: `/{hang}/`, `/{dong-xe}/`; route cũ `/hang/{id}/` và `/xe/{id}/` chuyển hướng về URL ngắn. Trang phiên bản: `/xe/{model}/{year}/{variant}/`.
+Short URLs: `/{brand}/` and `/{model}/`. The legacy routes `/hang/{id}/` and `/xe/{id}/` redirect to the short URLs. Variant pages live at `/xe/{model}/{year}/{variant}/`.
 
-## Test và kiểm tra
+## Tests and checks
 
 ```bash
 npm test               # Vitest: fees, compare, filters, finance, tco, scoring, rankings...
-npm run test:e2e       # Playwright (cần `npx playwright install chromium` và `npm run build`)
+npm run test:e2e       # Playwright (needs `npx playwright install chromium` and `npm run build`)
 python -m venv .venv && source .venv/bin/activate && pip install -r crawler/requirements.txt
-pytest -q              # parser fixture, HTTP client, diff, wayback, pipeline
+pytest -q              # parser fixtures, HTTP client, diff, wayback, pipeline
 ruff check crawler scripts tests
-npm run validate:data  # schema + tham chiếu chéo toàn bộ data/ (CI chạy bước này)
-npm run check:images   # fail nếu public/img > 400 MB
+npm run validate:data  # schema + cross-references for all of data/ (CI runs this)
+npm run check:images   # fails if public/img exceeds 400 MB
 ```
 
-CI (`.github/workflows/ci.yml`) chạy ruff, pytest, validate, image budget, Vitest, build, Playwright và Lighthouse CI (mobile ≥ 90 cho Performance/Accessibility/SEO).
+CI (`.github/workflows/ci.yml`) runs ruff, pytest, validate, image budget, Vitest, build, Playwright and Lighthouse CI (mobile >= 90 for Performance/Accessibility/SEO).
 
-## Cấu trúc
+## Layout
 
-- `config/`: `brands.yaml`, `sources.yaml` (allow-list domain), `segments.yaml` (luật suy phân khúc), `field_aliases.yaml` (nhãn VI/EN → field chuẩn), `adapters.yaml` (selector HTML).
-- `data/`: `brands.json`, `segments.json`, `models/{brand}/{model}.json` (+ `catalog.json` cho các mẫu chưa có file riêng), `fees/vn-registration.json`, `config/assumptions.json`, `prices/history/`, `sales/`, `recalls/`, `overrides/`, `schema/` (JSON Schema sinh từ Pydantic).
-- `crawler/`: `core/` (http, normalizer, units, aliases, ranges, diff, wayback, images, overrides, report), `adapters/` (18 hãng), `pipeline.py`, `history.py`, `image_job.py`, `run.py`.
-- `src/`: `lib/` (data, schema Zod, fees, compare, filters, scoring, tco, finance, history, specs…), `components/` (Preact islands), `pages/`.
-- `scripts/`: `validate.py`, `export_schema.py`, `build_search_index.py`, `image_budget.py`.
+- `config/`: `brands.yaml`, `sources.yaml` (domain allow-list), `segments.yaml` (segment inference rules), `field_aliases.yaml` (VI/EN labels to canonical fields), `adapters.yaml` (HTML selectors).
+- `data/`: `brands.json`, `segments.json`, `models/{brand}/{model}.json` (+ `catalog.json` for models without their own file), `fees/vn-registration.json`, `config/assumptions.json`, `prices/history/`, `sales/`, `recalls/`, `overrides/`, `schema/` (JSON Schema generated from Pydantic).
+- `crawler/`: `core/` (http, normalizer, units, aliases, ranges, diff, wayback, images, overrides, report), `adapters/` (18 brands), `pipeline.py`, `history.py`, `image_job.py`, `run.py`.
+- `src/`: `lib/` (data, Zod schema, fees, compare, filters, scoring, tco, finance, history, specs, ...), `components/` (Preact islands), `pages/`.
+- `scripts/`: `validate.py`, `export_schema.py`, `build_search_index.py`, `image_budget.py`, plus the data importers.
 
-Schema dùng chung: sửa `crawler/core/schema.py` → `python -m scripts.export_schema` → cập nhật `src/lib/schema.ts` (Zod) cho khớp.
+The schema is shared by both languages: edit `crawler/core/schema.py`, run `python -m scripts.export_schema`, then update `src/lib/schema.ts` (Zod) to match.
 
 ## Crawler
 
 ```bash
-python -m crawler.run --brand all --mode current      # giá + thông số
-python -m crawler.run --brand toyota --mode history   # Wayback ~3 năm, 1 bản chụp/tháng
+python -m crawler.run --brand all --mode current      # prices + specs
+python -m crawler.run --brand toyota --mode history   # Wayback, ~3 years, one snapshot per month
 python -m crawler.run --brand all --mode images       # IMAGE_MODE=local|hotlink
 ```
 
-Quy tắc: tôn trọng robots.txt, tối đa 1 yêu cầu/2 giây/domain, cache `.cache/`, retry 3 lần, chỉ domain có `allowed: true` trong `config/sources.yaml`, không vượt đăng nhập/captcha/paywall. Một hãng lỗi không làm dừng hãng khác; mỗi lần chạy ghi `crawl-report.md` (trường thiếu, mẫu chưa có trong `data/`, mục `needs_review`). Khi giá đổi > 15% hoặc mất > 30% số trường, workflow `crawl.yml` mở Pull Request thay vì commit thẳng.
+Rules: respect robots.txt, at most 1 request per 2 seconds per domain, cache in `.cache/`, 3 retries, only domains with `allowed: true` in `config/sources.yaml`, never bypass logins, captchas or paywalls. One failing brand does not stop the others. Each run writes `crawl-report.md` (missing fields, models not yet in `data/`, `needs_review` items). When a price changes by more than 15% or more than 30% of the fields disappear, the `crawl.yml` workflow opens a Pull Request instead of committing directly.
 
-Crawler chỉ **cập nhật** các mẫu đã có trong `data/` (thông tin phân khúc/kiểu dáng do người duyệt nhập); mẫu lạ chỉ được liệt kê trong report.
+The crawler only **updates** models that already exist in `data/` (segment and body type are entered by a reviewer). Unknown models are only listed in the report.
 
-### Viết adapter / thêm hãng mới
+### Writing an adapter / adding a brand
 
-1. Thêm hãng vào `config/brands.yaml` và `data/brands.json` (`adapter: <id>`), thêm domain vào `config/sources.yaml`, đặt màu trong `BrandLogo.astro` nếu muốn.
-2. Tạo `crawler/adapters/<id>.py` kế thừa `HtmlAdapter` (xem các file hiện có); chỉnh selector trong `config/adapters.yaml` mục `brands.<id>` (`model_link_pattern`, `variant_item`, `spec_table`…) — không cần sửa code lõi. Nếu layout đặc thù, ghi đè các hàm `parse_*`.
-3. Thêm HTML mẫu vào `tests/fixtures/<id>/` và test parser trong `tests/pytests/`.
-4. Thêm mẫu xe vào `data/models/<id>/<model>.json` (hoặc `catalog.json`) với `body_type`, `segment` hợp lệ.
+1. Add the brand to `config/brands.yaml` and `data/brands.json` (`adapter: <id>`), add its domain to `config/sources.yaml`, and optionally set a colour in `BrandLogo.astro`.
+2. Create `crawler/adapters/<id>.py` extending `HtmlAdapter` (see the existing files). Tune the selectors under `brands.<id>` in `config/adapters.yaml` (`model_link_pattern`, `variant_item`, `spec_table`, ...) without touching the core code. For an unusual layout, override the `parse_*` methods.
+3. Add sample HTML to `tests/fixtures/<id>/` and parser tests in `tests/pytests/`.
+4. Add the models to `data/models/<id>/<model>.json` (or `catalog.json`) with a valid `body_type` and `segment`.
 
-> Các adapter hiện dùng selector mặc định và **chưa được kiểm chứng với website thật**; cần chạy `crawl` thử từng hãng và chỉnh selector trước khi tin dữ liệu.
+> The adapters currently use default selectors and have **not been verified against the real websites**. Run `crawl` for each brand and tune the selectors before trusting the data.
 
-## Override dữ liệu
+## Data overrides
 
-Sửa tay tại `data/overrides/{brand}/{model}.yaml` (ví dụ `variants: [{id: ..., price_listed_vnd: ...}]`); giá trị override luôn thắng và được áp sau cùng.
+Edit `data/overrides/{brand}/{model}.yaml` by hand (for example `variants: [{id: ..., price_listed_vnd: ...}]`). Override values always win and are applied last.
 
-## Cập nhật biểu phí
+## Updating the fee table
 
-Sửa `data/fees/vn-registration.json`: với từng mục cập nhật `amount`, `source_url`, `effective_date`, rồi đổi `verified` thành `true`; khi mọi mục đã xác minh, đặt `metadata.verified` = `true` để ẩn cảnh báo. Danh sách tỉnh/thành (34 đơn vị sau sáp nhập 2025) nằm cùng file; tỉnh chưa khai báo riêng dùng mức `default`. Giả định TCO/trả góp ở `data/config/assumptions.json`.
+Edit `data/fees/vn-registration.json`. For each item update `amount`, `source_url` and `effective_date`, then set `verified` to `true`. When every item is verified, set `metadata.verified` to `true` to hide the warning. The province list (34 units after the 2025 merger) lives in the same file, and a province without its own entry uses the `default` rates. TCO and loan assumptions are in `data/config/assumptions.json`.
 
-## Ảnh
+## Images
 
-Pipeline resize 1200/400 px WebP q75, bỏ EXIF, tên theo hash nội dung: `public/img/{brand}/{model}/{year}/{hash}-{w}.webp`. Mỗi ảnh có `credit`, `source_page`; trang `/nguon-anh/` liệt kê và hướng dẫn gỡ ảnh. `scripts/image_budget.py` fail CI khi vượt 400 MB; khi đó đặt `IMAGE_MODE=hotlink`.
+The pipeline resizes to 1200/400 px WebP at quality 75, strips EXIF, and names files by content hash: `public/img/{brand}/{model}/{year}/{hash}-{w}.webp`. Every image has a `credit` and a `source_page`; the `/nguon-anh/` page lists them and explains how to request removal. `scripts/image_budget.py` fails CI above 400 MB, in which case set `IMAGE_MODE=hotlink`.

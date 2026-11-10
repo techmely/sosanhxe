@@ -6,7 +6,7 @@ import { getCatalogRows } from '../lib/catalog';
 const today = new Date().toISOString().slice(0, 10);
 ---
 
-<BaseLayout title="Chi phí sở hữu 5 năm và điểm hòa vốn xăng/hybrid/điện | XeScope" description="So sánh chi phí sở hữu (TCO) và điểm hòa vốn giữa xe xăng, hybrid và điện theo số km bạn đi.">
+<BaseLayout title="Chi phí sở hữu 5 năm và điểm hòa vốn xăng/hybrid/điện | SoSanhXe" description="So sánh chi phí sở hữu (TCO) và điểm hòa vốn giữa xe xăng, hybrid và điện theo số km bạn đi.">
   <div class="page-heading"><h1>Chi phí sở hữu & hòa vốn</h1><p>Xăng vs Hybrid vs Điện, theo số km bạn thực sự đi.</p></div>
   <div class="mt-6"><OwnershipTools client:load rows={getCatalogRows()} today={today} /></div>
 </BaseLayout>

@@ -6,7 +6,7 @@ import { safetyBySegment } from '../lib/rankings';
 const groups = safetyBySegment(getCatalogRows());
 ---
 
-<BaseLayout title="Xe an toàn nhất theo phân khúc (ASEAN NCAP) | XeScope" description="Bảng xếp hạng xe an toàn nhất mỗi phân khúc theo số sao ASEAN NCAP, kèm số túi khí.">
+<BaseLayout title="Xe an toàn nhất theo phân khúc (ASEAN NCAP) | SoSanhXe" description="Bảng xếp hạng xe an toàn nhất mỗi phân khúc theo số sao ASEAN NCAP, kèm số túi khí.">
   <div class="page-heading"><h1>Xe an toàn nhất mỗi phân khúc</h1><p>Theo số sao ASEAN NCAP công bố. Điểm có thể áp dụng cho phiên bản cụ thể, hãy kiểm tra nguồn.</p></div>
   <div class="mt-6 space-y-5">
     {groups.length === 0 && <p class="panel text-slate-600">Chưa có dữ liệu ASEAN NCAP. Trường <code>specs.safety.ncap</code> sẽ được điền khi có nguồn chính thức từ aseancap.org.</p>}
