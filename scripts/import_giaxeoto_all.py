@@ -35,6 +35,17 @@ SKIP_PAGES = {
 }
 # The page text of these mentions another body style (e.g. "Coupe") more often than the real one.
 BODY_OVERRIDE = {"audi-q8": "suv"}
+# Older-style pages ("...-NNN.html") that the sitemap lists outside /brand/model: (brand, slug, path, display name or None).
+EXTRA_PAGES = [
+    ("bmw", "x3", "danh-gia-bmw-x3-moi-236.html", None),
+    ("bmw", "320i", "bmw-320i-thong-so-ky-thuat-hinh-anh-gia-ban-246.html", None),
+    ("bmw", "330i", "bmw-330i-thong-so-ky-thuat-hinh-anh-gia-ban-397.html", None),
+    ("bmw", "520i", "bmw-520i-406.html", None),
+    ("bmw", "530i", "danh-gia-bmw-530i-moi-nhat-214.html", None),
+    ("bmw", "735i", "bmw-735i-1307.html", None),
+    ("bmw", "i7", "bmw-i7-xdrive60-1159.html", "BMW i7"),
+]
+POWERTRAIN_OVERRIDE = {"bmw-i7": ["bev"]}
 BODY_WORDS = [
     ("bán tải", "pickup"), ("pickup", "pickup"), ("crossover", "cuv"), ("cuv", "cuv"), ("hatchback", "hatchback"),
     ("sedan", "sedan"), ("minivan", "mpv"), ("mpv", "mpv"), ("đa dụng", "mpv"), ("suv", "suv"), ("coupe", "coupe"),
@@ -189,6 +200,8 @@ def main(limit: int | None, dry: bool, only: set[str] | None = None) -> int:
     urls = re.findall(r"<loc>(https://giaxeoto\.vn/([a-z0-9-]+)/([a-z0-9-]+))</loc>", sm.text)
     slugs = {(b, s) for _, b, s in urls}
     todo = [(u, b, s) for u, b, s in urls if b in brands and not (re.search(r"-(19|20)\d\d$", s) and (b, re.sub(r"-(19|20)\d\d$", "", s)) in slugs)]
+    todo += [(f"{SITE}/{path}", b, slug) for b, slug, path, _ in EXTRA_PAGES if b in brands]
+    names = {(b, slug): nm for b, slug, _, nm in EXTRA_PAGES if nm}
     if only:
         todo = [t for t in todo if t[1] in only]
     if limit:
@@ -223,6 +236,7 @@ def main(limit: int | None, dry: bool, only: set[str] | None = None) -> int:
             continue
         name = model_name(h1, slug.replace("-", " ").title())
         brand_name = next((b["name"] for b in json.loads((ROOT / "data" / "brands.json").read_text(encoding="utf-8")) if b["id"] == brand), brand)
+        name = names.get((brand, slug), name)
         if brand_name.lower() not in name.lower() and brand not in name.lower():
             name = f"{brand_name} {name}"
         year_m = re.search(r"\b(20[12]\d)\b", h1)
@@ -241,6 +255,7 @@ def main(limit: int | None, dry: bool, only: set[str] | None = None) -> int:
                 if trimmed and trimmed != short:
                     short = trimmed
                     break
+            short = re.sub(r"\s+(?:19|20)\d\d$", "", short).strip() or short
             if short.lower() in {name.lower(), model_rest.lower()}:
                 short = "Tiêu chuẩn"
             col = column_for(vname, cols) if cols else None
@@ -277,7 +292,7 @@ def main(limit: int | None, dry: bool, only: set[str] | None = None) -> int:
         model = {
             "id": model_id, "brand_id": brand, "name": name, "body_type": body, "segment": seg["segment"],
             "segment_label": seg["segment_label"], "segment_inferred": True, "origin": origin, "origin_country": None,
-            "powertrain_types": powertrain(f"{h1} {' '.join(p for p, _ in prices)}", brand), "status": "on_sale",
+            "powertrain_types": POWERTRAIN_OVERRIDE.get(model_id) or powertrain(f"{h1} {' '.join(p for p, _ in prices)}", brand), "status": "on_sale",
             "needs_review": True,
             "model_years": [{"year": year, "generation": None, "facelift": False, "launch_date_vn": None, "variants": variants, "images": []}],
         }

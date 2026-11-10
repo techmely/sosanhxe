@@ -1,0 +1,162 @@
+{
+  "id": "bmw-i7",
+  "brand_id": "bmw",
+  "name": "BMW i7",
+  "body_type": "sedan",
+  "segment": "E",
+  "segment_label": "Sedan hạng E",
+  "segment_inferred": true,
+  "origin": null,
+  "origin_country": null,
+  "powertrain_types": [
+    "bev"
+  ],
+  "status": "on_sale",
+  "needs_review": true,
+  "model_years": [
+    {
+      "year": 2024,
+      "generation": null,
+      "facelift": false,
+      "launch_date_vn": null,
+      "variants": [
+        {
+          "id": "bmw-i7-xdrive60-2024",
+          "name": "xDrive60",
+          "year": 2024,
+          "price_listed_vnd": 7199000000,
+          "price_updated_at": "2026-11-10",
+          "price_source_url": "https://giaxeoto.vn/bmw-i7-xdrive60-1159.html",
+          "promotion_note": null,
+          "needs_review": true,
+          "specs": {
+            "dimensions": {
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": 3215,
+              "ground_clearance_mm": null,
+              "curb_weight_kg": 2640,
+              "gross_weight_kg": null,
+              "turning_radius_m": null,
+              "seats": null,
+              "trunk_l": null,
+              "fuel_tank_l": null
+            },
+            "engine": {
+              "type": "Điện",
+              "code": null,
+              "displacement_cc": null,
+              "cylinders": null,
+              "aspiration": null,
+              "fuel": null,
+              "power_hp": 544.0,
+              "power_hp_original": 544.0,
+              "power_unit_original": "hp",
+              "power_rpm": null,
+              "torque_nm": null,
+              "torque_rpm": null
+            },
+            "electric": {
+              "motor_power_kw": null,
+              "motor_torque_nm": null,
+              "battery_kwh": 105.7,
+              "range_km": null,
+              "range_standard": null,
+              "dc_fast_kw": 34.0,
+              "ac_kw": 10.5,
+              "battery_lease_available": null
+            },
+            "hybrid_system_power_hp": null,
+            "transmission": {
+              "type": null,
+              "gears": null
+            },
+            "drivetrain": "AWD",
+            "chassis": {
+              "platform": null,
+              "construction": null,
+              "suspension_front": null,
+              "suspension_rear": null,
+              "brakes_front": null,
+              "brakes_rear": null,
+              "steering": null
+            },
+            "wheels": {
+              "tire_size": null,
+              "rim_inch": null
+            },
+            "fuel_consumption_l100km": {
+              "combined": null,
+              "urban": null,
+              "extra_urban": null
+            },
+            "safety": {
+              "airbags": null,
+              "abs": null,
+              "esc": null,
+              "hill_assist": null,
+              "camera": null,
+              "adas": null,
+              "ncap": null
+            },
+            "comfort": {
+              "screen_inch": 14.9,
+              "apple_carplay": null,
+              "android_auto": null,
+              "sound_speakers": null,
+              "climate": null,
+              "sunroof": null,
+              "seat_material": null,
+              "power_driver_seat": null,
+              "ventilated_seats": null,
+              "push_start": null
+            },
+            "warranty": {
+              "years": null,
+              "km": null
+            }
+          },
+          "sources": [
+            {
+              "field_group": "price",
+              "url": "https://giaxeoto.vn/bmw-i7-xdrive60-1159.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            },
+            {
+              "field_group": "specs",
+              "url": "https://giaxeoto.vn/bmw-i7-xdrive60-1159.html",
+              "crawled_at": "2026-11-10",
+              "method": "html"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url_local": "img/bmw/bmw-i7/2024/22ed4d985c91148e-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/BMW_i7_%28G70%29_China_%283%29.jpg/1280px-BMW_i7_%28G70%29_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_i7_(G70)_China_(3).jpg",
+          "credit": "Dinkun Chen / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 765,
+          "type": "exterior",
+          "color_name": null,
+          "year": 2025
+        },
+        {
+          "url_local": "img/bmw/bmw-i7/2024/8ed803839848b9b1-1200.webp",
+          "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BMW_i7_G70_xDrive60_BMW_Individual_Tartufo_interior.jpg/1280px-BMW_i7_G70_xDrive60_BMW_Individual_Tartufo_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source_page": "https://commons.wikimedia.org/wiki/File:BMW_i7_G70_xDrive60_BMW_Individual_Tartufo_interior.jpg",
+          "credit": "Ethan Llamas / CC BY-SA 4.0",
+          "width": 1200,
+          "height": 800,
+          "type": "interior",
+          "color_name": null,
+          "year": 2025
+        }
+      ]
+    }
+  ]
+}

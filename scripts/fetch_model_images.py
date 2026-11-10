@@ -21,6 +21,8 @@ from crawler.core.images import process_image
 
 ROOT = Path(__file__).resolve().parents[1]
 MIN_NEW_YEAR = 2022
+# Commons files are named after series + generation code, not the engine badge; the code avoids old generations.
+SEARCH_ALIAS = {"bmw-320i": "BMW 3 Series G20", "bmw-330i": "BMW 3 Series G20", "bmw-520i": "BMW 5 Series G60", "bmw-530i": "BMW 5 Series G30", "bmw-735i": "BMW 7 Series G70"}
 ONLY = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else set()
 API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "SoSanhXe/1.0 (https://github.com/techmely/sosanhxe; image attribution kept per file)"}
@@ -112,7 +114,7 @@ def add_interior(limit: int | None) -> int:
         if not model.get("model_years") or any(i["type"] == "interior" for y in model["model_years"] for i in y["images"]):
             continue
         try:
-            hit = find(model["name"], brands[model["brand_id"]], MIN_INTERIOR_YEAR, interior=True)
+            hit = find(SEARCH_ALIAS.get(model["id"], model["name"]), brands[model["brand_id"]], MIN_INTERIOR_YEAR, interior=True)
             if not hit:
                 missing += 1
                 print(f"- {model['id']}: no suitable free interior photo")
@@ -153,7 +155,7 @@ def main(limit: int | None, force: bool, upgrade: bool = False) -> int:
         try:
             # upgrade: only replace when a photo taken in MIN_NEW_YEAR or later (and newer than the current one) exists
             floor = max(MIN_NEW_YEAR, (current.get("year") or 0) + 1) if current and upgrade else 0
-            hit = find(model["name"], brands[model["brand_id"]], floor)
+            hit = find(SEARCH_ALIAS.get(model["id"], model["name"]), brands[model["brand_id"]], floor)
             if not hit:
                 missing += 1
                 print(f"- {model['id']}: no suitable free photo")
